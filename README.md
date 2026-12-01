@@ -2,7 +2,7 @@
 
 这是独立制作的简体中文翻译，不是 LangChain 官方站点。
 
-[在线阅读](https://langchain-python-zh.qinleilxl.chatgpt.site/) · [LangChain 官方文档](https://docs.langchain.com/)
+[在线阅读](https://langchain-zh.qinleilxl.chatgpt.site/) · [LangChain 官方文档](https://docs.langchain.com/)
 
 欢迎提交翻译修正。若报告内容问题，请注明中文页 URL、对应的官网原文及具体段落。
 
