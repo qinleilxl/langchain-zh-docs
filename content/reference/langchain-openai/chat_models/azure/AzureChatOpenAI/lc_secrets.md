@@ -1,0 +1,22 @@
+---
+source: "https://reference.langchain.com/python/langchain-openai/chat_models/azure/AzureChatOpenAI/lc_secrets"
+title: "lc_secrets"
+kind: "attribute"
+descriptionZh: "返回密钥字段与其环境变量之间的映射。"
+status: "translated"
+qualifiedName: "langchain_openai.chat_models.azure.AzureChatOpenAI.lc_secrets"
+version: "1.8.0"
+sourceDate: "2026-11-14"
+codeSource: "https://github.com/langchain-ai/langchain/blob/b5e6e31da4fdf1ae425fad12e1ecbbcb36959482/libs/partners/openai/langchain_openai/chat_models/azure.py#L614"
+licenseSource: "https://github.com/langchain-ai/langchain/blob/b5e6e31da4fdf1ae425fad12e1ecbbcb36959482/libs/partners/openai/LICENSE"
+---
+
+返回密钥字段与其环境变量之间的映射。
+
+
+## 签名 {#signature}
+
+
+~~~python
+lc_secrets: dict[str, str]
+~~~

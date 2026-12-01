@@ -1,0 +1,1735 @@
+{
+  "sections": [
+    {
+      "title": "概览",
+      "titleEn": "Overview",
+      "pages": [
+        {
+          "slug": "overview",
+          "title": "LangChain overview",
+          "titleZh": "LangChain 概览",
+          "source": "https://docs.langchain.com/oss/python/langchain/overview",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/overview.md",
+          "sourcePath": "src/oss/langchain/overview.mdx",
+          "description": "LangChain provides create_agent: a minimal, highly configurable agent harness. Compose exactly the agent your use case needs from model, tools, prompt, and middleware."
+        }
+      ],
+      "children": [],
+      "items": [
+        {
+          "type": "page",
+          "slug": "overview"
+        }
+      ]
+    },
+    {
+      "title": "快速入门",
+      "titleEn": "Get started",
+      "pages": [
+        {
+          "slug": "install",
+          "title": "Install LangChain",
+          "titleZh": "安装 LangChain",
+          "source": "https://docs.langchain.com/oss/python/langchain/install",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/install.md",
+          "sourcePath": "src/oss/langchain/install.mdx",
+          "description": "Install the LangChain package and the independent provider packages for the models and integrations you use."
+        },
+        {
+          "slug": "quickstart",
+          "title": "Quickstart",
+          "titleZh": "快速开始",
+          "source": "https://docs.langchain.com/oss/python/langchain/quickstart",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/quickstart.md",
+          "sourcePath": "src/oss/langchain/quickstart.mdx",
+          "description": "Build your first agent in minutes"
+        },
+        {
+          "slug": "changelog-py",
+          "title": "Changelog",
+          "titleZh": "更新日志",
+          "source": "https://docs.langchain.com/oss/python/langchain/changelog-py",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/releases/changelog.md",
+          "sourcePath": "src/oss/langchain/changelog-py.mdx",
+          "description": ""
+        },
+        {
+          "slug": "philosophy",
+          "title": "Philosophy",
+          "titleZh": "设计理念",
+          "source": "https://docs.langchain.com/oss/python/langchain/philosophy",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/philosophy.md",
+          "sourcePath": "src/oss/langchain/philosophy.mdx",
+          "description": "LangChain exists to be the easiest place to start building with LLMs, while also being flexible and production-ready."
+        }
+      ],
+      "children": [],
+      "items": [
+        {
+          "type": "page",
+          "slug": "install"
+        },
+        {
+          "type": "page",
+          "slug": "quickstart"
+        },
+        {
+          "type": "page",
+          "slug": "changelog-py"
+        },
+        {
+          "type": "page",
+          "slug": "philosophy"
+        }
+      ]
+    },
+    {
+      "title": "核心组件",
+      "titleEn": "Core components",
+      "pages": [
+        {
+          "slug": "agents",
+          "title": "Agents",
+          "titleZh": "智能体",
+          "source": "https://docs.langchain.com/oss/python/langchain/agents",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/agents.md",
+          "sourcePath": "src/oss/langchain/agents.mdx",
+          "description": "Build a LangChain agent: a model calling tools in a loop until a task is complete, shaped by a harness of prompt, tools, and middleware."
+        },
+        {
+          "slug": "models",
+          "title": "Models",
+          "titleZh": "模型",
+          "source": "https://docs.langchain.com/oss/python/langchain/models",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/models.md",
+          "sourcePath": "src/oss/langchain/models.mdx",
+          "description": "Initialize and configure chat models, the reasoning engine of LangChain agents, with support for tool calling, structured output, and multimodal inputs."
+        },
+        {
+          "slug": "messages",
+          "title": "Messages",
+          "titleZh": "消息",
+          "source": "https://docs.langchain.com/oss/python/langchain/messages",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/messages.md",
+          "sourcePath": "src/oss/langchain/messages.mdx",
+          "description": ""
+        },
+        {
+          "slug": "tools",
+          "title": "Tools",
+          "titleZh": "工具",
+          "source": "https://docs.langchain.com/oss/python/langchain/tools",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/tools.md",
+          "sourcePath": "src/oss/langchain/tools.mdx",
+          "description": "Define tools that let LangChain agents fetch real-time data, execute code, query external databases, and take actions."
+        },
+        {
+          "slug": "short-term-memory",
+          "title": "Short-term memory",
+          "titleZh": "短期记忆",
+          "source": "https://docs.langchain.com/oss/python/langchain/short-term-memory",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/short-term-memory.md",
+          "sourcePath": "src/oss/langchain/short-term-memory.mdx",
+          "description": ""
+        },
+        {
+          "slug": "event-streaming",
+          "title": "Event streaming",
+          "titleZh": "事件流",
+          "source": "https://docs.langchain.com/oss/python/langchain/event-streaming",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/event-streaming.md",
+          "sourcePath": "src/oss/langchain/event-streaming.mdx",
+          "description": "Stream real-time updates from LangChain agent runs"
+        },
+        {
+          "slug": "streaming",
+          "title": "Streaming",
+          "titleZh": "流式传输",
+          "source": "https://docs.langchain.com/oss/python/langchain/streaming",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/streaming.md",
+          "sourcePath": "src/oss/langchain/streaming.mdx",
+          "description": "Stream real-time updates from agent runs"
+        },
+        {
+          "slug": "structured-output",
+          "title": "Structured output",
+          "titleZh": "结构化输出",
+          "source": "https://docs.langchain.com/oss/python/langchain/structured-output",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/structured-output.md",
+          "sourcePath": "src/oss/langchain/structured-output.mdx",
+          "description": ""
+        }
+      ],
+      "children": [],
+      "items": [
+        {
+          "type": "page",
+          "slug": "agents"
+        },
+        {
+          "type": "page",
+          "slug": "models"
+        },
+        {
+          "type": "page",
+          "slug": "messages"
+        },
+        {
+          "type": "page",
+          "slug": "tools"
+        },
+        {
+          "type": "page",
+          "slug": "short-term-memory"
+        },
+        {
+          "type": "page",
+          "slug": "event-streaming"
+        },
+        {
+          "type": "page",
+          "slug": "streaming"
+        },
+        {
+          "type": "page",
+          "slug": "structured-output"
+        }
+      ]
+    },
+    {
+      "title": "中间件",
+      "titleEn": "Middleware",
+      "pages": [
+        {
+          "slug": "middleware/overview",
+          "title": "Middleware overview",
+          "titleZh": "中间件概览",
+          "source": "https://docs.langchain.com/oss/python/langchain/middleware/overview",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/middleware/overview.md",
+          "sourcePath": "src/oss/langchain/middleware/overview.mdx",
+          "description": "Control and customize agent execution at every step"
+        },
+        {
+          "slug": "middleware/built-in",
+          "title": "Prebuilt middleware",
+          "titleZh": "内置中间件",
+          "source": "https://docs.langchain.com/oss/python/langchain/middleware/built-in",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/middleware/built-in.md",
+          "sourcePath": "src/oss/langchain/middleware/built-in.mdx",
+          "description": "Prebuilt middleware for common agent use cases"
+        },
+        {
+          "slug": "middleware/custom",
+          "title": "Custom middleware",
+          "titleZh": "自定义中间件",
+          "source": "https://docs.langchain.com/oss/python/langchain/middleware/custom",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/middleware/custom.md",
+          "sourcePath": "src/oss/langchain/middleware/custom.mdx",
+          "description": ""
+        }
+      ],
+      "children": [],
+      "items": [
+        {
+          "type": "page",
+          "slug": "middleware/overview"
+        },
+        {
+          "type": "page",
+          "slug": "middleware/built-in"
+        },
+        {
+          "type": "page",
+          "slug": "middleware/custom"
+        }
+      ]
+    },
+    {
+      "title": "前端",
+      "titleEn": "Frontend",
+      "pages": [
+        {
+          "slug": "frontend/overview",
+          "title": "Overview",
+          "titleZh": "前端概览",
+          "source": "https://docs.langchain.com/oss/python/langchain/frontend/overview",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/overview.md",
+          "sourcePath": "src/oss/langchain/frontend/overview.mdx",
+          "description": "Build generative UIs with real-time streaming from LangChain agents"
+        }
+      ],
+      "children": [
+        {
+          "title": "设计模式",
+          "titleEn": "Patterns",
+          "pages": [
+            {
+              "slug": "frontend/markdown-messages",
+              "title": "Markdown messages",
+              "titleZh": "Markdown 消息",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/markdown-messages",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/markdown-messages.md",
+              "sourcePath": "src/oss/langchain/frontend/markdown-messages.mdx",
+              "description": "Render LLM responses as rich, formatted markdown with proper streaming support"
+            },
+            {
+              "slug": "frontend/tool-calling",
+              "title": "Tool calling",
+              "titleZh": "工具调用",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/tool-calling",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/tool-calling.md",
+              "sourcePath": "src/oss/langchain/frontend/tool-calling.mdx",
+              "description": "Display agent tool calls with rich, type-safe UI cards"
+            },
+            {
+              "slug": "frontend/headless-tools",
+              "title": "Headless tools",
+              "titleZh": "无界面工具",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/headless-tools",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/headless-tools.md",
+              "sourcePath": "src/oss/langchain/frontend/headless-tools.mdx",
+              "description": "Run browser and device APIs on the client with headless tool implementations"
+            },
+            {
+              "slug": "frontend/human-in-the-loop",
+              "title": "Human-in-the-Loop",
+              "titleZh": "人在回路",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/human-in-the-loop",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/human-in-the-loop.md",
+              "sourcePath": "src/oss/langchain/frontend/human-in-the-loop.mdx",
+              "description": "Add approval workflows with interrupt-based human review"
+            },
+            {
+              "slug": "frontend/branching-chat",
+              "title": "Branching chat",
+              "titleZh": "分支对话",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/branching-chat",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/branching-chat.md",
+              "sourcePath": "src/oss/langchain/frontend/branching-chat.mdx",
+              "description": "Edit messages and regenerate responses by forking from checkpoints"
+            },
+            {
+              "slug": "frontend/reasoning-tokens",
+              "title": "Reasoning tokens",
+              "titleZh": "推理标记",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/reasoning-tokens",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/reasoning-tokens.md",
+              "sourcePath": "src/oss/langchain/frontend/reasoning-tokens.mdx",
+              "description": "Display model thinking and reasoning processes in collapsible blocks"
+            },
+            {
+              "slug": "frontend/structured-output",
+              "title": "Structured output",
+              "titleZh": "结构化输出",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/structured-output",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/structured-output.md",
+              "sourcePath": "src/oss/langchain/frontend/structured-output.mdx",
+              "description": "Render structured agent responses with custom UI components instead of plain text"
+            },
+            {
+              "slug": "frontend/message-queues",
+              "title": "Message queues",
+              "titleZh": "消息队列",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/message-queues",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/message-queues.md",
+              "sourcePath": "src/oss/langchain/frontend/message-queues.mdx",
+              "description": "Queue multiple messages and manage them while the agent processes sequentially"
+            },
+            {
+              "slug": "frontend/join-rejoin",
+              "title": "Join & rejoin streams",
+              "titleZh": "加入与重新加入流",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/join-rejoin",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/join-rejoin.md",
+              "sourcePath": "src/oss/langchain/frontend/join-rejoin.mdx",
+              "description": "Disconnect from and reconnect to running agent streams"
+            },
+            {
+              "slug": "frontend/time-travel",
+              "title": "Time travel",
+              "titleZh": "时间回溯",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/time-travel",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/time-travel.md",
+              "sourcePath": "src/oss/langchain/frontend/time-travel.mdx",
+              "description": "Inspect, navigate, and resume from any checkpoint in the conversation history"
+            }
+          ],
+          "children": [
+            {
+              "title": "生成式界面",
+              "titleEn": "Generative UI",
+              "pages": [
+                {
+                  "slug": "frontend/generative-ui-overview",
+                  "title": "Generative UI overview",
+                  "titleZh": "生成式界面概览",
+                  "source": "https://docs.langchain.com/oss/python/langchain/frontend/generative-ui-overview",
+                  "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/generative-ui-overview.md",
+                  "sourcePath": "src/oss/langchain/frontend/generative-ui-overview.mdx",
+                  "description": "Understand the generative UI spectrum from controlled to declarative to open-ended interfaces"
+                },
+                {
+                  "slug": "frontend/controlled-generative-ui",
+                  "title": "Controlled generative UI",
+                  "titleZh": "受控式生成界面",
+                  "source": "https://docs.langchain.com/oss/python/langchain/frontend/controlled-generative-ui",
+                  "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/controlled-generative-ui.md",
+                  "sourcePath": "src/oss/langchain/frontend/controlled-generative-ui.mdx",
+                  "description": "Render agent output with components you author using components as tools, tool-call rendering, state rendering, and reasoning"
+                },
+                {
+                  "slug": "frontend/declarative-generative-ui",
+                  "title": "Declarative generative UI",
+                  "titleZh": "声明式生成界面",
+                  "source": "https://docs.langchain.com/oss/python/langchain/frontend/declarative-generative-ui",
+                  "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/declarative-generative-ui.md",
+                  "sourcePath": "src/oss/langchain/frontend/declarative-generative-ui.mdx",
+                  "description": "Compose agent-generated interfaces from a registered component catalog using json-render and A2UI"
+                },
+                {
+                  "slug": "frontend/open-ended-generative-ui",
+                  "title": "Open-ended generative UI",
+                  "titleZh": "开放式生成界面",
+                  "source": "https://docs.langchain.com/oss/python/langchain/frontend/open-ended-generative-ui",
+                  "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/open-ended-generative-ui.md",
+                  "sourcePath": "src/oss/langchain/frontend/open-ended-generative-ui.mdx",
+                  "description": "Render UI created outside your application, such as sandboxed MCP Apps, at the open end of the generative UI spectrum"
+                }
+              ],
+              "children": [],
+              "items": [
+                {
+                  "type": "page",
+                  "slug": "frontend/generative-ui-overview"
+                },
+                {
+                  "type": "page",
+                  "slug": "frontend/controlled-generative-ui"
+                },
+                {
+                  "type": "page",
+                  "slug": "frontend/declarative-generative-ui"
+                },
+                {
+                  "type": "page",
+                  "slug": "frontend/open-ended-generative-ui"
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "type": "page",
+              "slug": "frontend/markdown-messages"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/tool-calling"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/headless-tools"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/human-in-the-loop"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/branching-chat"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/reasoning-tokens"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/structured-output"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/message-queues"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/join-rejoin"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/time-travel"
+            },
+            {
+              "type": "section",
+              "title": "生成式界面"
+            }
+          ]
+        },
+        {
+          "title": "集成",
+          "titleEn": "Integrations",
+          "pages": [
+            {
+              "slug": "frontend/integrations/overview",
+              "title": "Overview",
+              "titleZh": "集成概览",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/overview",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/overview.md",
+              "sourcePath": "src/oss/langchain/frontend/integrations/overview.mdx",
+              "description": "Connect useStream to any React UI component library or generative UI framework"
+            },
+            {
+              "slug": "frontend/integrations/copilotkit",
+              "title": "CopilotKit",
+              "titleZh": "CopilotKit",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/copilotkit",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/copilotkit.md",
+              "sourcePath": "src/oss/langchain/frontend/integrations/copilotkit.mdx",
+              "description": "Use CopilotKit with LangGraph, Deep Agents, and React with custom endpoints, the Python AG-UI bridge, structured generative UI, and messaging-platform channels"
+            },
+            {
+              "slug": "frontend/integrations/ai-elements",
+              "title": "AI Elements",
+              "titleZh": "AI Elements",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/ai-elements",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/ai-elements.md",
+              "sourcePath": "src/oss/langchain/frontend/integrations/ai-elements.mdx",
+              "description": "Composable shadcn/ui-based components for AI chat interfaces with useStream"
+            },
+            {
+              "slug": "frontend/integrations/assistant-ui",
+              "title": "assistant-ui",
+              "titleZh": "assistant-ui",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/assistant-ui",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/assistant-ui.md",
+              "sourcePath": "src/oss/langchain/frontend/integrations/assistant-ui.mdx",
+              "description": "Headless React AI chat framework with a full runtime layer, bridged to useStream"
+            },
+            {
+              "slug": "frontend/integrations/openui",
+              "title": "OpenUI",
+              "titleZh": "OpenUI",
+              "source": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/openui",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/openui.md",
+              "sourcePath": "src/oss/langchain/frontend/integrations/openui.mdx",
+              "description": "Generate complete, interactive dashboards and reports using the OpenUI component library and openui-lang"
+            }
+          ],
+          "children": [],
+          "items": [
+            {
+              "type": "page",
+              "slug": "frontend/integrations/overview"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/integrations/copilotkit"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/integrations/ai-elements"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/integrations/assistant-ui"
+            },
+            {
+              "type": "page",
+              "slug": "frontend/integrations/openui"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "page",
+          "slug": "frontend/overview"
+        },
+        {
+          "type": "section",
+          "title": "设计模式"
+        },
+        {
+          "type": "section",
+          "title": "集成"
+        }
+      ]
+    },
+    {
+      "title": "进阶用法",
+      "titleEn": "Advanced usage",
+      "pages": [
+        {
+          "slug": "guardrails",
+          "title": "Guardrails",
+          "titleZh": "护栏",
+          "source": "https://docs.langchain.com/oss/python/langchain/guardrails",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/guardrails.md",
+          "sourcePath": "src/oss/langchain/guardrails.mdx",
+          "description": "Implement safety checks and content filtering for your agents"
+        },
+        {
+          "slug": "runtime",
+          "title": "Runtime",
+          "titleZh": "运行时",
+          "source": "https://docs.langchain.com/oss/python/langchain/runtime",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/runtime.md",
+          "sourcePath": "src/oss/langchain/runtime.mdx",
+          "description": ""
+        },
+        {
+          "slug": "context-engineering",
+          "title": "Context engineering in agents",
+          "titleZh": "智能体的上下文工程",
+          "source": "https://docs.langchain.com/oss/python/langchain/context-engineering",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/context-engineering.md",
+          "sourcePath": "src/oss/langchain/context-engineering.mdx",
+          "description": ""
+        },
+        {
+          "slug": "human-in-the-loop",
+          "title": "Human-in-the-loop",
+          "titleZh": "人在回路",
+          "source": "https://docs.langchain.com/oss/python/langchain/human-in-the-loop",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/human-in-the-loop.md",
+          "sourcePath": "src/oss/langchain/human-in-the-loop.mdx",
+          "description": ""
+        },
+        {
+          "slug": "retrieval",
+          "title": "Retrieval",
+          "titleZh": "检索",
+          "source": "https://docs.langchain.com/oss/python/deepagents/retrieval",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/deepagents/retrieval.md",
+          "sourcePath": "src/oss/deepagents/retrieval.mdx",
+          "description": ""
+        },
+        {
+          "slug": "long-term-memory",
+          "title": "Long-term memory",
+          "titleZh": "长期记忆",
+          "source": "https://docs.langchain.com/oss/python/langchain/long-term-memory",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/long-term-memory.md",
+          "sourcePath": "src/oss/langchain/long-term-memory.mdx",
+          "description": "Add long-term memory to LangChain agents to store and recall data across conversations and sessions"
+        }
+      ],
+      "children": [
+        {
+          "title": "MCP",
+          "titleEn": "MCP",
+          "pages": [
+            {
+              "slug": "mcp/index",
+              "title": "Model Context Protocol (MCP)",
+              "titleZh": "模型上下文协议（MCP）",
+              "source": "https://docs.langchain.com/oss/python/langchain/mcp/index",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/mcp/index.md",
+              "sourcePath": "src/oss/langchain/mcp/index.mdx",
+              "description": "Connect LangChain agents to MCP servers with MCPAdapter."
+            },
+            {
+              "slug": "mcp/tools",
+              "title": "Tools",
+              "titleZh": "MCP 工具",
+              "source": "https://docs.langchain.com/oss/python/langchain/mcp/tools",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/mcp/tools.md",
+              "sourcePath": "src/oss/langchain/mcp/tools.mdx",
+              "description": "Load MCP tools into LangChain agents, control their execution, and handle server results and requests."
+            },
+            {
+              "slug": "mcp/connections",
+              "title": "Connections",
+              "titleZh": "MCP 连接",
+              "source": "https://docs.langchain.com/oss/python/langchain/mcp/connections",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/mcp/connections.md",
+              "sourcePath": "src/oss/langchain/mcp/connections.mdx",
+              "description": "Connection lifecycle, multiple servers, deployment scaling, protocol eras, and caching for MCP in LangChain."
+            },
+            {
+              "slug": "mcp/auth",
+              "title": "Authentication",
+              "titleZh": "MCP 身份验证",
+              "source": "https://docs.langchain.com/oss/python/langchain/mcp/auth",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/mcp/auth.md",
+              "sourcePath": "src/oss/langchain/mcp/auth.mdx",
+              "description": "Authenticate MCP connections with bearer tokens, OAuth 2.1, or per-user credentials in LangChain."
+            }
+          ],
+          "children": [],
+          "items": [
+            {
+              "type": "page",
+              "slug": "mcp/index"
+            },
+            {
+              "type": "page",
+              "slug": "mcp/tools"
+            },
+            {
+              "type": "page",
+              "slug": "mcp/connections"
+            },
+            {
+              "type": "page",
+              "slug": "mcp/auth"
+            }
+          ]
+        },
+        {
+          "title": "多智能体",
+          "titleEn": "Multi-agent",
+          "pages": [
+            {
+              "slug": "multi-agent/index",
+              "title": "Multi-agent",
+              "titleZh": "多智能体",
+              "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/index",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/index.md",
+              "sourcePath": "src/oss/langchain/multi-agent/index.mdx",
+              "description": ""
+            },
+            {
+              "slug": "multi-agent/subagents",
+              "title": "Subagents",
+              "titleZh": "子智能体",
+              "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents.md",
+              "sourcePath": "src/oss/langchain/multi-agent/subagents.mdx",
+              "description": ""
+            },
+            {
+              "slug": "multi-agent/handoffs",
+              "title": "Handoffs",
+              "titleZh": "交接",
+              "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs.md",
+              "sourcePath": "src/oss/langchain/multi-agent/handoffs.mdx",
+              "description": ""
+            },
+            {
+              "slug": "multi-agent/skills",
+              "title": "Skills",
+              "titleZh": "技能",
+              "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/skills",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/skills.md",
+              "sourcePath": "src/oss/langchain/multi-agent/skills.mdx",
+              "description": ""
+            },
+            {
+              "slug": "multi-agent/router",
+              "title": "Router",
+              "titleZh": "路由器",
+              "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/router",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/router.md",
+              "sourcePath": "src/oss/langchain/multi-agent/router.mdx",
+              "description": ""
+            },
+            {
+              "slug": "multi-agent/custom-workflow",
+              "title": "Custom workflow",
+              "titleZh": "自定义工作流",
+              "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/custom-workflow",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/custom-workflow.md",
+              "sourcePath": "src/oss/langchain/multi-agent/custom-workflow.mdx",
+              "description": ""
+            }
+          ],
+          "children": [],
+          "items": [
+            {
+              "type": "page",
+              "slug": "multi-agent/index"
+            },
+            {
+              "type": "page",
+              "slug": "multi-agent/subagents"
+            },
+            {
+              "type": "page",
+              "slug": "multi-agent/handoffs"
+            },
+            {
+              "type": "page",
+              "slug": "multi-agent/skills"
+            },
+            {
+              "type": "page",
+              "slug": "multi-agent/router"
+            },
+            {
+              "type": "page",
+              "slug": "multi-agent/custom-workflow"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "page",
+          "slug": "guardrails"
+        },
+        {
+          "type": "page",
+          "slug": "runtime"
+        },
+        {
+          "type": "page",
+          "slug": "context-engineering"
+        },
+        {
+          "type": "section",
+          "title": "MCP"
+        },
+        {
+          "type": "page",
+          "slug": "human-in-the-loop"
+        },
+        {
+          "type": "section",
+          "title": "多智能体"
+        },
+        {
+          "type": "page",
+          "slug": "retrieval"
+        },
+        {
+          "type": "page",
+          "slug": "long-term-memory"
+        }
+      ]
+    },
+    {
+      "title": "智能体开发",
+      "titleEn": "Agent development",
+      "pages": [
+        {
+          "slug": "studio",
+          "title": "LangSmith Studio",
+          "titleZh": "LangSmith Studio",
+          "source": "https://docs.langchain.com/oss/python/langchain/studio",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/studio.md",
+          "sourcePath": "src/oss/langchain/studio.mdx",
+          "description": ""
+        },
+        {
+          "slug": "ui",
+          "title": "Agent Chat UI",
+          "titleZh": "智能体聊天界面",
+          "source": "https://docs.langchain.com/oss/python/langchain/ui",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/ui.md",
+          "sourcePath": "src/oss/langchain/ui.mdx",
+          "description": ""
+        }
+      ],
+      "children": [
+        {
+          "title": "测试",
+          "titleEn": "Test",
+          "pages": [
+            {
+              "slug": "test/index",
+              "title": "Test",
+              "titleZh": "测试概览",
+              "source": "https://docs.langchain.com/oss/python/langchain/test/index",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/test/index.md",
+              "sourcePath": "src/oss/langchain/test/index.mdx",
+              "description": "Strategies for testing LangChain agents, including unit tests, integration tests, and trajectory evaluations."
+            },
+            {
+              "slug": "test/unit-testing",
+              "title": "Unit testing",
+              "titleZh": "单元测试",
+              "source": "https://docs.langchain.com/oss/python/langchain/test/unit-testing",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/test/unit-testing.md",
+              "sourcePath": "src/oss/langchain/test/unit-testing.mdx",
+              "description": "Test agent logic without API calls using fake chat models and in-memory persistence."
+            },
+            {
+              "slug": "test/integration-testing",
+              "title": "Integration testing",
+              "titleZh": "集成测试",
+              "source": "https://docs.langchain.com/oss/python/langchain/test/integration-testing",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/test/integration-testing.md",
+              "sourcePath": "src/oss/langchain/test/integration-testing.mdx",
+              "description": "Test agents with real LLM APIs by organizing tests, managing keys, handling flakiness, and controlling costs."
+            },
+            {
+              "slug": "test/evals",
+              "title": "Agent Evals",
+              "titleZh": "智能体评估",
+              "source": "https://docs.langchain.com/oss/python/langchain/test/evals",
+              "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/test/evals.md",
+              "sourcePath": "src/oss/langchain/test/evals.mdx",
+              "description": "Evaluate agent trajectories using deterministic matching or LLM-as-judge evaluators with AgentEvals and LangSmith."
+            }
+          ],
+          "children": [],
+          "items": [
+            {
+              "type": "page",
+              "slug": "test/index"
+            },
+            {
+              "type": "page",
+              "slug": "test/unit-testing"
+            },
+            {
+              "type": "page",
+              "slug": "test/integration-testing"
+            },
+            {
+              "type": "page",
+              "slug": "test/evals"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "page",
+          "slug": "studio"
+        },
+        {
+          "type": "section",
+          "title": "测试"
+        },
+        {
+          "type": "page",
+          "slug": "ui"
+        }
+      ]
+    },
+    {
+      "title": "生产环境",
+      "titleEn": "Production",
+      "pages": [
+        {
+          "slug": "deploy",
+          "title": "Deployment",
+          "titleZh": "部署",
+          "source": "https://docs.langchain.com/oss/python/langchain/deploy",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/deploy.md",
+          "sourcePath": "src/oss/langchain/deploy.mdx",
+          "description": "Deploy LangChain agents to production with LangSmith Cloud or JavaScript frameworks and hosting platforms."
+        },
+        {
+          "slug": "observability",
+          "title": "LangSmith Observability",
+          "titleZh": "LangSmith 可观测性",
+          "source": "https://docs.langchain.com/oss/python/langchain/observability",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/observability.md",
+          "sourcePath": "src/oss/langchain/observability.mdx",
+          "description": ""
+        }
+      ],
+      "children": [],
+      "items": [
+        {
+          "type": "page",
+          "slug": "deploy"
+        },
+        {
+          "type": "page",
+          "slug": "observability"
+        }
+      ]
+    },
+    {
+      "title": "附录：教程与资源",
+      "titleEn": "Appendix",
+      "pages": [
+        {
+          "slug": "academy",
+          "title": "LangChain Academy",
+          "titleZh": "LangChain 学院",
+          "source": "https://docs.langchain.com/oss/python/langchain/academy",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/academy.md",
+          "sourcePath": "src/oss/langchain/academy.mdx",
+          "description": ""
+        },
+        {
+          "slug": "component-architecture",
+          "title": "Component architecture",
+          "titleZh": "组件架构",
+          "source": "https://docs.langchain.com/oss/python/langchain/component-architecture",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/component-architecture.md",
+          "sourcePath": "src/oss/langchain/component-architecture.mdx",
+          "description": ""
+        },
+        {
+          "slug": "deep-agent-from-scratch",
+          "title": "Build a data analysis agent from scratch",
+          "titleZh": "从头构建数据分析智能体",
+          "source": "https://docs.langchain.com/oss/python/langchain/deep-agent-from-scratch",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/deep-agent-from-scratch.md",
+          "sourcePath": "src/oss/langchain/deep-agent-from-scratch.mdx",
+          "description": "Build a data analysis agent step by step using create_agent and Deep Agents middleware."
+        },
+        {
+          "slug": "get-help",
+          "title": "Get help",
+          "titleZh": "获取帮助",
+          "source": "https://docs.langchain.com/oss/python/langchain/get-help",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/get-help.md",
+          "sourcePath": "src/oss/langchain/get-help.mdx",
+          "description": ""
+        },
+        {
+          "slug": "knowledge-base",
+          "title": "Build a semantic search engine with LangChain",
+          "titleZh": "构建语义搜索引擎",
+          "source": "https://docs.langchain.com/oss/python/langchain/knowledge-base",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/knowledge-base.md",
+          "sourcePath": "src/oss/langchain/knowledge-base.mdx",
+          "description": ""
+        },
+        {
+          "slug": "multi-agent/handoffs-customer-support",
+          "title": "Build customer support with handoffs",
+          "titleZh": "用交接构建客服智能体",
+          "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs-customer-support",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs-customer-support.md",
+          "sourcePath": "src/oss/langchain/multi-agent/handoffs-customer-support.mdx",
+          "description": ""
+        },
+        {
+          "slug": "multi-agent/router-knowledge-base",
+          "title": "Build a multi-source knowledge base with routing",
+          "titleZh": "用路由构建多源知识库",
+          "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/router-knowledge-base",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/router-knowledge-base.md",
+          "sourcePath": "src/oss/langchain/multi-agent/router-knowledge-base.mdx",
+          "description": ""
+        },
+        {
+          "slug": "multi-agent/skills-sql-assistant",
+          "title": "Build a SQL assistant with on-demand skills",
+          "titleZh": "用技能构建 SQL 助手",
+          "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/skills-sql-assistant",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/skills-sql-assistant.md",
+          "sourcePath": "src/oss/langchain/multi-agent/skills-sql-assistant.mdx",
+          "description": ""
+        },
+        {
+          "slug": "multi-agent/subagents-personal-assistant",
+          "title": "Build a personal assistant with subagents",
+          "titleZh": "用子智能体构建个人助理",
+          "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents-personal-assistant",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents-personal-assistant.md",
+          "sourcePath": "src/oss/langchain/multi-agent/subagents-personal-assistant.mdx",
+          "description": ""
+        },
+        {
+          "slug": "sql-agent",
+          "title": "Build a SQL agent",
+          "titleZh": "构建 SQL 智能体",
+          "source": "https://docs.langchain.com/oss/python/langchain/sql-agent",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/sql-agent.md",
+          "sourcePath": "src/oss/langchain/sql-agent.mdx",
+          "description": ""
+        },
+        {
+          "slug": "voice-agent",
+          "title": "Build a voice agent with LangChain",
+          "titleZh": "构建语音智能体",
+          "source": "https://docs.langchain.com/oss/python/langchain/voice-agent",
+          "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/voice-agent.md",
+          "sourcePath": "src/oss/langchain/voice-agent.mdx",
+          "description": ""
+        }
+      ],
+      "children": [],
+      "items": [
+        {
+          "type": "page",
+          "slug": "academy"
+        },
+        {
+          "type": "page",
+          "slug": "component-architecture"
+        },
+        {
+          "type": "page",
+          "slug": "deep-agent-from-scratch"
+        },
+        {
+          "type": "page",
+          "slug": "get-help"
+        },
+        {
+          "type": "page",
+          "slug": "knowledge-base"
+        },
+        {
+          "type": "page",
+          "slug": "multi-agent/handoffs-customer-support"
+        },
+        {
+          "type": "page",
+          "slug": "multi-agent/router-knowledge-base"
+        },
+        {
+          "type": "page",
+          "slug": "multi-agent/skills-sql-assistant"
+        },
+        {
+          "type": "page",
+          "slug": "multi-agent/subagents-personal-assistant"
+        },
+        {
+          "type": "page",
+          "slug": "sql-agent"
+        },
+        {
+          "type": "page",
+          "slug": "voice-agent"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "slug": "overview",
+      "title": "LangChain overview",
+      "titleZh": "LangChain 概览",
+      "source": "https://docs.langchain.com/oss/python/langchain/overview",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/overview.md",
+      "sourcePath": "src/oss/langchain/overview.mdx",
+      "description": "LangChain provides create_agent: a minimal, highly configurable agent harness. Compose exactly the agent your use case needs from model, tools, prompt, and middleware."
+    },
+    {
+      "slug": "install",
+      "title": "Install LangChain",
+      "titleZh": "安装 LangChain",
+      "source": "https://docs.langchain.com/oss/python/langchain/install",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/install.md",
+      "sourcePath": "src/oss/langchain/install.mdx",
+      "description": "Install the LangChain package and the independent provider packages for the models and integrations you use."
+    },
+    {
+      "slug": "quickstart",
+      "title": "Quickstart",
+      "titleZh": "快速开始",
+      "source": "https://docs.langchain.com/oss/python/langchain/quickstart",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/quickstart.md",
+      "sourcePath": "src/oss/langchain/quickstart.mdx",
+      "description": "Build your first agent in minutes"
+    },
+    {
+      "slug": "changelog-py",
+      "title": "Changelog",
+      "titleZh": "更新日志",
+      "source": "https://docs.langchain.com/oss/python/langchain/changelog-py",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/releases/changelog.md",
+      "sourcePath": "src/oss/langchain/changelog-py.mdx",
+      "description": ""
+    },
+    {
+      "slug": "philosophy",
+      "title": "Philosophy",
+      "titleZh": "设计理念",
+      "source": "https://docs.langchain.com/oss/python/langchain/philosophy",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/philosophy.md",
+      "sourcePath": "src/oss/langchain/philosophy.mdx",
+      "description": "LangChain exists to be the easiest place to start building with LLMs, while also being flexible and production-ready."
+    },
+    {
+      "slug": "agents",
+      "title": "Agents",
+      "titleZh": "智能体",
+      "source": "https://docs.langchain.com/oss/python/langchain/agents",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/agents.md",
+      "sourcePath": "src/oss/langchain/agents.mdx",
+      "description": "Build a LangChain agent: a model calling tools in a loop until a task is complete, shaped by a harness of prompt, tools, and middleware."
+    },
+    {
+      "slug": "models",
+      "title": "Models",
+      "titleZh": "模型",
+      "source": "https://docs.langchain.com/oss/python/langchain/models",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/models.md",
+      "sourcePath": "src/oss/langchain/models.mdx",
+      "description": "Initialize and configure chat models, the reasoning engine of LangChain agents, with support for tool calling, structured output, and multimodal inputs."
+    },
+    {
+      "slug": "messages",
+      "title": "Messages",
+      "titleZh": "消息",
+      "source": "https://docs.langchain.com/oss/python/langchain/messages",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/messages.md",
+      "sourcePath": "src/oss/langchain/messages.mdx",
+      "description": ""
+    },
+    {
+      "slug": "tools",
+      "title": "Tools",
+      "titleZh": "工具",
+      "source": "https://docs.langchain.com/oss/python/langchain/tools",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/tools.md",
+      "sourcePath": "src/oss/langchain/tools.mdx",
+      "description": "Define tools that let LangChain agents fetch real-time data, execute code, query external databases, and take actions."
+    },
+    {
+      "slug": "short-term-memory",
+      "title": "Short-term memory",
+      "titleZh": "短期记忆",
+      "source": "https://docs.langchain.com/oss/python/langchain/short-term-memory",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/short-term-memory.md",
+      "sourcePath": "src/oss/langchain/short-term-memory.mdx",
+      "description": ""
+    },
+    {
+      "slug": "event-streaming",
+      "title": "Event streaming",
+      "titleZh": "事件流",
+      "source": "https://docs.langchain.com/oss/python/langchain/event-streaming",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/event-streaming.md",
+      "sourcePath": "src/oss/langchain/event-streaming.mdx",
+      "description": "Stream real-time updates from LangChain agent runs"
+    },
+    {
+      "slug": "streaming",
+      "title": "Streaming",
+      "titleZh": "流式传输",
+      "source": "https://docs.langchain.com/oss/python/langchain/streaming",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/streaming.md",
+      "sourcePath": "src/oss/langchain/streaming.mdx",
+      "description": "Stream real-time updates from agent runs"
+    },
+    {
+      "slug": "structured-output",
+      "title": "Structured output",
+      "titleZh": "结构化输出",
+      "source": "https://docs.langchain.com/oss/python/langchain/structured-output",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/structured-output.md",
+      "sourcePath": "src/oss/langchain/structured-output.mdx",
+      "description": ""
+    },
+    {
+      "slug": "middleware/overview",
+      "title": "Middleware overview",
+      "titleZh": "中间件概览",
+      "source": "https://docs.langchain.com/oss/python/langchain/middleware/overview",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/middleware/overview.md",
+      "sourcePath": "src/oss/langchain/middleware/overview.mdx",
+      "description": "Control and customize agent execution at every step"
+    },
+    {
+      "slug": "middleware/built-in",
+      "title": "Prebuilt middleware",
+      "titleZh": "内置中间件",
+      "source": "https://docs.langchain.com/oss/python/langchain/middleware/built-in",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/middleware/built-in.md",
+      "sourcePath": "src/oss/langchain/middleware/built-in.mdx",
+      "description": "Prebuilt middleware for common agent use cases"
+    },
+    {
+      "slug": "middleware/custom",
+      "title": "Custom middleware",
+      "titleZh": "自定义中间件",
+      "source": "https://docs.langchain.com/oss/python/langchain/middleware/custom",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/middleware/custom.md",
+      "sourcePath": "src/oss/langchain/middleware/custom.mdx",
+      "description": ""
+    },
+    {
+      "slug": "frontend/overview",
+      "title": "Overview",
+      "titleZh": "前端概览",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/overview",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/overview.md",
+      "sourcePath": "src/oss/langchain/frontend/overview.mdx",
+      "description": "Build generative UIs with real-time streaming from LangChain agents"
+    },
+    {
+      "slug": "frontend/markdown-messages",
+      "title": "Markdown messages",
+      "titleZh": "Markdown 消息",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/markdown-messages",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/markdown-messages.md",
+      "sourcePath": "src/oss/langchain/frontend/markdown-messages.mdx",
+      "description": "Render LLM responses as rich, formatted markdown with proper streaming support"
+    },
+    {
+      "slug": "frontend/tool-calling",
+      "title": "Tool calling",
+      "titleZh": "工具调用",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/tool-calling",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/tool-calling.md",
+      "sourcePath": "src/oss/langchain/frontend/tool-calling.mdx",
+      "description": "Display agent tool calls with rich, type-safe UI cards"
+    },
+    {
+      "slug": "frontend/headless-tools",
+      "title": "Headless tools",
+      "titleZh": "无界面工具",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/headless-tools",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/headless-tools.md",
+      "sourcePath": "src/oss/langchain/frontend/headless-tools.mdx",
+      "description": "Run browser and device APIs on the client with headless tool implementations"
+    },
+    {
+      "slug": "frontend/human-in-the-loop",
+      "title": "Human-in-the-Loop",
+      "titleZh": "人在回路",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/human-in-the-loop",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/human-in-the-loop.md",
+      "sourcePath": "src/oss/langchain/frontend/human-in-the-loop.mdx",
+      "description": "Add approval workflows with interrupt-based human review"
+    },
+    {
+      "slug": "frontend/branching-chat",
+      "title": "Branching chat",
+      "titleZh": "分支对话",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/branching-chat",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/branching-chat.md",
+      "sourcePath": "src/oss/langchain/frontend/branching-chat.mdx",
+      "description": "Edit messages and regenerate responses by forking from checkpoints"
+    },
+    {
+      "slug": "frontend/reasoning-tokens",
+      "title": "Reasoning tokens",
+      "titleZh": "推理标记",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/reasoning-tokens",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/reasoning-tokens.md",
+      "sourcePath": "src/oss/langchain/frontend/reasoning-tokens.mdx",
+      "description": "Display model thinking and reasoning processes in collapsible blocks"
+    },
+    {
+      "slug": "frontend/structured-output",
+      "title": "Structured output",
+      "titleZh": "结构化输出",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/structured-output",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/structured-output.md",
+      "sourcePath": "src/oss/langchain/frontend/structured-output.mdx",
+      "description": "Render structured agent responses with custom UI components instead of plain text"
+    },
+    {
+      "slug": "frontend/message-queues",
+      "title": "Message queues",
+      "titleZh": "消息队列",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/message-queues",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/message-queues.md",
+      "sourcePath": "src/oss/langchain/frontend/message-queues.mdx",
+      "description": "Queue multiple messages and manage them while the agent processes sequentially"
+    },
+    {
+      "slug": "frontend/join-rejoin",
+      "title": "Join & rejoin streams",
+      "titleZh": "加入与重新加入流",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/join-rejoin",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/join-rejoin.md",
+      "sourcePath": "src/oss/langchain/frontend/join-rejoin.mdx",
+      "description": "Disconnect from and reconnect to running agent streams"
+    },
+    {
+      "slug": "frontend/time-travel",
+      "title": "Time travel",
+      "titleZh": "时间回溯",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/time-travel",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/time-travel.md",
+      "sourcePath": "src/oss/langchain/frontend/time-travel.mdx",
+      "description": "Inspect, navigate, and resume from any checkpoint in the conversation history"
+    },
+    {
+      "slug": "frontend/generative-ui-overview",
+      "title": "Generative UI overview",
+      "titleZh": "生成式界面概览",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/generative-ui-overview",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/generative-ui-overview.md",
+      "sourcePath": "src/oss/langchain/frontend/generative-ui-overview.mdx",
+      "description": "Understand the generative UI spectrum from controlled to declarative to open-ended interfaces"
+    },
+    {
+      "slug": "frontend/controlled-generative-ui",
+      "title": "Controlled generative UI",
+      "titleZh": "受控式生成界面",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/controlled-generative-ui",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/controlled-generative-ui.md",
+      "sourcePath": "src/oss/langchain/frontend/controlled-generative-ui.mdx",
+      "description": "Render agent output with components you author using components as tools, tool-call rendering, state rendering, and reasoning"
+    },
+    {
+      "slug": "frontend/declarative-generative-ui",
+      "title": "Declarative generative UI",
+      "titleZh": "声明式生成界面",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/declarative-generative-ui",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/declarative-generative-ui.md",
+      "sourcePath": "src/oss/langchain/frontend/declarative-generative-ui.mdx",
+      "description": "Compose agent-generated interfaces from a registered component catalog using json-render and A2UI"
+    },
+    {
+      "slug": "frontend/open-ended-generative-ui",
+      "title": "Open-ended generative UI",
+      "titleZh": "开放式生成界面",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/open-ended-generative-ui",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/open-ended-generative-ui.md",
+      "sourcePath": "src/oss/langchain/frontend/open-ended-generative-ui.mdx",
+      "description": "Render UI created outside your application, such as sandboxed MCP Apps, at the open end of the generative UI spectrum"
+    },
+    {
+      "slug": "frontend/integrations/overview",
+      "title": "Overview",
+      "titleZh": "集成概览",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/overview",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/overview.md",
+      "sourcePath": "src/oss/langchain/frontend/integrations/overview.mdx",
+      "description": "Connect useStream to any React UI component library or generative UI framework"
+    },
+    {
+      "slug": "frontend/integrations/copilotkit",
+      "title": "CopilotKit",
+      "titleZh": "CopilotKit",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/copilotkit",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/copilotkit.md",
+      "sourcePath": "src/oss/langchain/frontend/integrations/copilotkit.mdx",
+      "description": "Use CopilotKit with LangGraph, Deep Agents, and React with custom endpoints, the Python AG-UI bridge, structured generative UI, and messaging-platform channels"
+    },
+    {
+      "slug": "frontend/integrations/ai-elements",
+      "title": "AI Elements",
+      "titleZh": "AI Elements",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/ai-elements",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/ai-elements.md",
+      "sourcePath": "src/oss/langchain/frontend/integrations/ai-elements.mdx",
+      "description": "Composable shadcn/ui-based components for AI chat interfaces with useStream"
+    },
+    {
+      "slug": "frontend/integrations/assistant-ui",
+      "title": "assistant-ui",
+      "titleZh": "assistant-ui",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/assistant-ui",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/assistant-ui.md",
+      "sourcePath": "src/oss/langchain/frontend/integrations/assistant-ui.mdx",
+      "description": "Headless React AI chat framework with a full runtime layer, bridged to useStream"
+    },
+    {
+      "slug": "frontend/integrations/openui",
+      "title": "OpenUI",
+      "titleZh": "OpenUI",
+      "source": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/openui",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/frontend/integrations/openui.md",
+      "sourcePath": "src/oss/langchain/frontend/integrations/openui.mdx",
+      "description": "Generate complete, interactive dashboards and reports using the OpenUI component library and openui-lang"
+    },
+    {
+      "slug": "guardrails",
+      "title": "Guardrails",
+      "titleZh": "护栏",
+      "source": "https://docs.langchain.com/oss/python/langchain/guardrails",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/guardrails.md",
+      "sourcePath": "src/oss/langchain/guardrails.mdx",
+      "description": "Implement safety checks and content filtering for your agents"
+    },
+    {
+      "slug": "runtime",
+      "title": "Runtime",
+      "titleZh": "运行时",
+      "source": "https://docs.langchain.com/oss/python/langchain/runtime",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/runtime.md",
+      "sourcePath": "src/oss/langchain/runtime.mdx",
+      "description": ""
+    },
+    {
+      "slug": "context-engineering",
+      "title": "Context engineering in agents",
+      "titleZh": "智能体的上下文工程",
+      "source": "https://docs.langchain.com/oss/python/langchain/context-engineering",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/context-engineering.md",
+      "sourcePath": "src/oss/langchain/context-engineering.mdx",
+      "description": ""
+    },
+    {
+      "slug": "mcp/index",
+      "title": "Model Context Protocol (MCP)",
+      "titleZh": "模型上下文协议（MCP）",
+      "source": "https://docs.langchain.com/oss/python/langchain/mcp/index",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/mcp/index.md",
+      "sourcePath": "src/oss/langchain/mcp/index.mdx",
+      "description": "Connect LangChain agents to MCP servers with MCPAdapter."
+    },
+    {
+      "slug": "mcp/tools",
+      "title": "Tools",
+      "titleZh": "MCP 工具",
+      "source": "https://docs.langchain.com/oss/python/langchain/mcp/tools",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/mcp/tools.md",
+      "sourcePath": "src/oss/langchain/mcp/tools.mdx",
+      "description": "Load MCP tools into LangChain agents, control their execution, and handle server results and requests."
+    },
+    {
+      "slug": "mcp/connections",
+      "title": "Connections",
+      "titleZh": "MCP 连接",
+      "source": "https://docs.langchain.com/oss/python/langchain/mcp/connections",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/mcp/connections.md",
+      "sourcePath": "src/oss/langchain/mcp/connections.mdx",
+      "description": "Connection lifecycle, multiple servers, deployment scaling, protocol eras, and caching for MCP in LangChain."
+    },
+    {
+      "slug": "mcp/auth",
+      "title": "Authentication",
+      "titleZh": "MCP 身份验证",
+      "source": "https://docs.langchain.com/oss/python/langchain/mcp/auth",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/mcp/auth.md",
+      "sourcePath": "src/oss/langchain/mcp/auth.mdx",
+      "description": "Authenticate MCP connections with bearer tokens, OAuth 2.1, or per-user credentials in LangChain."
+    },
+    {
+      "slug": "human-in-the-loop",
+      "title": "Human-in-the-loop",
+      "titleZh": "人在回路",
+      "source": "https://docs.langchain.com/oss/python/langchain/human-in-the-loop",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/human-in-the-loop.md",
+      "sourcePath": "src/oss/langchain/human-in-the-loop.mdx",
+      "description": ""
+    },
+    {
+      "slug": "multi-agent/index",
+      "title": "Multi-agent",
+      "titleZh": "多智能体",
+      "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/index",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/index.md",
+      "sourcePath": "src/oss/langchain/multi-agent/index.mdx",
+      "description": ""
+    },
+    {
+      "slug": "multi-agent/subagents",
+      "title": "Subagents",
+      "titleZh": "子智能体",
+      "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents.md",
+      "sourcePath": "src/oss/langchain/multi-agent/subagents.mdx",
+      "description": ""
+    },
+    {
+      "slug": "multi-agent/handoffs",
+      "title": "Handoffs",
+      "titleZh": "交接",
+      "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs.md",
+      "sourcePath": "src/oss/langchain/multi-agent/handoffs.mdx",
+      "description": ""
+    },
+    {
+      "slug": "multi-agent/skills",
+      "title": "Skills",
+      "titleZh": "技能",
+      "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/skills",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/skills.md",
+      "sourcePath": "src/oss/langchain/multi-agent/skills.mdx",
+      "description": ""
+    },
+    {
+      "slug": "multi-agent/router",
+      "title": "Router",
+      "titleZh": "路由器",
+      "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/router",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/router.md",
+      "sourcePath": "src/oss/langchain/multi-agent/router.mdx",
+      "description": ""
+    },
+    {
+      "slug": "multi-agent/custom-workflow",
+      "title": "Custom workflow",
+      "titleZh": "自定义工作流",
+      "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/custom-workflow",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/custom-workflow.md",
+      "sourcePath": "src/oss/langchain/multi-agent/custom-workflow.mdx",
+      "description": ""
+    },
+    {
+      "slug": "retrieval",
+      "title": "Retrieval",
+      "titleZh": "检索",
+      "source": "https://docs.langchain.com/oss/python/deepagents/retrieval",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/deepagents/retrieval.md",
+      "sourcePath": "src/oss/deepagents/retrieval.mdx",
+      "description": ""
+    },
+    {
+      "slug": "long-term-memory",
+      "title": "Long-term memory",
+      "titleZh": "长期记忆",
+      "source": "https://docs.langchain.com/oss/python/langchain/long-term-memory",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/long-term-memory.md",
+      "sourcePath": "src/oss/langchain/long-term-memory.mdx",
+      "description": "Add long-term memory to LangChain agents to store and recall data across conversations and sessions"
+    },
+    {
+      "slug": "studio",
+      "title": "LangSmith Studio",
+      "titleZh": "LangSmith Studio",
+      "source": "https://docs.langchain.com/oss/python/langchain/studio",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/studio.md",
+      "sourcePath": "src/oss/langchain/studio.mdx",
+      "description": ""
+    },
+    {
+      "slug": "test/index",
+      "title": "Test",
+      "titleZh": "测试概览",
+      "source": "https://docs.langchain.com/oss/python/langchain/test/index",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/test/index.md",
+      "sourcePath": "src/oss/langchain/test/index.mdx",
+      "description": "Strategies for testing LangChain agents, including unit tests, integration tests, and trajectory evaluations."
+    },
+    {
+      "slug": "test/unit-testing",
+      "title": "Unit testing",
+      "titleZh": "单元测试",
+      "source": "https://docs.langchain.com/oss/python/langchain/test/unit-testing",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/test/unit-testing.md",
+      "sourcePath": "src/oss/langchain/test/unit-testing.mdx",
+      "description": "Test agent logic without API calls using fake chat models and in-memory persistence."
+    },
+    {
+      "slug": "test/integration-testing",
+      "title": "Integration testing",
+      "titleZh": "集成测试",
+      "source": "https://docs.langchain.com/oss/python/langchain/test/integration-testing",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/test/integration-testing.md",
+      "sourcePath": "src/oss/langchain/test/integration-testing.mdx",
+      "description": "Test agents with real LLM APIs by organizing tests, managing keys, handling flakiness, and controlling costs."
+    },
+    {
+      "slug": "test/evals",
+      "title": "Agent Evals",
+      "titleZh": "智能体评估",
+      "source": "https://docs.langchain.com/oss/python/langchain/test/evals",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/test/evals.md",
+      "sourcePath": "src/oss/langchain/test/evals.mdx",
+      "description": "Evaluate agent trajectories using deterministic matching or LLM-as-judge evaluators with AgentEvals and LangSmith."
+    },
+    {
+      "slug": "ui",
+      "title": "Agent Chat UI",
+      "titleZh": "智能体聊天界面",
+      "source": "https://docs.langchain.com/oss/python/langchain/ui",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/ui.md",
+      "sourcePath": "src/oss/langchain/ui.mdx",
+      "description": ""
+    },
+    {
+      "slug": "deploy",
+      "title": "Deployment",
+      "titleZh": "部署",
+      "source": "https://docs.langchain.com/oss/python/langchain/deploy",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/deploy.md",
+      "sourcePath": "src/oss/langchain/deploy.mdx",
+      "description": "Deploy LangChain agents to production with LangSmith Cloud or JavaScript frameworks and hosting platforms."
+    },
+    {
+      "slug": "observability",
+      "title": "LangSmith Observability",
+      "titleZh": "LangSmith 可观测性",
+      "source": "https://docs.langchain.com/oss/python/langchain/observability",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/observability.md",
+      "sourcePath": "src/oss/langchain/observability.mdx",
+      "description": ""
+    },
+    {
+      "slug": "academy",
+      "title": "LangChain Academy",
+      "titleZh": "LangChain 学院",
+      "source": "https://docs.langchain.com/oss/python/langchain/academy",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/academy.md",
+      "sourcePath": "src/oss/langchain/academy.mdx",
+      "description": ""
+    },
+    {
+      "slug": "component-architecture",
+      "title": "Component architecture",
+      "titleZh": "组件架构",
+      "source": "https://docs.langchain.com/oss/python/langchain/component-architecture",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/component-architecture.md",
+      "sourcePath": "src/oss/langchain/component-architecture.mdx",
+      "description": ""
+    },
+    {
+      "slug": "deep-agent-from-scratch",
+      "title": "Build a data analysis agent from scratch",
+      "titleZh": "从头构建数据分析智能体",
+      "source": "https://docs.langchain.com/oss/python/langchain/deep-agent-from-scratch",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/deep-agent-from-scratch.md",
+      "sourcePath": "src/oss/langchain/deep-agent-from-scratch.mdx",
+      "description": "Build a data analysis agent step by step using create_agent and Deep Agents middleware."
+    },
+    {
+      "slug": "get-help",
+      "title": "Get help",
+      "titleZh": "获取帮助",
+      "source": "https://docs.langchain.com/oss/python/langchain/get-help",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/get-help.md",
+      "sourcePath": "src/oss/langchain/get-help.mdx",
+      "description": ""
+    },
+    {
+      "slug": "knowledge-base",
+      "title": "Build a semantic search engine with LangChain",
+      "titleZh": "构建语义搜索引擎",
+      "source": "https://docs.langchain.com/oss/python/langchain/knowledge-base",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/knowledge-base.md",
+      "sourcePath": "src/oss/langchain/knowledge-base.mdx",
+      "description": ""
+    },
+    {
+      "slug": "multi-agent/handoffs-customer-support",
+      "title": "Build customer support with handoffs",
+      "titleZh": "用交接构建客服智能体",
+      "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs-customer-support",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs-customer-support.md",
+      "sourcePath": "src/oss/langchain/multi-agent/handoffs-customer-support.mdx",
+      "description": ""
+    },
+    {
+      "slug": "multi-agent/router-knowledge-base",
+      "title": "Build a multi-source knowledge base with routing",
+      "titleZh": "用路由构建多源知识库",
+      "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/router-knowledge-base",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/router-knowledge-base.md",
+      "sourcePath": "src/oss/langchain/multi-agent/router-knowledge-base.mdx",
+      "description": ""
+    },
+    {
+      "slug": "multi-agent/skills-sql-assistant",
+      "title": "Build a SQL assistant with on-demand skills",
+      "titleZh": "用技能构建 SQL 助手",
+      "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/skills-sql-assistant",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/skills-sql-assistant.md",
+      "sourcePath": "src/oss/langchain/multi-agent/skills-sql-assistant.mdx",
+      "description": ""
+    },
+    {
+      "slug": "multi-agent/subagents-personal-assistant",
+      "title": "Build a personal assistant with subagents",
+      "titleZh": "用子智能体构建个人助理",
+      "source": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents-personal-assistant",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents-personal-assistant.md",
+      "sourcePath": "src/oss/langchain/multi-agent/subagents-personal-assistant.mdx",
+      "description": ""
+    },
+    {
+      "slug": "sql-agent",
+      "title": "Build a SQL agent",
+      "titleZh": "构建 SQL 智能体",
+      "source": "https://docs.langchain.com/oss/python/langchain/sql-agent",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/sql-agent.md",
+      "sourcePath": "src/oss/langchain/sql-agent.mdx",
+      "description": ""
+    },
+    {
+      "slug": "voice-agent",
+      "title": "Build a voice agent with LangChain",
+      "titleZh": "构建语音智能体",
+      "source": "https://docs.langchain.com/oss/python/langchain/voice-agent",
+      "sourceMarkdown": "https://docs.langchain.com/oss/python/langchain/voice-agent.md",
+      "sourcePath": "src/oss/langchain/voice-agent.mdx",
+      "description": ""
+    }
+  ],
+  "scope": "Agent Development Lifecycle / Build / Python / LangChain",
+  "license": "MIT",
+  "repo": "https://github.com/langchain-ai/docs",
+  "commit": "04d4d4a45cb57537c3d6e977f25333f2c5a4881b"
+}

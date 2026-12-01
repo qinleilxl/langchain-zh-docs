@@ -1,0 +1,73 @@
+<!--
+Localized from langchain-ai/docs/src/oss/images/middleware_final.png.
+
+MIT License
+
+Copyright (c) 2025 LangChain
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 640 623" width="640" height="623" role="img" aria-labelledby="flow-title flow-description">
+  <title id="flow-title">智能体的中间件执行流程</title>
+  <desc id="flow-description">请求经过 before_agent 和 before_model，再进入 wrap_model_call 中的模型，随后运行 after_model。随后可以通过 wrap_tool_call 执行工具并回到 before_model，也可直接运行 after_agent 并返回结果。</desc>
+  <defs>
+    <marker id="middleware-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#62B7FF"/>
+    </marker>
+  </defs>
+  <rect width="640" height="623" rx="20" fill="#000914"/>
+  <g fill="#251A49" stroke="#C7AEFF" stroke-width="2.5">
+    <rect x="237" y="26" width="166" height="40" rx="20"/>
+    <rect x="202" y="108" width="236" height="45" rx="10"/>
+    <rect x="202" y="194" width="236" height="45" rx="10"/>
+    <rect x="35" y="284" width="251" height="89" rx="17"/>
+    <rect x="354" y="284" width="251" height="89" rx="17"/>
+    <rect x="202" y="418" width="236" height="45" rx="10"/>
+    <rect x="202" y="505" width="236" height="45" rx="10"/>
+    <rect x="237" y="577" width="166" height="40" rx="20"/>
+  </g>
+  <g fill="#34285D" stroke="#BCA9F0" stroke-width="1.5">
+    <rect x="92" y="329" width="136" height="32" rx="6"/>
+    <rect x="412" y="329" width="136" height="32" rx="6"/>
+  </g>
+  <g fill="none" stroke="#62B7FF" stroke-width="1.5" marker-end="url(#middleware-arrow)">
+    <path d="M320 66 V105"/>
+    <path d="M320 153 V192"/>
+    <path d="M438 217 L480 282"/>
+    <path d="M480 373 L438 440"/>
+    <path d="M202 440 L162 375" stroke-dasharray="5 4"/>
+    <path d="M162 284 L202 218"/>
+    <path d="M320 463 V503" stroke-dasharray="5 4"/>
+    <path d="M320 550 V575"/>
+  </g>
+  <g text-anchor="middle" fill="#F4EFFF" font-size="21" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="320" y="53">请求</text>
+    <text x="160" y="352" font-size="17">工具</text>
+    <text x="480" y="352" font-size="17">模型</text>
+    <text x="320" y="604">结果</text>
+  </g>
+  <g text-anchor="middle" fill="#F4EFFF" font-size="20" font-family="ui-monospace, Menlo, Consolas, monospace">
+    <text x="320" y="137">before_agent</text>
+    <text x="320" y="223">before_model</text>
+    <text x="160" y="315" font-size="18">wrap_tool_call</text>
+    <text x="480" y="315" font-size="18">wrap_model_call</text>
+    <text x="320" y="446">after_model</text>
+    <text x="320" y="533">after_agent</text>
+  </g>
+</svg>

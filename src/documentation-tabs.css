@@ -1,0 +1,19 @@
+/* Content tabs keep the underline, spacing and scroll layout of the official
+   docs. Existing code-group styles are shared with provider tabs. */
+.doc-tabs{min-width:0;max-width:100%;margin:20px 0 26px}
+.doc-tabs>[role=tablist]{display:none;overflow-x:auto;max-width:100%;min-width:0;gap:24px;border-bottom:1px solid var(--line);scrollbar-width:thin;scrollbar-color:var(--code-scroll-thumb) transparent}
+.doc-tabs[data-tabs-ready]>[role=tablist]{display:flex}
+.doc-tabs>[role=tablist]>[role=tab]{flex:none;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted);font:600 14px/1.4 var(--sans);padding:10px 0 8px;white-space:nowrap}
+.doc-tabs>[role=tablist]>[role=tab]:hover,.doc-tabs>[role=tablist]>[role=tab][aria-selected=true]{color:var(--heading)}
+.doc-tabs>[role=tablist]>[role=tab][aria-selected=true]{border-bottom-color:var(--accent)}
+.doc-tabs>[role=tablist]>[role=tab]:focus-visible{outline-offset:-3px}
+.doc-tabs>[role=tabpanel]{min-width:0;max-width:100%;padding-top:3px}
+.doc-tabs>[role=tabpanel]>:last-child{margin-bottom:0}
+.prose .doc-tabs .doc-tab-fallback-label{font-weight:600;margin:12px 0 6px}
+[data-documentation-tabs][data-tabs-ready]>[role=tabpanel]>.doc-tab-fallback-label{display:none}
+.prose .doc-tabs>[role=tabpanel]>p:has(>img){border:1px solid var(--line);border-radius:16px;padding:10px}
+.prose .doc-tabs>[role=tabpanel]>p:has(>img)>img{display:block;margin-inline:auto;max-width:100%}
+.code-group[data-documentation-tabs]:not([data-tabs-ready]) [role=tab]{display:none}
+.prose .code-group .doc-tab-fallback-label{font:600 12px/1.4 var(--sans);margin:0;padding:8px 16px;background:var(--surface)}
+.code-group[data-documentation-tabs]:not([data-tabs-ready]) [role=tabpanel]+[role=tabpanel]{border-top:1px solid var(--code-border)}
+@media(max-width:620px){.doc-tabs>[role=tablist]{gap:18px}}

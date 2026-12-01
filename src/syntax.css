@@ -1,0 +1,5 @@
+.shiki span{color:var(--shiki-light,inherit);font-weight:var(--shiki-light-font-weight,inherit);text-decoration:var(--shiki-light-text-decoration,none)}
+:root[data-theme=dark] .shiki span{color:var(--shiki-dark,inherit);font-weight:var(--shiki-dark-font-weight,inherit);text-decoration:var(--shiki-dark-text-decoration,none)}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .shiki span{color:var(--shiki-dark,inherit);font-weight:var(--shiki-dark-font-weight,inherit);text-decoration:var(--shiki-dark-text-decoration,none)}
+}

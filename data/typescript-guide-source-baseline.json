@@ -1,0 +1,512 @@
+{
+  "scope": "TypeScript LangChain guide translations added after initial 8 of 71",
+  "guideInventoryCommit": "04d4d4a45cb57537c3d6e977f25333f2c5a4881b",
+  "verifiedDate": "2026-11-14",
+  "pages": [
+    {
+      "slug": "typescript/academy",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/academy",
+      "retrieved": "https://raw.githubusercontent.com/langchain-ai/docs/04d4d4a45cb57537c3d6e977f25333f2c5a4881b/src/oss/langchain/academy.mdx",
+      "sha256": "5b82222ff3358c298886e7f3200f5d78eee53c2f55fd08054b3261905cc8f897",
+      "bytes": 83,
+      "sourceType": "pinned MDX redirect",
+      "redirectDestination": "https://academy.langchain.com/"
+    },
+    {
+      "slug": "typescript/changelog-js",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/changelog-js",
+      "retrieved": "https://docs.langchain.com/oss/javascript/releases/changelog.md",
+      "sha256": "9328ae4c69f2334683e8716acd6af2a5fbb93ccd0869c445978d268026a20bc1",
+      "bytes": 15480,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/component-architecture",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/component-architecture",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/component-architecture.md",
+      "sha256": "486d7d6575c284a1c64eb66ceb8474ec8aa7108d090ad0304ca2057de3e9c780",
+      "bytes": 6342,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/context-engineering",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/context-engineering",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/context-engineering.md",
+      "sha256": "aa76b7dd763b1504a745c05446d7c47550be2ca91a1f384718165888c316d2f2",
+      "bytes": 37834,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/deep-agent-from-scratch",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/deep-agent-from-scratch",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/deep-agent-from-scratch.md",
+      "sha256": "cafcf4f1dab8ee9756a0c0aa8d5975bb26d0390d5e6cb8ef0340ef4745692371",
+      "bytes": 34274,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/deploy",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/deploy",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/deploy.md",
+      "sha256": "2fcfba8198a55020cb8c425a462950f50be9e771ac4be2540286f3f97a228762",
+      "bytes": 7304,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/event-streaming",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/event-streaming",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/event-streaming.md",
+      "sha256": "a2fb4556ef9e6038c6bbea8e0ca5c418ea0261e56f44b3c3e78e7cf4473bb751",
+      "bytes": 11160,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/branching-chat",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/branching-chat",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/branching-chat.md",
+      "sha256": "301479fedb1235f09d76325b431971305b1bf9dfa5f82a894fd17859338e3844",
+      "bytes": 9910,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/controlled-generative-ui",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/controlled-generative-ui",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/controlled-generative-ui.md",
+      "sha256": "6484543427785250a104a72a995b13c31647f809aa71aa04884d86ca69476a2a",
+      "bytes": 4822,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/declarative-generative-ui",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/declarative-generative-ui",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/declarative-generative-ui.md",
+      "sha256": "9e82effd337a24779cc33ee781d48b511bccb93f679f5b81b7f19b9f1106810a",
+      "bytes": 14098,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/generative-ui-overview",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/generative-ui-overview",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/generative-ui-overview.md",
+      "sha256": "e4bafed102d71a691d5d84be737186c8457f4ad1934d50c19cf8773d47c4fede",
+      "bytes": 6495,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/headless-tools",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/headless-tools",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/headless-tools.md",
+      "sha256": "943a7692acd3a4203082a31a8ea729a2d7ee6e92f4b67f983745f371103c08d3",
+      "bytes": 9902,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/human-in-the-loop",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/human-in-the-loop",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/human-in-the-loop.md",
+      "sha256": "02d0ce625c0d5bd24af82af683515abff026cec71b743bf3d888d10f74ccb296",
+      "bytes": 21123,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/integrations/ai-elements",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/integrations/ai-elements",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/integrations/ai-elements.md",
+      "sha256": "7cfdfaa9beacdb6cac28bf69ac897d55fd5c37225af37117a9e2267ed17f2c6e",
+      "bytes": 6238,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/integrations/assistant-ui",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/integrations/assistant-ui",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/integrations/assistant-ui.md",
+      "sha256": "6cea6d2d932f0125b42ec48d6d6746ec239b7a171acc18c894ee2b4ba3de046f",
+      "bytes": 6603,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/integrations/copilotkit",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/integrations/copilotkit",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/integrations/copilotkit.md",
+      "sha256": "71bf9d73805e22ddfb8eb5cf24b0c506ec55892723b054da88582712333cd661",
+      "bytes": 24603,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/integrations/openui",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/integrations/openui",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/integrations/openui.md",
+      "sha256": "faf85b0547bc775b46f23f92e0a0691ff67ea65a21c73b189f49330b55e94288",
+      "bytes": 27254,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/integrations/overview",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/integrations/overview",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/integrations/overview.md",
+      "sha256": "284a2b3c4562347cc2dba121410658b515e51f6cafb9198bf3602aa3d3f9a7d3",
+      "bytes": 3773,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/join-rejoin",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/join-rejoin",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/join-rejoin.md",
+      "sha256": "f3cf66b5398ba9820b449c6c64272db08ad89360d71d76adbb522ce94e2db5f3",
+      "bytes": 10284,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/markdown-messages",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/markdown-messages",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/markdown-messages.md",
+      "sha256": "34f5d4a3190b56182a414bc6ea7beb40290bfec1d5b9c3aae724fefe33262d9a",
+      "bytes": 10405,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/message-queues",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/message-queues",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/message-queues.md",
+      "sha256": "8f0767a74f2e96192333534f881fd65d2e1138304de4a8a3b4966c8906015108",
+      "bytes": 12693,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/open-ended-generative-ui",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/open-ended-generative-ui",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/open-ended-generative-ui.md",
+      "sha256": "10b53480aba4c9e7a3808d1fe713081d884fa91c176ebfbe394916fa0863a652",
+      "bytes": 3631,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/overview",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/overview",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/overview.md",
+      "sha256": "07243c9835027212bb17790633ebab9387a81f517fc9090a2fa7408e73b400db",
+      "bytes": 10460,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/reasoning-tokens",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/reasoning-tokens",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/reasoning-tokens.md",
+      "sha256": "eb3dd53472d7288783d5a11782445cd25720b85d5cc02477f3847ded5edb266c",
+      "bytes": 11387,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/structured-output",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/structured-output",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/structured-output.md",
+      "sha256": "77a67b2d96688a51737d810f37ad4d5386e5842ddff862e2b435abe34ac50e27",
+      "bytes": 11847,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/time-travel",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/time-travel",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/time-travel.md",
+      "sha256": "283331a6db846a070e832a08078351326d2c1fc96ca6451b77e20c1f45eb60a1",
+      "bytes": 17289,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/frontend/tool-calling",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/frontend/tool-calling",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/frontend/tool-calling.md",
+      "sha256": "7924c64ed08bddd3a46b710c07abfda5b8578077b1230a9c54178b43bcbbf300",
+      "bytes": 11248,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/get-help",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/get-help",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/get-help.md",
+      "sha256": "91bfb7c521d2c337b019e228e3240e97ce814077479a45ddaa19a2e6fce8d721",
+      "bytes": 2248,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/guardrails",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/guardrails",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/guardrails.md",
+      "sha256": "135fe96c85c7e96f8036cde56de1c3ad922d1c2c14a705c2df27c36fbb565d5c",
+      "bytes": 12539,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/human-in-the-loop",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/human-in-the-loop",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/human-in-the-loop.md",
+      "sha256": "7eb0ff999c9281fe2dd5ee989d13aaf2e8e891efdc39dc16fd0cb05242fb8381",
+      "bytes": 40839,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/knowledge-base",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/knowledge-base",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/knowledge-base.md",
+      "sha256": "e2af8ff632552a67b781e94d0a1b7e714e9d776c3d9c5cf4f91ed42e8834a7a3",
+      "bytes": 22785,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/long-term-memory",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/long-term-memory",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/long-term-memory.md",
+      "sha256": "46eb33df7ad8c022f0148a5c788af2efe433f0993ec3560edd9c3fd356f258c4",
+      "bytes": 59341,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/mcp/auth",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/mcp/auth",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/mcp/auth.md",
+      "sha256": "a71a7ffe9d3b0dc068daf4bc4fb7ff7bd16bf51483c8da4ae17b5dd1799a1174",
+      "bytes": 15378,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/mcp/connections",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/mcp/connections",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/mcp/connections.md",
+      "sha256": "9156c565af347d8ef5d6e31c57b0f0def29bee1f97c3b0eb85da711c29fd5da2",
+      "bytes": 10453,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/mcp/index",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/mcp/index",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/mcp/index.md",
+      "sha256": "9d8b9c367f8409fe92b57d41c6c5c9d108d2d0ae91e2bb94e9669aaed335bbb2",
+      "bytes": 8011,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/mcp/tools",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/mcp/tools",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/mcp/tools.md",
+      "sha256": "e9ee49ef835c9d93867d6fde3bf848f5f2110b9ef13e7e9075177d04470c8f13",
+      "bytes": 19706,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/middleware/built-in",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/middleware/built-in",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/middleware/built-in.md",
+      "sha256": "13b1a2c5956a688ec8f1f6c8fba154920d6c6484f2a37a9399b9017c4e0439a3",
+      "bytes": 70130,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/middleware/custom",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/middleware/custom",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/middleware/custom.md",
+      "sha256": "15b1f9a780288177c04453d48c4677ccc04dc134c031efc1d8409309884551b0",
+      "bytes": 29158,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/middleware/overview",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/middleware/overview",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/middleware/overview.md",
+      "sha256": "dda879ba2123c1b26c35ad7c8a76799a4800ce750a1a4e88643348413e5ad331",
+      "bytes": 5183,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/multi-agent/custom-workflow",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/custom-workflow",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/custom-workflow.md",
+      "sha256": "333dbbf861853342a5ce544efeb8a4a673f2829924640ff647ae4306e6b78def",
+      "bytes": 9518,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/multi-agent/handoffs",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/handoffs",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/handoffs.md",
+      "sha256": "8349420b460432c66f964dcec88cca607a5c1ff92be683f2f7486f58b4fd7602",
+      "bytes": 19869,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/multi-agent/handoffs-customer-support",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/handoffs-customer-support",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/handoffs-customer-support.md",
+      "sha256": "3ea2b16aabab6143081482d16f1b962b73fa27aaa72dff713e2347d3d264548f",
+      "bytes": 36200,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/multi-agent/index",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/index",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/index.md",
+      "sha256": "7a67e702460adc6e063a77d1f78d70210c64a0d4a7a7d812a09733a81f26efbb",
+      "bytes": 16516,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/multi-agent/router",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/router",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/router.md",
+      "sha256": "6a3221b517066a9ca0be1daf10c6b15b842da5b20240522baa6027e8d97461aa",
+      "bytes": 7487,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/multi-agent/router-knowledge-base",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/router-knowledge-base",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/router-knowledge-base.md",
+      "sha256": "75c429b421f0f56662fb2193c3efdf71ef44ed6c41de6542e9b6e79b70071831",
+      "bytes": 38402,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/multi-agent/skills",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/skills",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/skills.md",
+      "sha256": "9f0c973b4723ad79a16fcfdb9063e2c31afae38d4f4fd2f167ce19f0e034867c",
+      "bytes": 5590,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/multi-agent/skills-sql-assistant",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/skills-sql-assistant",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/skills-sql-assistant.md",
+      "sha256": "8f5a2cdf38aa09870fc08971010edf3447f44fb706fd62918d594d78425798d9",
+      "bytes": 44663,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/multi-agent/subagents",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/subagents",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/subagents.md",
+      "sha256": "11eb1a86c4b3ba9de325952017bc38ae9b522c90aae96bb8bcfdffdd58f9f1df",
+      "bytes": 25608,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/multi-agent/subagents-personal-assistant",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/subagents-personal-assistant",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/multi-agent/subagents-personal-assistant.md",
+      "sha256": "f99747a97271b8ec1a870e3e39a695bbc90c5dfae2351b815265b377ebcd9260",
+      "bytes": 46872,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/observability",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/observability",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/observability.md",
+      "sha256": "1ac6cc045f6e9acfb2ebe5a1cd04f5311d4665750463b2c018d4a72e8ebf6d81",
+      "bytes": 6003,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/philosophy",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/philosophy",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/philosophy.md",
+      "sha256": "1579622c44cc9300155b568e46d6ca223eafbf9c2a232f86944a075efa0de222",
+      "bytes": 8162,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/retrieval",
+      "source": "https://docs.langchain.com/oss/javascript/deepagents/retrieval",
+      "retrieved": "https://docs.langchain.com/oss/javascript/deepagents/retrieval.md",
+      "sha256": "0af92e8ab292bfb8ba8ddd58a8bc04ce94188319d0ed13c7e97f8086fddd3ba1",
+      "bytes": 14464,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/runtime",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/runtime",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/runtime.md",
+      "sha256": "fc1fd0954a9377bbd6ac81c4c815ebad9d9f3a3fcc5fbbd0c05db920bac36498",
+      "bytes": 8030,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/short-term-memory",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/short-term-memory",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/short-term-memory.md",
+      "sha256": "e7f71d3f791754ce4e7a07f817a720624cd30b77880ab17e82098e42c6de7ead",
+      "bytes": 29906,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/sql-agent",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/sql-agent",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/sql-agent.md",
+      "sha256": "f8c57188e839dc4308368d0171f98e70b2073e64ee76ff636ca3fcf0bffd94ba",
+      "bytes": 55344,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/streaming",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/streaming",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/streaming.md",
+      "sha256": "63aaf7888709a5a38d5657ca3bf075b1e59bf960c2b02f630aedf05ede9f267a",
+      "bytes": 25126,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/studio",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/studio",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/studio.md",
+      "sha256": "c896848c0087cd3559cd2bd635c741a51b619264ea7c1776993472c6bbcafbe7",
+      "bytes": 7456,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/test/evals",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/test/evals",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/test/evals.md",
+      "sha256": "82ae0fa73859cffb310708bd16474bd374f9d056f1e27b009514e2f4d4435abf",
+      "bytes": 14851,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/test/index",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/test/index",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/test/index.md",
+      "sha256": "6d9ebd99fcad8eb2b13447217ae4c8935eb9ddbd07f0c22738af52850bb77222",
+      "bytes": 2526,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/test/integration-testing",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/test/integration-testing",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/test/integration-testing.md",
+      "sha256": "9daeaf8170a733448437027553e098941ac2c8dba22cc4ca6412e9ea72085dbc",
+      "bytes": 11079,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/test/unit-testing",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/test/unit-testing",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/test/unit-testing.md",
+      "sha256": "b6e4deb6bcc4dd5ce74ec0b6703c254ec0367e6ee4eb3fdfac3f76abcf7aef82",
+      "bytes": 13374,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/ui",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/ui",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/ui.md",
+      "sha256": "ddc6c6553971505b6e30f071d13b3b910d0e54faf728d37c64485e0ae5a317ad",
+      "bytes": 3460,
+      "sourceType": "text/markdown; charset=utf-8"
+    },
+    {
+      "slug": "typescript/voice-agent",
+      "source": "https://docs.langchain.com/oss/javascript/langchain/voice-agent",
+      "retrieved": "https://docs.langchain.com/oss/javascript/langchain/voice-agent.md",
+      "sha256": "1b403ad92d9eeb2adf7f199b92180e4276ef116309d560a6716e9fbaaee90474",
+      "bytes": 19335,
+      "sourceType": "text/markdown; charset=utf-8"
+    }
+  ]
+}

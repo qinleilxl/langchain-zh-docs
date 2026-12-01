@@ -1,0 +1,20 @@
+---
+source: https://reference.langchain.com/python/langgraph/pregel/_read/PregelNode/is_error_handler
+title: is_error_handler
+kind: property
+descriptionZh: 此节点是否注册为错误处理节点。
+qualifiedName: langgraph.pregel._read.PregelNode.is_error_handler
+version: 1.2.22
+sourceDate: 2026-11-14
+codeSource: https://github.com/langchain-ai/langgraph/blob/08a2016953789a4f579b4d36bd1967941ec62012/libs/langgraph/langgraph/pregel/_read.py#L185
+licenseSource: https://github.com/langchain-ai/langgraph/blob/08a2016953789a4f579b4d36bd1967941ec62012/LICENSE
+status: translated
+---
+
+此节点是否注册为错误处理节点。
+
+## 签名 {#signature}
+
+```python
+is_error_handler: bool
+```

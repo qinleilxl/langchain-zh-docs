@@ -1,0 +1,56 @@
+<!--
+Localized from langchain-ai/docs/src/oss/images/agent_model_harness.svg.
+
+MIT License
+
+Copyright (c) 2025 LangChain
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN">
+  <title>智能体的模型与编排框架</title>
+  <rect width="1200" height="760" fill="#000914" />
+
+  <rect x="56" y="30" width="470" height="74" rx="10" fill="#1A1334" stroke="#9B7BDB" stroke-width="3" />
+  <text x="291" y="78" text-anchor="middle" fill="#E5DBFF" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="32">智能体 = 模型 + 编排框架</text>
+  <ellipse cx="600" cy="400" rx="450" ry="220" stroke="#62B7FF" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" fill="none" opacity="0.9" />
+
+  <rect x="505" y="338" width="190" height="86" rx="16" fill="#251A49" stroke="#C7AEFF" stroke-width="3" />
+  <text x="600" y="393" text-anchor="middle" fill="#E5DBFF" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="46">模型</text>
+
+  <rect x="55" y="390" width="190" height="96" rx="24" fill="#251A49" stroke="#C7AEFF" stroke-width="3" />
+  <text x="150" y="448" text-anchor="middle" fill="#E5DBFF" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="34">记忆</text>
+
+  <rect x="280" y="178" width="160" height="92" rx="22" fill="#251A49" stroke="#C7AEFF" stroke-width="3" />
+  <text x="360" y="235" text-anchor="middle" fill="#E5DBFF" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="36">技能</text>
+
+  <rect x="760" y="178" width="160" height="92" rx="22" fill="#251A49" stroke="#C7AEFF" stroke-width="3" />
+  <text x="840" y="235" text-anchor="middle" fill="#E5DBFF" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="36">工具</text>
+
+  <rect x="955" y="390" width="190" height="96" rx="24" fill="#251A49" stroke="#C7AEFF" stroke-width="3" />
+  <text x="1050" y="448" text-anchor="middle" fill="#E5DBFF" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="34">上下文</text>
+
+  <rect x="715" y="530" width="220" height="102" rx="24" fill="#251A49" stroke="#C7AEFF" stroke-width="3" />
+  <text x="825" y="592" text-anchor="middle" fill="#E5DBFF" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="34">子智能体</text>
+
+  <rect x="285" y="520" width="220" height="122" rx="24" fill="#251A49" stroke="#C7AEFF" stroke-width="3" />
+  <text x="395" y="570" text-anchor="middle" fill="#E5DBFF" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="34">系统</text>
+  <text x="395" y="608" text-anchor="middle" fill="#E5DBFF" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="34">提示词</text>
+
+</svg>

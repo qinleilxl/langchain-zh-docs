@@ -1,0 +1,20 @@
+---
+kind: "attribute"
+source: "https://reference.langchain.com/python/langchain/agents/middleware/tool_call_limit/ToolCallLimitExceededError/run_count"
+title: "run_count"
+qualifiedName: "langchain.agents.middleware.tool_call_limit.ToolCallLimitExceededError.run_count"
+descriptionZh: "抛出异常时本次运行记录的工具调用次数。"
+version: "1.5.0"
+status: "translated"
+sourceDate: "2026-11-14"
+codeSource: "https://github.com/langchain-ai/langchain/blob/c2f4036e4c6ca45a8da8a42d8e07a25d2ea48b8f/libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py#L130"
+licenseSource: "https://github.com/langchain-ai/langchain/blob/c2f4036e4c6ca45a8da8a42d8e07a25d2ea48b8f/libs/langchain_v1/LICENSE"
+---
+
+抛出异常时本次运行记录的工具调用次数。
+
+## 签名 {#signature}
+
+```python
+self.run_count = run_count
+```

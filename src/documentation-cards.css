@@ -1,0 +1,133 @@
+/* Match the upstream card component's sizing, spacing, and theme accents. */
+.doc-card-group{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:16px;
+  margin:28px 0;
+}
+.prose .doc-card,.prose a.doc-card:not(.heading-anchor){
+  position:relative;
+  display:block;
+  min-width:0;
+  border:1px solid var(--card-border);
+  border-radius:16px;
+  padding:20px 24px;
+  color:var(--card-copy);
+  font-weight:400;
+  line-height:1.5;
+  text-decoration:none;
+}
+.prose a.doc-card:is(:hover,:focus-visible){border-color:var(--card-accent)}
+.prose a.doc-card:focus-visible{outline-color:var(--card-accent)}
+.doc-card-icon,.doc-card-title,.doc-card-description{display:block}
+.doc-card-icon{width:24px;height:24px;color:var(--card-accent);margin-bottom:16px}
+.doc-card-title{color:var(--heading);font-weight:600}
+.doc-card-description{margin-top:4px}
+.doc-card-arrow{position:absolute;top:20px;right:20px;color:var(--faint)}
+.doc-card:hover .doc-card-arrow,.doc-card:focus-visible .doc-card-arrow{color:var(--card-accent)}
+@media(min-width:640px){
+  .doc-card-group--cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .doc-card-group--cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .doc-card-group--cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media print{.doc-card{break-inside:avoid}}
+
+/* A standalone card shares the same treatment as cards inside a grid. */
+.doc-card{
+  --card-border:#e5e7eb;
+  --card-accent:#161f34;
+  --card-copy:#4b5563;
+}
+:root[data-theme=dark] .doc-card{
+  --card-border:#4f5d73;
+  --card-accent:#7fc8ff;
+  --card-copy:#fdfdfe;
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme=light]):not([data-theme=dark]) .doc-card{
+    --card-border:#4f5d73;
+    --card-accent:#7fc8ff;
+    --card-copy:#fdfdfe;
+  }
+}
+.prose .doc-card:not(.doc-card-group > .doc-card){margin:16px 0}
+.prose h3.doc-card-title{position:static;margin:0;font-size:inherit;font-weight:600;letter-spacing:normal;line-height:inherit}
+.doc-card-title .heading-anchor{position:relative;z-index:1}
+.prose .doc-card.doc-card--horizontal{
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+.doc-card--horizontal .doc-card-icon{margin:0;flex:0 0 24px}
+.doc-card-text{display:block;min-width:0}
+.doc-card:has(.doc-card-arrow):not(:has(.doc-card-icon)) .doc-card-title,
+.doc-card:has(.doc-card-arrow).doc-card--horizontal .doc-card-title{padding-inline-end:24px}
+.doc-card-description>span{display:block}
+.doc-card-description>span+span{margin-top:.66em}
+.prose .doc-card-icon > img{
+  width:24px;
+  height:24px;
+  margin:0;
+  border-radius:0;
+  object-fit:contain;
+}
+.doc-card-cta{
+  display:flex;
+  align-items:center;
+  gap:5px;
+  margin-top:28px;
+  color:var(--card-copy);
+  font-size:14px;
+  font-weight:550;
+}
+.doc-card:is(:hover,:focus-within) .doc-card-cta{color:var(--card-accent)}
+.prose .doc-card:has(.doc-card-primary):is(:hover,:focus-within){border-color:var(--card-accent)}
+.prose .doc-card a.doc-card-primary:not(.heading-anchor){font-weight:inherit;color:inherit;text-decoration:none}
+.doc-card-primary::after{content:"";position:absolute;inset:0}
+.doc-card-description a{position:relative;z-index:1}
+.doc-card-primary:focus-visible::after{outline:2px solid var(--card-accent);outline-offset:2px;border-radius:16px}
+
+.prose ol.doc-steps{
+  list-style:none;
+  margin:36px 0 24px;
+  padding:0 0 0 14px;
+}
+.prose .doc-steps > li{
+  position:relative;
+  display:block;
+  margin:0;
+  padding:3px 0 24px 32px;
+  min-height:54px;
+}
+.prose .doc-steps > li:last-child{padding-bottom:0}
+.doc-step:not(:last-child)::before{
+  content:"";
+  position:absolute;
+  inset:36px auto 0 0;
+  width:1px;
+  background:var(--line);
+}
+.doc-step-number{
+  display:grid;
+  place-items:center;
+  position:absolute;
+  left:-13px;
+  top:0;
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  color:var(--heading);
+  background:var(--surface);
+  font-size:12px;
+  font-weight:650;
+  line-height:1;
+}
+.doc-step-content{min-width:0}
+.prose .doc-step-title{margin:0 0 .65em;color:var(--heading);font-weight:650}
+.prose .doc-step-title + :where(p,ul,ol){margin-top:0}
+.doc-step-content > :last-child{margin-bottom:0}
+@media(max-width:540px){
+  .prose ol.doc-steps{margin-top:28px}
+  .prose .doc-steps > li{padding-left:24px}
+}
+@media print{.doc-step-title{break-after:avoid}}

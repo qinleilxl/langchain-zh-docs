@@ -1,0 +1,134 @@
+<svg role="img" width="881pt" height="584pt"
+ viewBox="0.00 0.00 660.48 437.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1.33 1.33) rotate(0) translate(12.24 425.53)">
+<title>检索流程</title>
+<!-- S -->
+<g id="node1" class="node">
+<title>S</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M165,-413.29C165,-413.29 12,-413.29 12,-413.29 6,-413.29 0,-407.29 0,-401.29 0,-401.29 0,-385.29 0,-385.29 0,-379.29 6,-373.29 12,-373.29 12,-373.29 165,-373.29 165,-373.29 171,-373.29 177,-379.29 177,-385.29 177,-385.29 177,-401.29 177,-401.29 177,-407.29 171,-413.29 165,-413.29"/>
+<text text-anchor="middle" x="88.5" y="-396.89" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">数据来源</text>
+<text text-anchor="middle" x="88.5" y="-382.89" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">（Google Drive、Slack 等）</text>
+</g>
+<!-- L -->
+<g id="node2" class="node">
+<title>L</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M320,-408.29C320,-408.29 207,-408.29 207,-408.29 202,-408.29 197,-403.29 197,-398.29 197,-398.29 197,-388.29 197,-388.29 197,-383.29 202,-378.29 207,-378.29 207,-378.29 320,-378.29 320,-378.29 325,-378.29 330,-383.29 330,-388.29 330,-388.29 330,-398.29 330,-398.29 330,-403.29 325,-408.29 320,-408.29"/>
+<text text-anchor="middle" x="263.5" y="-389.89" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">文档加载器</text>
+</g>
+<!-- S&#45;&gt;L -->
+<g id="edge1" class="edge">
+<title>S&#45;&gt;L</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M177.03,-393.29C181.49,-393.29 185.95,-393.29 190.42,-393.29"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="190.46,-395.56 196.96,-393.29 190.46,-391.01 190.46,-395.56"/>
+</g>
+<!-- A -->
+<g id="node3" class="node">
+<title>A</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M473,-408.29C473,-408.29 360,-408.29 360,-408.29 355,-408.29 350,-403.29 350,-398.29 350,-398.29 350,-388.29 350,-388.29 350,-383.29 355,-378.29 360,-378.29 360,-378.29 473,-378.29 473,-378.29 478,-378.29 483,-383.29 483,-388.29 483,-388.29 483,-398.29 483,-398.29 483,-403.29 478,-408.29 473,-408.29"/>
+<text text-anchor="middle" x="416.5" y="-389.89" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">文档</text>
+</g>
+<!-- L&#45;&gt;A -->
+<g id="edge2" class="edge">
+<title>L&#45;&gt;A</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M330.14,-393.29C334.42,-393.29 338.7,-393.29 342.98,-393.29"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="343.2,-395.56 349.7,-393.29 343.2,-391.01 343.2,-395.56"/>
+</g>
+<!-- B -->
+<g id="node4" class="node">
+<title>B</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M473,-340.9C473,-340.9 360,-340.9 360,-340.9 355,-340.9 350,-335.9 350,-330.9 350,-330.9 350,-320.9 350,-320.9 350,-315.9 355,-310.9 360,-310.9 360,-310.9 473,-310.9 473,-310.9 478,-310.9 483,-315.9 483,-320.9 483,-320.9 483,-330.9 483,-330.9 483,-335.9 478,-340.9 473,-340.9"/>
+<text text-anchor="middle" x="416.5" y="-322.5" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">切分文档</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge3" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M416.5,-378.1C416.5,-369.19 416.5,-357.54 416.5,-347.61"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="418.78,-347.56 416.5,-341.06 414.23,-347.56 418.78,-347.56"/>
+</g>
+<!-- C -->
+<g id="node5" class="node">
+<title>C</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M473,-278.52C473,-278.52 360,-278.52 360,-278.52 355,-278.52 350,-273.52 350,-268.52 350,-268.52 350,-258.52 350,-258.52 350,-253.52 355,-248.52 360,-248.52 360,-248.52 473,-248.52 473,-248.52 478,-248.52 483,-253.52 483,-258.52 483,-258.52 483,-268.52 483,-268.52 483,-273.52 478,-278.52 473,-278.52"/>
+<text text-anchor="middle" x="416.5" y="-260.12" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">生成嵌入</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge4" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M416.5,-310.9C416.5,-303.39 416.5,-293.98 416.5,-285.6"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="418.78,-285.37 416.5,-278.87 414.23,-285.37 418.78,-285.37"/>
+</g>
+<!-- D -->
+<g id="node6" class="node">
+<title>D</title>
+<path fill="#f3e7f7" stroke="#885270" stroke-width="1.1" d="M559,-216.17C559,-217.95 529.19,-219.4 492.5,-219.4 455.81,-219.4 426,-217.95 426,-216.17 426,-216.17 426,-187.12 426,-187.12 426,-185.34 455.81,-183.89 492.5,-183.89 529.19,-183.89 559,-185.34 559,-187.12 559,-187.12 559,-216.17 559,-216.17"/>
+<path fill="none" stroke="#885270" stroke-width="1.1" d="M559,-216.17C559,-214.39 529.19,-212.94 492.5,-212.94 455.81,-212.94 426,-214.39 426,-216.17"/>
+<text text-anchor="middle" x="492.5" y="-198.24" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">向量存储</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M434.51,-248.33C443.86,-240.97 455.46,-231.83 465.82,-223.66"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="467.41,-225.31 471.11,-219.5 464.59,-221.73 467.41,-225.31"/>
+</g>
+<!-- F -->
+<g id="node9" class="node">
+<title>F</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M549,-154.77C549,-154.77 436,-154.77 436,-154.77 431,-154.77 426,-149.77 426,-144.77 426,-144.77 426,-134.77 426,-134.77 426,-129.77 431,-124.77 436,-124.77 436,-124.77 549,-124.77 549,-124.77 554,-124.77 559,-129.77 559,-134.77 559,-134.77 559,-144.77 559,-144.77 559,-149.77 554,-154.77 549,-154.77"/>
+<text text-anchor="middle" x="492.5" y="-136.37" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">检索器</text>
+</g>
+<!-- D&#45;&gt;F -->
+<g id="edge8" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M492.5,-183.65C492.5,-176.8 492.5,-168.84 492.5,-161.65"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="494.78,-161.28 492.5,-154.78 490.23,-161.28 494.78,-161.28"/>
+</g>
+<!-- Q -->
+<g id="node7" class="node">
+<title>Q</title>
+<ellipse fill="#f3f9db" stroke="#6e8900" stroke-width="1.1" cx="569.5" cy="-325.9" rx="66.5" ry="18.27"/>
+<text text-anchor="middle" x="569.5" y="-322.5" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">用户查询</text>
+</g>
+<!-- E -->
+<g id="node8" class="node">
+<title>E</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M626,-278.52C626,-278.52 513,-278.52 513,-278.52 508,-278.52 503,-273.52 503,-268.52 503,-268.52 503,-258.52 503,-258.52 503,-253.52 508,-248.52 513,-248.52 513,-248.52 626,-248.52 626,-248.52 631,-248.52 636,-253.52 636,-258.52 636,-258.52 636,-268.52 636,-268.52 636,-273.52 631,-278.52 626,-278.52"/>
+<text text-anchor="middle" x="569.5" y="-260.12" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">查询嵌入</text>
+</g>
+<!-- Q&#45;&gt;E -->
+<g id="edge6" class="edge">
+<title>Q&#45;&gt;E</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M569.5,-307.44C569.5,-300.65 569.5,-292.8 569.5,-285.69"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="571.78,-285.39 569.5,-278.89 567.23,-285.39 571.78,-285.39"/>
+</g>
+<!-- E&#45;&gt;D -->
+<g id="edge7" class="edge">
+<title>E&#45;&gt;D</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M551.25,-248.33C541.78,-240.97 530.03,-231.83 519.53,-223.66"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="520.7,-221.69 514.17,-219.5 517.91,-225.28 520.7,-221.69"/>
+</g>
+<!-- G -->
+<g id="node10" class="node">
+<title>G</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M549,-95.77C549,-95.77 436,-95.77 436,-95.77 431,-95.77 426,-90.77 426,-85.77 426,-85.77 426,-75.77 426,-75.77 426,-70.77 431,-65.77 436,-65.77 436,-65.77 549,-65.77 549,-65.77 554,-65.77 559,-70.77 559,-75.77 559,-75.77 559,-85.77 559,-85.77 559,-90.77 554,-95.77 549,-95.77"/>
+<text text-anchor="middle" x="492.5" y="-77.37" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">LLM 使用检索结果</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge9" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M492.5,-124.68C492.5,-118.15 492.5,-110.26 492.5,-103.03"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="494.78,-102.59 492.5,-96.09 490.23,-102.59 494.78,-102.59"/>
+</g>
+<!-- H -->
+<g id="node11" class="node">
+<title>H</title>
+<ellipse fill="#f3f9db" stroke="#6e8900" stroke-width="1.1" cx="492.5" cy="-18.38" rx="66.5" ry="18.27"/>
+<text text-anchor="middle" x="492.5" y="-14.98" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">答案</text>
+</g>
+<!-- G&#45;&gt;H -->
+<g id="edge10" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M492.5,-65.76C492.5,-59.26 492.5,-51.32 492.5,-43.87"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="494.78,-43.72 492.5,-37.22 490.23,-43.72 494.78,-43.72"/>
+</g>
+</g>
+</svg>

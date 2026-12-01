@@ -1,0 +1,470 @@
+---
+title: "Neo4j vector index integration"
+titleZh: "Neo4j 向量索引集成"
+source: "https://docs.langchain.com/oss/python/integrations/vectorstores/neo4jvector"
+status: "translated"
+descriptionZh: "使用 LangChain Python 接入 Neo4j 向量索引 向量存储。"
+integration:
+  name: Neo4j vector index
+  pypi: langchain-neo4j
+---
+
+# Neo4j 向量索引集成
+
+> [Neo4j](https://neo4j.com/) 是开源图数据库，内置向量相似性搜索。
+
+它支持以下功能：
+
+- 近似最近邻搜索
+- 欧氏相似度和余弦相似度
+- 结合向量和关键词搜索的混合搜索
+
+本笔记本介绍如何使用 Neo4j 向量索引（`Neo4jVector`）。
+
+参阅[安装说明](https://neo4j.com/docs/operations-manual/current/installation/)。
+
+```python
+# Pip install necessary package
+pip install -qU  neo4j
+pip install -qU  langchain-openai langchain-neo4j
+pip install -qU  tiktoken
+```
+
+要使用 `OpenAIEmbeddings`，需要先获取 OpenAI API 密钥。
+
+```python
+import getpass
+import os
+
+if "OPENAI_API_KEY" not in os.environ:
+    os.environ["OPENAI_API_KEY"] = getpass.getpass("OpenAI API Key:")
+```
+
+```text
+OpenAI API Key: ········
+```
+
+
+> [!WARNING]
+>
+> `langchain-community` 包已停止维护。从 `langchain_community` 导入的示例可能已经过时或无法运行，请谨慎使用。
+
+
+```python
+from langchain_community.document_loaders import TextLoader
+from langchain_core.documents import Document
+from langchain_neo4j import Neo4jVector
+from langchain_openai import OpenAIEmbeddings
+from langchain_text_splitters import CharacterTextSplitter
+```
+
+```python
+loader = TextLoader("../../how_to/state_of_the_union.txt")
+
+documents = loader.load()
+text_splitter = CharacterTextSplitter(chunk_size=1000, chunk_overlap=0)
+docs = text_splitter.split_documents(documents)
+
+embeddings = OpenAIEmbeddings()
+```
+
+```python
+# Neo4jVector requires the Neo4j database credentials
+
+url = "bolt://localhost:7687"
+username = "neo4j"
+password = "password"
+
+# You can also use environment variables instead of directly passing named parameters
+# os.environ["NEO4J_URI"] = "bolt://localhost:7687"
+# os.environ["NEO4J_USERNAME"] = "neo4j"
+# os.environ["NEO4J_PASSWORD"] = "pleaseletmein"
+```
+
+## 使用余弦距离进行相似性搜索（默认） {#similarity-search-with-cosine-distance-default}
+
+```python
+# The Neo4jVector Module will connect to Neo4j and create a vector index if needed.
+
+db = Neo4jVector.from_documents(
+    docs, OpenAIEmbeddings(), url=url, username=username, password=password
+)
+```
+
+```python
+query = "What did the president say about Ketanji Brown Jackson"
+docs_with_score = db.similarity_search_with_score(query, k=2)
+```
+
+```python
+for doc, score in docs_with_score:
+    print("-" * 80)
+    print("Score: ", score)
+    print(doc.page_content)
+    print("-" * 80)
+```
+
+```text
+--------------------------------------------------------------------------------
+Score:  0.9076391458511353
+Tonight. I call on the Senate to: Pass the Freedom to Vote Act. Pass the John Lewis Voting Rights Act. And while you’re at it, pass the Disclose Act so Americans can know who is funding our elections.
+
+Tonight, I’d like to honor someone who has dedicated his life to serve this country: Justice Stephen Breyer—an Army veteran, Constitutional scholar, and retiring Justice of the United States Supreme Court. Justice Breyer, thank you for your service.
+
+One of the most serious constitutional responsibilities a President has is nominating someone to serve on the United States Supreme Court.
+
+And I did that 4 days ago, when I nominated Circuit Court of Appeals Judge Ketanji Brown Jackson. One of our nation’s top legal minds, who will continue Justice Breyer’s legacy of excellence.
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Score:  0.8912242650985718
+A former top litigator in private practice. A former federal public defender. And from a family of public school educators and police officers. A consensus builder. Since she’s been nominated, she’s received a broad range of support—from the Fraternal Order of Police to former judges appointed by Democrats and Republicans.
+
+And if we are to advance liberty and justice, we need to secure the Border and fix the immigration system.
+
+We can do both. At our border, we’ve installed new technology like cutting-edge scanners to better detect drug smuggling.
+
+We’ve set up joint patrols with Mexico and Guatemala to catch more human traffickers.
+
+We’re putting in place dedicated immigration judges so families fleeing persecution and violence can have their cases heard faster.
+
+We’re securing commitments and supporting partners in South and Central America to host more refugees and secure their own borders.
+--------------------------------------------------------------------------------
+```
+
+## 使用现有向量存储 {#working-with-vectorstore}
+
+上面从头创建了向量存储，不过很多时候需要使用现有的向量存储。
+为此可以直接初始化。
+
+```python
+index_name = "vector"  # default index name
+
+store = Neo4jVector.from_existing_index(
+    OpenAIEmbeddings(),
+    url=url,
+    username=username,
+    password=password,
+    index_name=index_name,
+)
+```
+
+也可以用 `from_existing_graph` 方法从现有图初始化向量存储。此方法从数据库获取相关文本信息，计算文本嵌入，并将嵌入保存回数据库。
+
+```python
+# First we create sample data in graph
+store.query(
+    "CREATE (p:Person {name: 'Tomaz', location:'Slovenia', hobby:'Bicycle', age: 33})"
+)
+```
+
+```text
+[]
+```
+
+```python
+# Now we initialize from existing graph
+existing_graph = Neo4jVector.from_existing_graph(
+    embedding=OpenAIEmbeddings(),
+    url=url,
+    username=username,
+    password=password,
+    index_name="person_index",
+    node_label="Person",
+    text_node_properties=["name", "location"],
+    embedding_node_property="embedding",
+)
+result = existing_graph.similarity_search("Slovenia", k=1)
+```
+
+```python
+result[0]
+```
+
+```python
+Document(page_content='\nname: Tomaz\nlocation: Slovenia', metadata={'age': 33, 'hobby': 'Bicycle'})
+```
+
+Neo4j 还支持关系向量索引，即将嵌入存为关系的属性并为其建立索引。无法通过 LangChain 向关系向量索引填充数据，但可以连接现有的关系向量索引。
+
+```python
+# First we create sample data and index in graph
+store.query(
+    "MERGE (p:Person {name: 'Tomaz'}) "
+    "MERGE (p1:Person {name:'Leann'}) "
+    "MERGE (p1)-[:FRIEND {text:'example text', embedding:$embedding}]->(p2)",
+    params={"embedding": OpenAIEmbeddings().embed_query("example text")},
+)
+# Create a vector index
+relationship_index = "relationship_vector"
+store.query(
+    """
+CREATE VECTOR INDEX $relationship_index
+IF NOT EXISTS
+FOR ()-[r:FRIEND]-() ON (r.embedding)
+OPTIONS {indexConfig: {
+ `vector.dimensions`: 1536,
+ `vector.similarity_function`: 'cosine'
+}}
+""",
+    params={"relationship_index": relationship_index},
+)
+```
+
+```text
+[]
+```
+
+```python
+relationship_vector = Neo4jVector.from_existing_relationship_index(
+    OpenAIEmbeddings(),
+    url=url,
+    username=username,
+    password=password,
+    index_name=relationship_index,
+    text_node_property="text",
+)
+relationship_vector.similarity_search("Example")
+```
+
+```python
+[Document(page_content='example text')]
+```
+
+### 按元数据过滤 {#metadata-filtering}
+
+Neo4j 向量存储还可结合并行运行时和精确最近邻搜索来按元数据过滤。
+_要求 Neo4j 5.18 或更高版本。_
+
+等值过滤的语法如下。
+
+```python
+existing_graph.similarity_search(
+    "Slovenia",
+    filter={"hobby": "Bicycle", "name": "Tomaz"},
+)
+```
+
+```python
+[Document(page_content='\nname: Tomaz\nlocation: Slovenia', metadata={'age': 33, 'hobby': 'Bicycle'})]
+```
+
+元数据过滤也支持以下运算符：
+
+- `$eq`：等于
+- `$ne`：不等于
+- `$lt`：小于
+- `$lte`：小于或等于
+- `$gt`：大于
+- `$gte`：大于或等于
+- `$in`：在给定值列表中
+- `$nin`：不在给定值列表中
+- `$between`：在两个值之间
+- `$like`：文本包含指定值
+- `$ilike`：转为小写后的文本包含指定值
+
+```python
+existing_graph.similarity_search(
+    "Slovenia",
+    filter={"hobby": {"$eq": "Bicycle"}, "age": {"$gt": 15}},
+)
+```
+
+```python
+[Document(page_content='\nname: Tomaz\nlocation: Slovenia', metadata={'age': 33, 'hobby': 'Bicycle'})]
+```
+
+也可以用 `OR` 运算符连接过滤条件。
+
+```python
+existing_graph.similarity_search(
+    "Slovenia",
+    filter={"$or": [{"hobby": {"$eq": "Bicycle"}}, {"age": {"$gt": 15}}]},
+)
+```
+
+```python
+[Document(page_content='\nname: Tomaz\nlocation: Slovenia', metadata={'age': 33, 'hobby': 'Bicycle'})]
+```
+
+### 添加文档 {#add-documents}
+
+可以向现有向量存储添加文档。
+
+```python
+store.add_documents([Document(page_content="foo")])
+```
+
+```python
+['acbd18db4cc2f85cedef654fccc4a4d8']
+```
+
+```python
+docs_with_score = store.similarity_search_with_score("foo")
+```
+
+```python
+docs_with_score[0]
+```
+
+```text
+(Document(page_content='foo'), 0.9999997615814209)
+```
+
+## 使用检索查询自定义响应 {#customize-response-with-retrieval-query}
+
+也可以使用自定义 Cypher 片段从图中获取其他信息，从而自定义响应。
+底层会按以下方式构造最终的 Cypher 语句：
+
+```
+read_query = (
+  "CALL db.index.vector.queryNodes($index, $k, $embedding) "
+  "YIELD node, score "
+) + retrieval_query
+```
+
+检索查询必须返回以下三列：
+
+- `text`：Union[str, Dict]，用于填充文档的 `page_content`。
+- `score`：Float，相似度分数。
+- `metadata`：Dict，文档的附加元数据。
+
+详情请参阅这篇[博文](https://medium.com/neo4j/implementing-rag-how-to-write-a-graph-retrieval-query-in-langchain-74abf13044f2)。
+
+```python
+retrieval_query = """
+RETURN "Name:" + node.name AS text, score, {foo:"bar"} AS metadata
+"""
+retrieval_example = Neo4jVector.from_existing_index(
+    OpenAIEmbeddings(),
+    url=url,
+    username=username,
+    password=password,
+    index_name="person_index",
+    retrieval_query=retrieval_query,
+)
+retrieval_example.similarity_search("Foo", k=1)
+```
+
+```python
+[Document(page_content='Name:Tomaz', metadata={'foo': 'bar'})]
+```
+
+下面的示例将节点上除 `embedding` 以外的所有属性作为字典传给 `text` 列：
+
+```python
+retrieval_query = """
+RETURN node {.name, .age, .hobby} AS text, score, {foo:"bar"} AS metadata
+"""
+retrieval_example = Neo4jVector.from_existing_index(
+    OpenAIEmbeddings(),
+    url=url,
+    username=username,
+    password=password,
+    index_name="person_index",
+    retrieval_query=retrieval_query,
+)
+retrieval_example.similarity_search("Foo", k=1)
+```
+
+```python
+[Document(page_content='name: Tomaz\nage: 33\nhobby: Bicycle\n', metadata={'foo': 'bar'})]
+```
+
+也可以向检索查询传入 Cypher 参数。
+这些参数可用于附加过滤、图遍历等操作。
+
+```python
+retrieval_query = """
+RETURN node {.*, embedding:Null, extra: $extra} AS text, score, {foo:"bar"} AS metadata
+"""
+retrieval_example = Neo4jVector.from_existing_index(
+    OpenAIEmbeddings(),
+    url=url,
+    username=username,
+    password=password,
+    index_name="person_index",
+    retrieval_query=retrieval_query,
+)
+retrieval_example.similarity_search("Foo", k=1, params={"extra": "ParamInfo"})
+```
+
+```python
+[Document(page_content='location: Slovenia\nextra: ParamInfo\nname: Tomaz\nage: 33\nhobby: Bicycle\nembedding: None\n', metadata={'foo': 'bar'})]
+```
+
+## 混合搜索（向量 + 关键词） {#hybrid-search-vector--keyword}
+
+Neo4j 集成了向量索引和关键词索引，因此可以使用混合搜索。
+
+```python
+# The Neo4jVector Module will connect to Neo4j and create a vector and keyword indices if needed.
+hybrid_db = Neo4jVector.from_documents(
+    docs,
+    OpenAIEmbeddings(),
+    url=url,
+    username=username,
+    password=password,
+    search_type="hybrid",
+)
+```
+
+要使用现有索引执行混合搜索，需要同时提供向量索引和关键词索引。
+
+```python
+index_name = "vector"  # default index name
+keyword_index_name = "keyword"  # default keyword index name
+
+store = Neo4jVector.from_existing_index(
+    OpenAIEmbeddings(),
+    url=url,
+    username=username,
+    password=password,
+    index_name=index_name,
+    keyword_index_name=keyword_index_name,
+    search_type="hybrid",
+)
+```
+
+## 检索器选项 {#retriever-options}
+
+本节介绍如何将 `Neo4jVector` 用作检索器。
+
+```python
+retriever = store.as_retriever()
+retriever.invoke(query)[0]
+```
+
+```python
+Document(page_content='Tonight. I call on the Senate to: Pass the Freedom to Vote Act. Pass the John Lewis Voting Rights Act. And while you’re at it, pass the Disclose Act so Americans can know who is funding our elections. \n\nTonight, I’d like to honor someone who has dedicated his life to serve this country: Justice Stephen Breyer—an Army veteran, Constitutional scholar, and retiring Justice of the United States Supreme Court. Justice Breyer, thank you for your service. \n\nOne of the most serious constitutional responsibilities a President has is nominating someone to serve on the United States Supreme Court. \n\nAnd I did that 4 days ago, when I nominated Circuit Court of Appeals Judge Ketanji Brown Jackson. One of our nation’s top legal minds, who will continue Justice Breyer’s legacy of excellence.', metadata={'source': '../../how_to/state_of_the_union.txt'})
+```
+
+## 带来源的问答 {#question-answering-with-sources}
+
+本节介绍如何基于索引进行带来源的问答。示例使用 `RetrievalQAWithSourcesChain` 从索引查找文档。
+
+```python
+from langchain_classic.chains import RetrievalQAWithSourcesChain
+from langchain_openai import ChatOpenAI
+```
+
+```python
+chain = RetrievalQAWithSourcesChain.from_chain_type(
+    ChatOpenAI(temperature=0), chain_type="stuff", retriever=retriever
+)
+```
+
+```python
+chain.invoke(
+    {"question": "What did the president say about Justice Breyer"},
+    return_only_outputs=True,
+)
+```
+
+```text
+{'answer': 'The president honored Justice Stephen Breyer for his service to the country and mentioned his retirement from the United States Supreme Court.\n',
+ 'sources': '../../how_to/state_of_the_union.txt'}
+```
+
+```python
+
+```

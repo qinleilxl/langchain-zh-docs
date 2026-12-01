@@ -1,0 +1,596 @@
+---
+title: "PGVector integration"
+titleZh: "PGVector 向量存储集成"
+source: "https://docs.langchain.com/oss/python/integrations/vectorstores/pgvector"
+status: "translated"
+descriptionZh: "使用 LangChain Python 接入 PGVector 向量存储。"
+integration:
+  name: PGVector
+  pypi: langchain-postgres
+---
+
+# PGVector 向量存储集成
+
+> LangChain 向量存储抽象的一个实现，以 `postgres` 为后端并使用 `pgvector` 扩展。
+
+代码位于集成包 [langchain-postgres](https://github.com/langchain-ai/langchain-postgres/)。
+
+## 当前状态 {#status}
+
+这部分代码已从 `langchain-community` 迁移到独立的 `langchain-postgres` 包，并做了以下改动：
+
+* `langchain-postgres` 仅支持 psycopg3。请将连接字符串从 `postgresql+psycopg2://...` 改为 `postgresql+psycopg://langchain:langchain@...`。驱动名是 `psycopg`，不是 `psycopg3`，但实际使用的是 `psycopg3`。
+* 嵌入存储和集合的架构已变更，使 add_documents 能正确使用用户指定的 ID。
+* 现在必须显式传入连接对象。
+
+目前**没有机制**能在架构变更时轻松迁移数据。向量存储的架构一旦改变，用户就必须重新建表并重新添加文档。
+如果这会造成困扰，请使用其他向量存储。否则，本实现应能满足你的使用需求。
+
+## 配置 {#setup}
+
+首先安装合作伙伴的软件包：
+
+```python
+pip install -qU langchain-postgres
+```
+
+可以运行以下命令启动带 `pgvector` 扩展的 Postgres 容器：
+
+```python
+%docker run --name pgvector-container -e POSTGRES_USER=langchain -e POSTGRES_PASSWORD=langchain -e POSTGRES_DB=langchain -p 6024:5432 -d pgvector/pgvector:pg16
+```
+
+也可以连接支持 `vector` 扩展的托管 Postgres 服务。
+
+### 使用 Azure Database for PostgreSQL {#use-azure-database-for-postgresql}
+
+[Azure Database for PostgreSQL 灵活服务器](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview) 是基于开源 Postgres 数据库引擎的关系数据库服务。该服务是完全托管的数据库即服务，可在性能可预期且安全、高可用、动态扩展的条件下处理关键业务工作负载。
+
+搭配 Azure Database for PostgreSQL 使用 `PGVector` 时，请先[配置服务器](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/quickstart-create-server-portal)并[启用 pgvector 扩展](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/how-to-use-pgvector)。实例化向量存储时，使用 Azure 门户中的[连接字符串](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/connect-python?tabs=cmd%2Cpassword#add-authentication-code)。
+
+### 使用 Prisma Postgres {#use-prisma-postgres}
+
+[Prisma Postgres](https://www.prisma.io/postgres?utm_source=langchain&utm_medium=docs&utm_campaign=langchain_python_pgvector) 是支持 `pgvector` 的托管 Postgres 服务。
+
+搭配 Prisma Postgres 使用 `PGVector` 时，先创建数据库并复制连接字符串。将协议从 `postgres://` 改为 `postgresql+psycopg://`，然后在实例化向量存储时将结果作为 `connection` 参数传入。`PGVector` 默认创建 `vector` 扩展（`create_extension=True`），无需先手动启用。
+
+### 凭据 {#credentials}
+
+运行本笔记本不需要凭据，只需确认已安装 `langchain-postgres` 包并正确启动 Postgres 容器。
+
+如需使用功能完善的模型调用自动追踪，可以取消注释下方代码，设置 [LangSmith](/langsmith/observability) API 密钥：
+
+```python
+os.environ["LANGSMITH_API_KEY"] = getpass.getpass("Enter your LangSmith API key: ")
+os.environ["LANGSMITH_TRACING"] = "true"
+```
+
+## 实例化 {#instantiation}
+
+
+
+<details>
+<summary>OpenAI</summary>
+
+```shell
+pip install -U "langchain-openai"
+```
+
+```python
+import getpass
+import os
+
+if not os.environ.get("OPENAI_API_KEY"):
+    os.environ["OPENAI_API_KEY"] = getpass.getpass("Enter API key for OpenAI: ")
+
+from langchain_openai import OpenAIEmbeddings
+
+embeddings = OpenAIEmbeddings(model="text-embedding-3-large")
+```
+
+</details>
+
+
+<details>
+<summary>Azure</summary>
+
+```shell
+pip install -U "langchain-openai"
+```
+
+```python
+import getpass
+import os
+
+if not os.environ.get("AZURE_OPENAI_API_KEY"):
+    os.environ["AZURE_OPENAI_API_KEY"] = getpass.getpass("Enter API key for Azure: ")
+
+from langchain_openai import AzureOpenAIEmbeddings
+
+embeddings = AzureOpenAIEmbeddings(
+    azure_endpoint=os.environ["AZURE_OPENAI_ENDPOINT"],
+    azure_deployment=os.environ["AZURE_OPENAI_DEPLOYMENT_NAME"],
+    openai_api_version=os.environ["AZURE_OPENAI_API_VERSION"],
+)
+```
+
+</details>
+
+
+<details>
+<summary>Google Gemini</summary>
+
+```shell
+pip install -qU langchain-google-genai
+```
+
+```python
+import getpass
+import os
+
+if not os.environ.get("GOOGLE_API_KEY"):
+    os.environ["GOOGLE_API_KEY"] = getpass.getpass("Enter API key for Google Gemini: ")
+
+from langchain_google_genai import GoogleGenerativeAIEmbeddings
+
+embeddings = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
+```
+
+</details>
+
+
+<details>
+<summary>Gemini Enterprise Agent Platform</summary>
+
+```shell
+pip install -qU langchain-google-vertexai
+```
+
+```python
+from langchain_google_vertexai import VertexAIEmbeddings
+
+embeddings = VertexAIEmbeddings(model="text-embedding-005")
+```
+
+</details>
+
+
+
+<details>
+<summary>AWS</summary>
+
+```shell
+pip install -qU langchain-aws
+```
+
+```python
+from langchain_aws import BedrockEmbeddings
+
+embeddings = BedrockEmbeddings(model_id="amazon.titan-embed-text-v2:0")
+```
+
+</details>
+
+
+
+<details>
+<summary>HuggingFace</summary>
+
+```shell
+pip install -qU langchain-huggingface
+```
+
+```python
+from langchain_huggingface import HuggingFaceEmbeddings
+
+embeddings = HuggingFaceEmbeddings(
+    model_name="sentence-transformers/all-mpnet-base-v2",
+    encode_kwargs={"normalize_embeddings": True},
+)
+```
+
+</details>
+
+
+
+<details>
+<summary>Ollama</summary>
+
+```shell
+pip install -qU langchain-ollama
+```
+
+```python
+from langchain_ollama import OllamaEmbeddings
+
+embeddings = OllamaEmbeddings(model="llama3")
+```
+
+</details>
+
+
+
+<details>
+<summary>Cohere</summary>
+
+```shell
+pip install -qU langchain-cohere
+```
+
+```python
+import getpass
+import os
+
+if not os.environ.get("COHERE_API_KEY"):
+    os.environ["COHERE_API_KEY"] = getpass.getpass("Enter API key for Cohere: ")
+
+from langchain_cohere import CohereEmbeddings
+
+embeddings = CohereEmbeddings(model="embed-english-v3.0")
+```
+
+</details>
+
+
+
+<details>
+<summary>MistralAI</summary>
+
+```shell
+pip install -qU langchain-mistralai
+```
+
+```python
+import getpass
+import os
+
+if not os.environ.get("MISTRALAI_API_KEY"):
+    os.environ["MISTRALAI_API_KEY"] = getpass.getpass("Enter API key for MistralAI: ")
+
+from langchain_mistralai import MistralAIEmbeddings
+
+embeddings = MistralAIEmbeddings(model="mistral-embed")
+```
+
+</details>
+
+
+
+<details>
+<summary>Nomic</summary>
+
+```shell
+pip install -qU langchain-nomic
+```
+
+```python
+import getpass
+import os
+
+if not os.environ.get("NOMIC_API_KEY"):
+    os.environ["NOMIC_API_KEY"] = getpass.getpass("Enter API key for Nomic: ")
+
+from langchain_nomic import NomicEmbeddings
+
+embeddings = NomicEmbeddings(model="nomic-embed-text-v1.5")
+```
+
+</details>
+
+
+
+<details>
+<summary>NVIDIA</summary>
+
+```shell
+pip install -qU langchain-nvidia-ai-endpoints
+```
+
+```python
+import getpass
+import os
+
+if not os.environ.get("NVIDIA_API_KEY"):
+    os.environ["NVIDIA_API_KEY"] = getpass.getpass("Enter API key for NVIDIA: ")
+
+from langchain_nvidia_ai_endpoints import NVIDIAEmbeddings
+
+embeddings = NVIDIAEmbeddings(model="NV-Embed-QA")
+```
+
+</details>
+
+
+
+<details>
+<summary>Voyage AI</summary>
+
+```shell
+pip install -qU langchain-voyageai
+```
+
+```python
+import getpass
+import os
+
+if not os.environ.get("VOYAGE_API_KEY"):
+    os.environ["VOYAGE_API_KEY"] = getpass.getpass("Enter API key for Voyage AI: ")
+
+from langchain_voyageai import VoyageAIEmbeddings
+
+embeddings = VoyageAIEmbeddings(model="voyage-3")
+```
+
+</details>
+
+
+
+<details>
+<summary>IBM watsonx</summary>
+
+```shell
+pip install -qU langchain-ibm
+```
+
+```python
+import getpass
+import os
+
+if not os.environ.get("WATSONX_APIKEY"):
+    os.environ["WATSONX_APIKEY"] = getpass.getpass("Enter API key for IBM watsonx: ")
+
+from langchain_ibm import WatsonxEmbeddings
+
+embeddings = WatsonxEmbeddings(
+    model_id="ibm/slate-125m-english-rtrvr",
+    url="https://us-south.ml.cloud.ibm.com",
+    project_id="<WATSONX PROJECT_ID>",
+)
+```
+
+</details>
+
+
+
+<details>
+<summary>模拟嵌入</summary>
+
+```shell
+pip install -qU langchain-core
+```
+
+```python
+from langchain_core.embeddings import DeterministicFakeEmbedding
+
+embeddings = DeterministicFakeEmbedding(size=4096)
+```
+
+</details>
+
+
+
+<details>
+<summary>Isaacus</summary>
+
+```shell
+pip install -qU langchain-isaacus
+```
+
+```python
+import getpass
+import os
+
+if not os.environ.get("ISAACUS_API_KEY"):
+    os.environ["ISAACUS_API_KEY"] = getpass.getpass("Enter API key for Isaacus: ")
+
+from langchain_isaacus import IsaacusEmbeddings
+
+embeddings = IsaacusEmbeddings(model="kanon-2-embedder")
+```
+
+</details>
+
+
+
+```python
+# | output: false
+# | echo: false
+from langchain_openai import OpenAIEmbeddings
+
+embeddings = OpenAIEmbeddings(model="text-embedding-3-large")
+```
+
+```python
+from langchain_postgres import PGVector
+
+# See docker command above to launch a postgres instance with pgvector enabled.
+connection = "postgresql+psycopg://langchain:langchain@localhost:6024/langchain"  # Uses psycopg3!
+collection_name = "my_docs"
+
+vector_store = PGVector(
+    embeddings=embeddings,
+    collection_name=collection_name,
+    connection=connection,
+    use_jsonb=True,
+)
+```
+
+## 管理向量存储 {#manage-vector-store}
+
+### 向向量存储添加条目 {#add-items-to-vector-store}
+
+注意，按 ID 添加文档会覆盖已有的同 ID 文档。
+
+```python
+from langchain_core.documents import Document
+
+docs = [
+    Document(
+        page_content="there are cats in the pond",
+        metadata={"id": 1, "location": "pond", "topic": "animals"},
+    ),
+    Document(
+        page_content="ducks are also found in the pond",
+        metadata={"id": 2, "location": "pond", "topic": "animals"},
+    ),
+    Document(
+        page_content="fresh apples are available at the market",
+        metadata={"id": 3, "location": "market", "topic": "food"},
+    ),
+    Document(
+        page_content="the market also sells fresh oranges",
+        metadata={"id": 4, "location": "market", "topic": "food"},
+    ),
+    Document(
+        page_content="the new art exhibit is fascinating",
+        metadata={"id": 5, "location": "museum", "topic": "art"},
+    ),
+    Document(
+        page_content="a sculpture exhibit is also at the museum",
+        metadata={"id": 6, "location": "museum", "topic": "art"},
+    ),
+    Document(
+        page_content="a new coffee shop opened on Main Street",
+        metadata={"id": 7, "location": "Main Street", "topic": "food"},
+    ),
+    Document(
+        page_content="the book club meets at the library",
+        metadata={"id": 8, "location": "library", "topic": "reading"},
+    ),
+    Document(
+        page_content="the library hosts a weekly story time for kids",
+        metadata={"id": 9, "location": "library", "topic": "reading"},
+    ),
+    Document(
+        page_content="a cooking class for beginners is offered at the community center",
+        metadata={"id": 10, "location": "community center", "topic": "classes"},
+    ),
+]
+
+vector_store.add_documents(docs, ids=[doc.metadata["id"] for doc in docs])
+```
+
+```text
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+```
+
+### 从向量存储删除条目 {#delete-items-from-vector-store}
+
+```python
+vector_store.delete(ids=["3"])
+```
+
+## 查询向量存储 {#query-vector-store}
+
+创建向量存储并添加相关文档后，通常会在链或智能体运行时查询它。
+
+### 支持的过滤条件 {#filtering-support}
+
+向量存储支持对文档元数据字段应用一组过滤条件。
+
+| 运算符 | 含义或类别 |
+|----------|-------------------------|
+| \$eq | 等于（==） |
+| \$ne | 不等于（!=） |
+| \$lt | 小于（&lt;） |
+| \$lte | 小于或等于（&lt;=） |
+| \$gt | 大于（>） |
+| \$gte | 大于或等于（>=） |
+| \$in | 特殊条件：包含于（in） |
+| \$nin | 特殊条件：不包含于（not in） |
+| \$between | 特殊条件：处于两者之间（between） |
+| \$like | 文本匹配（like） |
+| \$ilike | 不区分大小写的文本匹配（like） |
+| \$and | 逻辑与（and） |
+| \$or | 逻辑或（or） |
+
+### 直接查询 {#query-directly}
+
+可以按以下方式执行简单的相似性搜索：
+
+```python
+results = vector_store.similarity_search(
+    "kitty", k=10, filter={"id": {"$in": [1, 5, 2, 9]}}
+)
+for doc in results:
+    print(f"* {doc.page_content} [{doc.metadata}]")
+```
+
+```text
+* there are cats in the pond [{'id': 1, 'topic': 'animals', 'location': 'pond'}]
+* the library hosts a weekly story time for kids [{'id': 9, 'topic': 'reading', 'location': 'library'}]
+* ducks are also found in the pond [{'id': 2, 'topic': 'animals', 'location': 'pond'}]
+* the new art exhibit is fascinating [{'id': 5, 'topic': 'art', 'location': 'museum'}]
+```
+
+如果传入包含多个字段但不含运算符的字典，顶层将按逻辑**与（AND）**处理。
+
+```python
+vector_store.similarity_search(
+    "ducks",
+    k=10,
+    filter={"id": {"$in": [1, 5, 2, 9]}, "location": {"$in": ["pond", "market"]}},
+)
+```
+
+```text
+[Document(metadata={'id': 1, 'topic': 'animals', 'location': 'pond'}, page_content='there are cats in the pond'),
+ Document(metadata={'id': 2, 'topic': 'animals', 'location': 'pond'}, page_content='ducks are also found in the pond')]
+```
+
+```python
+vector_store.similarity_search(
+    "ducks",
+    k=10,
+    filter={
+        "$and": [
+            {"id": {"$in": [1, 5, 2, 9]}},
+            {"location": {"$in": ["pond", "market"]}},
+        ]
+    },
+)
+```
+
+```text
+[Document(metadata={'id': 1, 'topic': 'animals', 'location': 'pond'}, page_content='there are cats in the pond'),
+ Document(metadata={'id': 2, 'topic': 'animals', 'location': 'pond'}, page_content='ducks are also found in the pond')]
+```
+
+如果想执行相似性搜索并获取对应的分数，可以运行：
+
+```python
+results = vector_store.similarity_search_with_score(query="cats", k=1)
+for doc, score in results:
+    print(f"* [SIM={score:3f}] {doc.page_content} [{doc.metadata}]")
+```
+
+```text
+* [SIM=0.763449] there are cats in the pond [{'id': 1, 'topic': 'animals', 'location': 'pond'}]
+```
+
+`PGVector` 向量存储支持的所有搜索方法请参阅 [`PGVector`](https://reference.langchain.com/python/langchain-postgres/vectorstores/PGVector) API 参考。
+
+### 转换为检索器后查询 {#query-by-turning-into-retriever}
+
+你也可以将向量存储转换为检索器，以便在链中使用。
+
+```python
+retriever = vector_store.as_retriever(search_type="mmr", search_kwargs={"k": 1})
+retriever.invoke("kitty")
+```
+
+```text
+[Document(metadata={'id': 1, 'topic': 'animals', 'location': 'pond'}, page_content='there are cats in the pond')]
+```
+
+## 用于检索增强生成 {#usage-for-retrieval-augmented-generation}
+
+关于如何使用此向量存储实现检索增强生成（RAG），请参阅以下指南：
+
+- [检索文档](/oss/deepagents/retrieval)
+- [使用 LangChain 构建 RAG 应用](/oss/deepagents/rag)
+- [智能体式 RAG](/oss/langgraph/agentic-rag)
+
+## API 参考 {#api-reference}
+
+有关 `PGVector` 向量存储所有功能和配置的详细说明，请参阅 [`PGVector`](https://reference.langchain.com/python/langchain-postgres/vectorstores/PGVector) API 参考。

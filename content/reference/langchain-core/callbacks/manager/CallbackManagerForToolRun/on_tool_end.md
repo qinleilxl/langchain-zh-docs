@@ -1,0 +1,32 @@
+---
+kind: "method"
+source: "https://reference.langchain.com/python/langchain-core/callbacks/manager/CallbackManagerForToolRun/on_tool_end"
+title: "on_tool_end"
+qualifiedName: "langchain_core.callbacks.manager.CallbackManagerForToolRun.on_tool_end"
+descriptionZh: "工具运行结束时调用。"
+version: "1.8.0"
+status: "translated"
+sourceDate: "2026-11-14"
+codeSource: "https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/langchain_core/callbacks/manager.py#L1117"
+licenseSource: "https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/LICENSE"
+---
+
+工具运行结束时调用。
+
+## 签名 {#signature}
+
+```python
+def on_tool_end(
+    self,
+    output: Any,
+    **kwargs: Any,
+) -> None:
+    ...
+```
+
+## 参数 {#parameters}
+
+| 名称 | 类型 | 必填 | 说明 |
+| ------ | ------ | ---------- | ------------- |
+| <span id="output"></span>`output` | `Any` | 是 | 工具输出。 |
+| <span id="kwargs"></span>`**kwargs` | `Any` | 否 | 传给事件处理器的关键字参数。 |

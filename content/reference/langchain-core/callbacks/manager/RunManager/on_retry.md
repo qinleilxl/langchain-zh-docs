@@ -1,0 +1,32 @@
+---
+kind: "method"
+source: "https://reference.langchain.com/python/langchain-core/callbacks/manager/RunManager/on_retry"
+title: "on_retry"
+qualifiedName: "langchain_core.callbacks.manager.RunManager.on_retry"
+descriptionZh: "收到重试事件时调用。"
+version: "1.8.0"
+status: "translated"
+sourceDate: "2026-11-14"
+codeSource: "https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/langchain_core/callbacks/manager.py#L560"
+licenseSource: "https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/LICENSE"
+---
+
+收到重试事件时调用。
+
+## 签名 {#signature}
+
+```python
+def on_retry(
+    self,
+    retry_state: RetryCallState,
+    **kwargs: Any,
+) -> None:
+    ...
+```
+
+## 参数 {#parameters}
+
+| 名称 | 类型 | 必填 | 说明 |
+| ------ | ------ | ---------- | ------------- |
+| <span id="retry_state"></span>`retry_state` | `RetryCallState` | 是 | 重试状态。 |
+| <span id="kwargs"></span>`**kwargs` | `Any` | 否 | 其他关键字参数。 |

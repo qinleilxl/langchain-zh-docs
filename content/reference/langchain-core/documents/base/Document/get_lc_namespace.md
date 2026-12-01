@@ -1,0 +1,29 @@
+---
+kind: "method"
+source: "https://reference.langchain.com/python/langchain-core/documents/base/Document/get_lc_namespace"
+title: "get_lc_namespace"
+qualifiedName: "langchain_core.documents.base.Document.get_lc_namespace"
+descriptionZh: "获取 LangChain 对象的命名空间。"
+version: "1.8.0"
+status: "translated"
+sourceDate: "2026-11-14"
+codeSource: "https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/langchain_core/documents/base.py#L322"
+licenseSource: "https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/LICENSE"
+---
+
+获取 LangChain 对象的命名空间。
+
+## 签名 {#signature}
+
+```python
+def get_lc_namespace(
+    cls,
+) -> list[str]:
+    ...
+```
+
+## 返回值 {#returns}
+
+`list[str]`
+
+`["langchain", "schema", "document"]`

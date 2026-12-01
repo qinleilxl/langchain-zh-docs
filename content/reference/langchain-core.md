@@ -1,0 +1,883 @@
+---
+kind: "package"
+source: "https://reference.langchain.com/python/langchain-core"
+title: "langchain-core"
+qualifiedName: "langchain_core"
+descriptionZh: "LangChain 生态系统的基础包，提供模型、消息、工具与 Runnable 等核心接口。"
+version: "1.8.0"
+status: "translated"
+sourceDate: "2026-11-14"
+codeSource: "https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/README.md"
+licenseSource: "https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/LICENSE"
+---
+
+## 简介 {#section-description}
+
+### 🦜🍎️ LangChain Core {#️-langchain-core}
+
+[PyPI 版本记录](https://pypi.org/project/langchain-core/#history) · [MIT 许可](https://opensource.org/licenses/MIT) · [下载统计](https://pypistats.org/packages/langchain-core) · [关注 LangChain 开源项目](https://x.com/langchain_oss)
+
+JavaScript 或 TypeScript 用户可参考 [LangChain.js](https://github.com/langchain-ai/langchainjs)。
+
+[LangSmith](https://www.langchain.com/langsmith) 是用于构建、测试和监控大语言模型应用的统一开发平台，可帮助你更快地将 LangChain 应用部署到生产环境。
+
+### 快速安装 {#quick-install}
+
+~~~bash
+uv add langchain-core
+~~~
+
+### 🤔 LangChain Core 是什么？ {#-what-is-this}
+
+LangChain Core 提供支撑 LangChain 生态系统的基础抽象。
+
+它将各部分设计成相互独立、易于使用的模块。
+
+任何供应商只要实现所需接口，就能让其组件与 LangChain 生态中的其他部分配合使用。
+
+### ⛰️ 为什么基于 LangChain Core 开发？ {#️-why-build-on-top-of-langchain-core}
+
+LangChain 生态系统构建于 `langchain-core` 之上。它有以下优势：
+
+- **模块化**：各项抽象接口相互独立，不绑定某个模型供应商。
+- **稳定性**：项目遵循稳定的版本管理规则。如有不兼容的变更，会提前说明并相应调整版本号。
+- **经过生产验证**：据上游项目介绍，Core 组件在大语言模型生态中拥有庞大的安装基础，已被众多企业用于生产环境。
+
+### 📖 文档 {#-documentation}
+
+完整的符号说明见 [API 参考](https://reference.langchain.com/python/langchain-core/langchain_core)。如需了解 LangChain 的概念、教程和使用示例，请查看 [LangChain 文档](https://docs.langchain.com/oss/python/langchain/overview)，也可用 [Chat LangChain](https://chat.langchain.com) 向文档提问。
+
+### 📕 发布与版本管理 {#-releases--versioning}
+
+请参阅[发布策略](https://docs.langchain.com/oss/python/release-policy)和[版本管理策略](https://docs.langchain.com/oss/python/versioning)。
+
+### 💁 参与贡献 {#-contributing}
+
+LangChain 是一个处于快速发展领域的开源项目，欢迎贡献新功能、基础设施改进或文档完善。具体步骤见[贡献指南](https://docs.langchain.com/oss/python/contributing/overview)。
+
+### 相关资源 {#resources}
+
+- [LangChain Academy](https://academy.langchain.com/)：LangChain 团队编制的免费课程，介绍 LangChain 库和相关产品。
+- [行为准则](https://github.com/langchain-ai/langchain/?tab=coc-ov-file)：社区的行为规范和标准。
+
+## 类 {#section-classes}
+
+- [`AgentAction`](https://reference.langchain.com/python/langchain-core/agents/AgentAction)：表示智能体请求执行的一个动作。<br />动作包含需要调用的工具名称、工具输入和用于记录其他信息的日志。
+- [`AgentActionMessageLog`](https://reference.langchain.com/python/langchain-core/agents/AgentActionMessageLog)：附带聊天消息日志的智能体动作。<br />与 `AgentAction` 类似，但额外保存聊天消息记录，可用于聊天模型。
+- [`AgentStep`](https://reference.langchain.com/python/langchain-core/agents/AgentStep)：执行单个智能体动作后得到的结果。
+- [`AgentFinish`](https://reference.langchain.com/python/langchain-core/agents/AgentFinish)：智能体达到停止条件时的最终返回值。<br />此时，智能体会返回 `AgentFinish`。
+- [`LangSmithRetrieverParams`](https://reference.langchain.com/python/langchain-core/retrievers/LangSmithRetrieverParams)：用于 LangSmith 跟踪的参数。
+- [`BaseRetriever`](https://reference.langchain.com/python/langchain-core/retrievers/BaseRetriever)：文档检索系统的抽象基类。
+- [`PromptValue`](https://reference.langchain.com/python/langchain-core/prompt_values/PromptValue)：语言模型输入的抽象基类。
+- [`StringPromptValue`](https://reference.langchain.com/python/langchain-core/prompt_values/StringPromptValue)：由纯文本构成的提示值。
+- [`ChatPromptValue`](https://reference.langchain.com/python/langchain-core/prompt_values/ChatPromptValue)：由聊天消息构成的提示值。
+- [`ImageURL`](https://reference.langchain.com/python/langchain-core/prompt_values/ImageURL)：多模态模型使用的 OpenAI 格式图像 URL。
+- [`ImagePromptValue`](https://reference.langchain.com/python/langchain-core/prompt_values/ImagePromptValue)：用图像 URL 表示的提示值。
+- [`ChatPromptValueConcrete`](https://reference.langchain.com/python/langchain-core/prompt_values/ChatPromptValueConcrete)：显式枚举受支持消息类型的聊天提示值。
+- [`BaseRateLimiter`](https://reference.langchain.com/python/langchain-core/rate_limiters/BaseRateLimiter)：限流器的抽象基类。
+- [`InMemoryRateLimiter`](https://reference.langchain.com/python/langchain-core/rate_limiters/InMemoryRateLimiter)：使用令牌桶算法限制请求频率的进程内限流器。
+- [`LangChainException`](https://reference.langchain.com/python/langchain-core/exceptions/LangChainException)：LangChain 的通用异常基类。
+- [`TracerException`](https://reference.langchain.com/python/langchain-core/exceptions/TracerException)：追踪模块异常的基类。
+- [`OutputParserException`](https://reference.langchain.com/python/langchain-core/exceptions/OutputParserException)：输出解析器无法解析模型输出时抛出的异常。
+- [`ModelError`](https://reference.langchain.com/python/langchain-core/exceptions/ModelError)：模型调用失败的基类。
+- [`ModelAuthenticationError`](https://reference.langchain.com/python/langchain-core/exceptions/ModelAuthenticationError)：模型提供商认证失败时抛出的异常（HTTP 401）。
+- [`ModelPermissionDeniedError`](https://reference.langchain.com/python/langchain-core/exceptions/ModelPermissionDeniedError)：凭据无权执行模型请求时抛出的异常（HTTP 403）。
+- [`ModelInvalidRequestError`](https://reference.langchain.com/python/langchain-core/exceptions/ModelInvalidRequestError)：模型提供商拒绝无效请求时抛出的异常，例如 HTTP 400。
+- [`ModelNotFoundError`](https://reference.langchain.com/python/langchain-core/exceptions/ModelNotFoundError)：找不到所请求模型时抛出的异常（HTTP 404）。
+- [`ModelRateLimitError`](https://reference.langchain.com/python/langchain-core/exceptions/ModelRateLimitError)：超过模型提供商的速率限制时抛出的异常（HTTP 429）。
+- [`ModelAPIError`](https://reference.langchain.com/python/langchain-core/exceptions/ModelAPIError)：模型提供商报告服务器故障时抛出的异常（HTTP 5xx）。
+- [`ModelConnectionError`](https://reference.langchain.com/python/langchain-core/exceptions/ModelConnectionError)：无法连接到模型提供商时抛出的异常。
+- [`ModelTimeoutError`](https://reference.langchain.com/python/langchain-core/exceptions/ModelTimeoutError)：模型请求超时时抛出的异常。
+- [`ContextOverflowError`](https://reference.langchain.com/python/langchain-core/exceptions/ContextOverflowError)：模型输入超出上下文上限时抛出的异常。
+- [`ModelRefusalError`](https://reference.langchain.com/python/langchain-core/exceptions/ModelRefusalError)：模型拒绝生成请求的输出时抛出的异常。
+- [`ErrorCode`](https://reference.langchain.com/python/langchain-core/exceptions/ErrorCode)：用于指向 LangChain 故障排查指南的错误代码枚举。
+- [`ChatSession`](https://reference.langchain.com/python/langchain-core/chat_sessions/ChatSession)：表示一次对话、一个聊天频道或其他一组相关消息。
+- [`BaseCache`](https://reference.langchain.com/python/langchain-core/caches/BaseCache)：语言模型缓存的基础接口。
+- [`InMemoryCache`](https://reference.langchain.com/python/langchain-core/caches/InMemoryCache)：将生成结果保存在当前进程内存中的缓存。
+- [`BaseChatLoader`](https://reference.langchain.com/python/langchain-core/chat_loaders/BaseChatLoader)：聊天记录加载器的抽象基类。
+- [`BaseStore`](https://reference.langchain.com/python/langchain-core/stores/BaseStore)：提供批量读写和键遍历的键值存储抽象接口。
+- [`InMemoryBaseStore`](https://reference.langchain.com/python/langchain-core/stores/InMemoryBaseStore)：用字典实现的内存键值存储，键为字符串，值类型可参数化。
+- [`InMemoryStore`](https://reference.langchain.com/python/langchain-core/stores/InMemoryStore)：可保存任意类型值的内存键值存储。
+- [`InMemoryByteStore`](https://reference.langchain.com/python/langchain-core/stores/InMemoryByteStore)：面向字节串的内存键值存储。
+- [`InvalidKeyException`](https://reference.langchain.com/python/langchain-core/stores/InvalidKeyException)：键无效时使用的 LangChain 异常。
+- [`Visitor`](https://reference.langchain.com/python/langchain-core/structured_query/Visitor)：定义用访问者模式转换中间表示（IR）的接口。
+- [`Expr`](https://reference.langchain.com/python/langchain-core/structured_query/Expr)：所有查询表达式的基类。
+- [`Operator`](https://reference.langchain.com/python/langchain-core/structured_query/Operator)：逻辑运算符的枚举。
+- [`Comparator`](https://reference.langchain.com/python/langchain-core/structured_query/Comparator)：比较运算符的枚举。
+- [`FilterDirective`](https://reference.langchain.com/python/langchain-core/structured_query/FilterDirective)：筛选表达式的基类。
+- [`Comparison`](https://reference.langchain.com/python/langchain-core/structured_query/Comparison)：将属性与给定值进行比较。
+- [`Operation`](https://reference.langchain.com/python/langchain-core/structured_query/Operation)：对筛选表达式进行逻辑运算。
+- [`StructuredQuery`](https://reference.langchain.com/python/langchain-core/structured_query/StructuredQuery)：结构化查询。
+- [`BaseCrossEncoder`](https://reference.langchain.com/python/langchain-core/cross_encoders/BaseCrossEncoder)：交叉编码器（cross-encoder）模型的抽象接口。
+- [`BaseExampleSelector`](https://reference.langchain.com/python/langchain-core/example_selectors/base/BaseExampleSelector)：用于选择提示词示例的抽象接口。
+- [`SemanticSimilarityExampleSelector`](https://reference.langchain.com/python/langchain-core/example_selectors/semantic_similarity/SemanticSimilarityExampleSelector)：按语义相似度选取示例。
+- [`MaxMarginalRelevanceExampleSelector`](https://reference.langchain.com/python/langchain-core/example_selectors/semantic_similarity/MaxMarginalRelevanceExampleSelector)：用最大边际相关性（Maximal Marginal Relevance，MMR）选择示例。
+- [`LengthBasedExampleSelector`](https://reference.langchain.com/python/langchain-core/example_selectors/length_based/LengthBasedExampleSelector)：按提示词的长度预算选取示例。
+- [`TextAccessor`](https://reference.langchain.com/python/langchain-core/messages/base/TextAccessor)：类似字符串的对象，既支持属性访问，也支持方法调用。
+- [`BaseMessage`](https://reference.langchain.com/python/langchain-core/messages/base/BaseMessage)：聊天消息的抽象基类。
+- [`BaseMessageChunk`](https://reference.langchain.com/python/langchain-core/messages/base/BaseMessageChunk)：消息分块，可与其他消息分块拼接。
+- [`RemoveMessage`](https://reference.langchain.com/python/langchain-core/messages/modifier/RemoveMessage)：用于删除其他消息的消息。
+- [`SystemMessage`](https://reference.langchain.com/python/langchain-core/messages/system/SystemMessage)：用于设定模型行为的系统消息。通常作为输入消息序列的第一条消息。
+- [`SystemMessageChunk`](https://reference.langchain.com/python/langchain-core/messages/system/SystemMessageChunk)：系统消息的可拼接分块。
+- [`ToolOutputMixin`](https://reference.langchain.com/python/langchain-core/messages/tool/ToolOutputMixin)：供工具直接返回的对象使用的混入类。
+- [`ToolMessage`](https://reference.langchain.com/python/langchain-core/messages/tool/ToolMessage)：将工具执行结果传回聊天模型的消息。
+- [`ToolMessageChunk`](https://reference.langchain.com/python/langchain-core/messages/tool/ToolMessageChunk)：工具消息的可拼接分块，用于逐步合并工具执行结果的内容。
+- [`ToolCall`](https://reference.langchain.com/python/langchain-core/messages/tool/ToolCall)（`messages.tool`）：表示 AI 请求调用工具。
+- [`ToolCallChunk`](https://reference.langchain.com/python/langchain-core/messages/tool/ToolCallChunk)（`messages.tool`）：模型流式输出中的工具调用片段。
+- [`FunctionMessage`](https://reference.langchain.com/python/langchain-core/messages/function/FunctionMessage)：将工具的执行结果传回模型的消息。
+- [`FunctionMessageChunk`](https://reference.langchain.com/python/langchain-core/messages/function/FunctionMessageChunk)：函数消息的可拼接分块，继承函数消息的名称字段。
+- [`NotificationMetadata`](https://reference.langchain.com/python/langchain-core/messages/notification/NotificationMetadata)：记录由哪个功能添加了消息，以及该功能附带的字段。
+- [`HumanMessage`](https://reference.langchain.com/python/langchain-core/messages/human/HumanMessage)：用户发送给聊天模型的消息。
+- [`HumanMessageChunk`](https://reference.langchain.com/python/langchain-core/messages/human/HumanMessageChunk)：用户消息的可拼接分块。
+- [`InputTokenDetails`](https://reference.langchain.com/python/langchain-core/messages/ai/InputTokenDetails)：输入 token 数量的明细。
+- [`OutputTokenDetails`](https://reference.langchain.com/python/langchain-core/messages/ai/OutputTokenDetails)：输出 token 数量的明细。
+- [`UsageMetadata`](https://reference.langchain.com/python/langchain-core/messages/ai/UsageMetadata)：跨模型一致的消息用量元数据。
+- [`AIMessage`](https://reference.langchain.com/python/langchain-core/messages/ai/AIMessage)：聊天模型对提示的响应。
+- [`AIMessageChunk`](https://reference.langchain.com/python/langchain-core/messages/ai/AIMessageChunk)：聊天模型流式输出的消息片段。
+- [`Citation`](https://reference.langchain.com/python/langchain-core/messages/content/Citation)：用于引用文档内容的注解。
+- [`NonStandardAnnotation`](https://reference.langchain.com/python/langchain-core/messages/content/NonStandardAnnotation)：提供商特有的注解格式。
+- [`TextContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/TextContentBlock)：大语言模型的文本输出。
+- [`ToolCall`](https://reference.langchain.com/python/langchain-core/messages/content/ToolCall)（`messages.content`）：表示 AI 请求调用工具。
+- [`ToolCallChunk`](https://reference.langchain.com/python/langchain-core/messages/content/ToolCallChunk)（`messages.content`）：流式传输中产生的工具调用分块。
+- [`InvalidToolCall`](https://reference.langchain.com/python/langchain-core/messages/content/InvalidToolCall)：记录大语言模型生成的无效工具调用。
+- [`ServerToolCall`](https://reference.langchain.com/python/langchain-core/messages/content/ServerToolCall)：在服务端执行的工具调用。
+- [`ServerToolCallChunk`](https://reference.langchain.com/python/langchain-core/messages/content/ServerToolCallChunk)：流式传输中产生的服务端工具调用分块。
+- [`ServerToolResult`](https://reference.langchain.com/python/langchain-core/messages/content/ServerToolResult)：服务端工具调用的结果。
+- [`ReasoningContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/ReasoningContentBlock)：大语言模型的推理输出。
+- [`RefusalContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/RefusalContentBlock)：模型提供商明确报告的拒绝。
+- [`ImageContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/ImageContentBlock)：图像数据。
+- [`VideoContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/VideoContentBlock)：视频数据。
+- [`AudioContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/AudioContentBlock)：音频数据。
+- [`PlainTextContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/PlainTextContentBlock)：纯文本数据，例如来自 `.txt` 或 `.md` 文档。
+- [`FileContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/FileContentBlock)：不属于其他多模态内容块类型的文件数据。
+- [`NonStandardContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/NonStandardContentBlock)：提供商特有的内容数据。
+- [`ChatMessage`](https://reference.langchain.com/python/langchain-core/messages/chat/ChatMessage)：可以指定任意发言者（也就是角色）的消息。
+- [`ChatMessageChunk`](https://reference.langchain.com/python/langchain-core/messages/chat/ChatMessageChunk)：聊天消息的可拼接分块，继承并保留 `ChatMessage` 的角色信息。
+- [`BasePromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/base/BasePromptTemplate)：所有提示模板的基类，生成格式化的提示。
+- [`ImagePromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/image/ImagePromptTemplate)：用于多模态模型的图像提示模板。
+- [`StructuredPrompt`](https://reference.langchain.com/python/langchain-core/prompts/structured/StructuredPrompt)：语言模型的结构化提示模板。
+- [`PromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/prompt/PromptTemplate)：语言模型的提示模板。
+- [`FewShotPromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/few_shot/FewShotPromptTemplate)：包含少样本示例的提示模板。
+- [`FewShotChatMessagePromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/few_shot/FewShotChatMessagePromptTemplate)：支持少样本示例的聊天提示模板。
+- [`DictPromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/dict/DictPromptTemplate)：用字典表示的模板。
+- [`StringPromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/string/StringPromptTemplate)：提供 `format` 方法并生成提示值的字符串提示基类。
+- [`MessagesPlaceholder`](https://reference.langchain.com/python/langchain-core/prompts/chat/MessagesPlaceholder)：接收已经以消息列表形式提供的变量的提示模板。
+- [`BaseStringMessagePromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/chat/BaseStringMessagePromptTemplate)：采用字符串提示模板的消息提示模板基类。
+- [`ChatMessagePromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/chat/ChatMessagePromptTemplate)：聊天消息提示模板。
+- [`HumanMessagePromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/chat/HumanMessagePromptTemplate)：用户消息提示模板。
+- [`AIMessagePromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/chat/AIMessagePromptTemplate)：AI 消息提示模板。
+- [`SystemMessagePromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/chat/SystemMessagePromptTemplate)：系统消息提示模板。
+- [`BaseChatPromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/chat/BaseChatPromptTemplate)：聊天提示模板的基类。
+- [`ChatPromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/chat/ChatPromptTemplate)：适用于聊天模型的提示模板。
+- [`BaseMessagePromptTemplate`](https://reference.langchain.com/python/langchain-core/prompts/message/BaseMessagePromptTemplate)：消息提示模板的基类。
+- [`FewShotPromptWithTemplates`](https://reference.langchain.com/python/langchain-core/prompts/few_shot_with_templates/FewShotPromptWithTemplates)：包含少样本示例的提示模板。
+- [`RunnableWithFallbacks`](https://reference.langchain.com/python/langchain-core/runnables/fallbacks/RunnableWithFallbacks)：可在运行失败时尝试其他 `Runnable` 的可运行组件。
+- [`ExponentialJitterParams`](https://reference.langchain.com/python/langchain-core/runnables/retry/ExponentialJitterParams)：用于配置 `tenacity.wait_exponential_jitter` 的参数。
+- [`RunnableRetry`](https://reference.langchain.com/python/langchain-core/runnables/retry/RunnableRetry)：在可运行组件失败时重试。
+- [`Runnable`](https://reference.langchain.com/python/langchain-core/runnables/base/Runnable)：可调用、批处理、流式处理并进行组合的工作单元。
+- [`RunnableSerializable`](https://reference.langchain.com/python/langchain-core/runnables/base/RunnableSerializable)：可以序列化为 JSON 的可运行组件。
+- [`RunnableSequence`](https://reference.langchain.com/python/langchain-core/runnables/base/RunnableSequence)：顺序执行多个 Runnable，逐步传递输出。
+- [`RunnableParallel`](https://reference.langchain.com/python/langchain-core/runnables/base/RunnableParallel)：让多个 Runnable 并行处理同一个输入。
+- [`RunnableGenerator`](https://reference.langchain.com/python/langchain-core/runnables/base/RunnableGenerator)：运行生成器函数的可运行组件。
+- [`RunnableLambda`](https://reference.langchain.com/python/langchain-core/runnables/base/RunnableLambda)：将 Python 可调用对象包装为 Runnable。
+- [`RunnableEachBase`](https://reference.langchain.com/python/langchain-core/runnables/base/RunnableEachBase)：实现逐项运行逻辑的 `RunnableEachBase` 基类。
+- [`RunnableEach`](https://reference.langchain.com/python/langchain-core/runnables/base/RunnableEach)：对一组输入逐项应用所绑定组件的 `RunnableEach` 类。
+- [`RunnableBindingBase`](https://reference.langchain.com/python/langchain-core/runnables/base/RunnableBindingBase)：将调用连同一组 `**kwargs` 委托给另一个 `Runnable` 的可运行组件。
+- [`RunnableBinding`](https://reference.langchain.com/python/langchain-core/runnables/base/RunnableBinding)：为 `Runnable` 包装额外功能。
+- [`RouterInput`](https://reference.langchain.com/python/langchain-core/runnables/router/RouterInput)：路由组件接收的输入格式。
+- [`RouterRunnable`](https://reference.langchain.com/python/langchain-core/runnables/router/RouterRunnable)：根据 `Input['key']` 在多个可运行组件之间选择目标的 `Runnable`。
+- [`DynamicRunnable`](https://reference.langchain.com/python/langchain-core/runnables/configurable/DynamicRunnable)：可以在运行时动态配置、也可以序列化的 `Runnable`。
+- [`RunnableConfigurableFields`](https://reference.langchain.com/python/langchain-core/runnables/configurable/RunnableConfigurableFields)：可以在运行时改变配置的可运行组件。
+- [`StrEnum`](https://reference.langchain.com/python/langchain-core/runnables/configurable/StrEnum)：值为字符串的枚举类型。
+- [`RunnableConfigurableAlternatives`](https://reference.langchain.com/python/langchain-core/runnables/configurable/RunnableConfigurableAlternatives)：可以在运行时改变配置的可运行组件。
+- [`EventData`](https://reference.langchain.com/python/langchain-core/runnables/schema/EventData)：流式事件关联的数据内容。
+- [`BaseStreamEvent`](https://reference.langchain.com/python/langchain-core/runnables/schema/BaseStreamEvent)：组件运行时生成的流式事件。
+- [`StandardStreamEvent`](https://reference.langchain.com/python/langchain-core/runnables/schema/StandardStreamEvent)：按照 LangChain 事件数据约定生成的标准流式事件。
+- [`CustomStreamEvent`](https://reference.langchain.com/python/langchain-core/runnables/schema/CustomStreamEvent)：由用户创建的自定义流式事件。
+- [`IsLocalDict`](https://reference.langchain.com/python/langchain-core/runnables/utils/IsLocalDict)：检查某个名称是否被当作局部字典使用。
+- [`IsFunctionArgDict`](https://reference.langchain.com/python/langchain-core/runnables/utils/IsFunctionArgDict)：检查函数的第一个参数是否为字典。
+- [`NonLocals`](https://reference.langchain.com/python/langchain-core/runnables/utils/NonLocals)：收集代码所访问的非局部变量。
+- [`FunctionNonLocals`](https://reference.langchain.com/python/langchain-core/runnables/utils/FunctionNonLocals)：收集函数所访问的非局部变量。
+- [`GetLambdaSource`](https://reference.langchain.com/python/langchain-core/runnables/utils/GetLambdaSource)：获取 lambda 函数的源代码。
+- [`AddableDict`](https://reference.langchain.com/python/langchain-core/runnables/utils/AddableDict)：可以与另一个字典相加的字典。
+- [`SupportsAdd`](https://reference.langchain.com/python/langchain-core/runnables/utils/SupportsAdd)：支持加法运算的对象所实现的协议。
+- [`ConfigurableField`](https://reference.langchain.com/python/langchain-core/runnables/utils/ConfigurableField)：用户可以设置的可配置字段。
+- [`ConfigurableFieldSingleOption`](https://reference.langchain.com/python/langchain-core/runnables/utils/ConfigurableFieldSingleOption)：用户可以配置的单选字段，支持一个默认值。
+- [`ConfigurableFieldMultiOption`](https://reference.langchain.com/python/langchain-core/runnables/utils/ConfigurableFieldMultiOption)：用户可以配置的多选字段，支持多个默认值。
+- [`ConfigurableFieldSpec`](https://reference.langchain.com/python/langchain-core/runnables/utils/ConfigurableFieldSpec)：描述用户可配置字段的规范。
+- [`Stringifiable`](https://reference.langchain.com/python/langchain-core/runnables/graph/Stringifiable)：对应可转换为字符串对象的协议。
+- [`LabelsDict`](https://reference.langchain.com/python/langchain-core/runnables/graph/LabelsDict)：保存图中节点和边标签的字典。
+- [`Edge`](https://reference.langchain.com/python/langchain-core/runnables/graph/Edge)：图中连接两个节点的边。
+- [`Node`](https://reference.langchain.com/python/langchain-core/runnables/graph/Node)：表示图中的一个节点。
+- [`Branch`](https://reference.langchain.com/python/langchain-core/runnables/graph/Branch)：图中的分支定义。
+- [`CurveStyle`](https://reference.langchain.com/python/langchain-core/runnables/graph/CurveStyle)：Mermaid 支持的多种曲线样式的枚举。
+- [`NodeStyles`](https://reference.langchain.com/python/langchain-core/runnables/graph/NodeStyles)：定义不同类型节点所用的十六进制颜色及样式。
+- [`MermaidDrawMethod`](https://reference.langchain.com/python/langchain-core/runnables/graph/MermaidDrawMethod)：Mermaid 支持的多种绘制方式的枚举。
+- [`Graph`](https://reference.langchain.com/python/langchain-core/runnables/graph/Graph)：由节点和边组成的图结构。
+- [`RunnableBranch`](https://reference.langchain.com/python/langchain-core/runnables/branch/RunnableBranch)：根据条件选择要执行的分支的 `Runnable`。
+- [`RunnablePassthrough`](https://reference.langchain.com/python/langchain-core/runnables/passthrough/RunnablePassthrough)：原样传递输入，或在字典输出中补充字段的可运行组件。
+- [`RunnableAssign`](https://reference.langchain.com/python/langchain-core/runnables/passthrough/RunnableAssign)：给类型为 `dict[str, Any]` 的输入添加键值对的可运行组件。
+- [`RunnablePick`](https://reference.langchain.com/python/langchain-core/runnables/passthrough/RunnablePick)：从类型为 `dict[str, Any]` 的输入选择键的可运行组件。
+- [`PngDrawer`](https://reference.langchain.com/python/langchain-core/runnables/graph_png/PngDrawer)：将状态图绘制为 PNG 文件的辅助类。
+- [`RunnableWithMessageHistory`](https://reference.langchain.com/python/langchain-core/runnables/history/RunnableWithMessageHistory)：为另一个 `Runnable` 管理聊天消息历史的可运行组件。
+- [`EmptyDict`](https://reference.langchain.com/python/langchain-core/runnables/config/EmptyDict)：表示空字典的类型定义。
+- [`RunnableConfig`](https://reference.langchain.com/python/langchain-core/runnables/config/RunnableConfig)：承载 Runnable 的运行选项、追踪信息和可配置值。
+- [`ContextThreadPoolExecutor`](https://reference.langchain.com/python/langchain-core/runnables/config/ContextThreadPoolExecutor)：将调用方上下文复制到工作线程的线程池执行器。
+- [`VertexViewer`](https://reference.langchain.com/python/langchain-core/runnables/graph_ascii/VertexViewer)：图中顶点的显示对象。
+- [`AsciiCanvas`](https://reference.langchain.com/python/langchain-core/runnables/graph_ascii/AsciiCanvas)：用于绘制 ASCII 图形的类。
+- [`LangChainTracer`](https://reference.langchain.com/python/langchain-core/tracers/langchain/LangChainTracer)：将运行记录发送到 LangSmith 的追踪器。
+- [`BaseTracer`](https://reference.langchain.com/python/langchain-core/tracers/base/BaseTracer)：同步追踪器的基础接口。
+- [`AsyncBaseTracer`](https://reference.langchain.com/python/langchain-core/tracers/base/AsyncBaseTracer)：异步追踪器的基础接口。
+- [`LogEntry`](https://reference.langchain.com/python/langchain-core/tracers/log_stream/LogEntry)：运行日志中的一条子运行记录。
+- [`RunState`](https://reference.langchain.com/python/langchain-core/tracers/log_stream/RunState)：根运行的当前日志状态。
+- [`RunLogPatch`](https://reference.langchain.com/python/langchain-core/tracers/log_stream/RunLogPatch)：运行日志的增量补丁。
+- [`RunLog`](https://reference.langchain.com/python/langchain-core/tracers/log_stream/RunLog)：包含运行状态的日志。
+- [`LogStreamCallbackHandler`](https://reference.langchain.com/python/langchain-core/tracers/log_stream/LogStreamCallbackHandler)：将运行日志以补丁形式写入流的追踪器。
+- [`FunctionCallbackHandler`](https://reference.langchain.com/python/langchain-core/tracers/stdout/FunctionCallbackHandler)：将格式化的追踪消息传给自定义函数的追踪器。
+- [`ConsoleCallbackHandler`](https://reference.langchain.com/python/langchain-core/tracers/stdout/ConsoleCallbackHandler)：将追踪消息打印到控制台的追踪器。
+- [`RunCollectorCallbackHandler`](https://reference.langchain.com/python/langchain-core/tracers/run_collector/RunCollectorCallbackHandler)：在列表中收集运行及其所有嵌套运行的追踪器，便于检查和评估。
+- [`RunInfo`](https://reference.langchain.com/python/langchain-core/tracers/event_stream/RunInfo)（`tracers.event_stream`）：记录运行信息及其元数据的字典类型。
+- [`EvaluatorCallbackHandler`](https://reference.langchain.com/python/langchain-core/tracers/evaluation/EvaluatorCallbackHandler)：在持久化运行时调用运行评估器的追踪器。
+- [`RootListenersTracer`](https://reference.langchain.com/python/langchain-core/tracers/root_listeners/RootListenersTracer)：在根运行开始、成功结束或出错时调用同步监听器的追踪器。
+- [`AsyncRootListenersTracer`](https://reference.langchain.com/python/langchain-core/tracers/root_listeners/AsyncRootListenersTracer)：在根运行开始、成功结束或出错时调用异步监听器的追踪器。
+- [`VectorStore`](https://reference.langchain.com/python/langchain-core/vectorstores/base/VectorStore)：向量存储和搜索的抽象接口。
+- [`VectorStoreRetriever`](https://reference.langchain.com/python/langchain-core/vectorstores/base/VectorStoreRetriever)：将向量存储作为标准的文档检索器使用。
+- [`InMemoryVectorStore`](https://reference.langchain.com/python/langchain-core/vectorstores/in_memory/InMemoryVectorStore)：通过字典和余弦相似度实现的内存向量存储。
+- [`BaseLLMOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/base/BaseLLMOutputParser)：用于解析模型输出的抽象基类。
+- [`BaseGenerationOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/base/BaseGenerationOutputParser)：用于解析大语言模型调用输出的基类。
+- [`BaseOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/base/BaseOutputParser)：用于解析大语言模型调用输出的基类。
+- [`PydanticOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/pydantic/PydanticOutputParser)：使用 Pydantic 模型解析输出。
+- [`OutputFunctionsParser`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_functions/OutputFunctionsParser)：解析取值限于指定集合的输出。
+- [`JsonOutputFunctionsParser`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_functions/JsonOutputFunctionsParser)：将输出解析为 JSON 对象。
+- [`JsonKeyOutputFunctionsParser`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_functions/JsonKeyOutputFunctionsParser)：从解析得到的 JSON 对象中取出指定键的值。
+- [`PydanticOutputFunctionsParser`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_functions/PydanticOutputFunctionsParser)：将输出解析为 Pydantic 对象。
+- [`PydanticAttrOutputFunctionsParser`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_functions/PydanticAttrOutputFunctionsParser)：从解析得到的 Pydantic 对象中取出指定属性。
+- [`XMLOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/xml/XMLOutputParser)：将输出按 XML 格式解析。
+- [`JsonOutputToolsParser`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_tools/JsonOutputToolsParser)：从 OpenAI 的响应中解析工具调用。
+- [`JsonOutputKeyToolsParser`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_tools/JsonOutputKeyToolsParser)：从 OpenAI 的响应中解析工具调用。
+- [`PydanticToolsParser`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_tools/PydanticToolsParser)：从 OpenAI 的响应中解析工具调用。
+- [`StrOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/string/StrOutputParser)：从模型输出中提取文本并返回字符串。
+- [`ListOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/list/ListOutputParser)：将模型输出解析为列表。
+- [`CommaSeparatedListOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/list/CommaSeparatedListOutputParser)：将模型输出解析为逗号分隔的列表。
+- [`NumberedListOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/list/NumberedListOutputParser)：解析编号列表。
+- [`MarkdownListOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/list/MarkdownListOutputParser)：解析 Markdown 列表。
+- [`JsonOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/json/JsonOutputParser)：将大语言模型的调用输出解析为 JSON 对象。
+- [`BaseTransformOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/transform/BaseTransformOutputParser)：可处理流式输入的输出解析器基类。
+- [`BaseCumulativeTransformOutputParser`](https://reference.langchain.com/python/langchain-core/output_parsers/transform/BaseCumulativeTransformOutputParser)：可处理流式输入的输出解析器基类。
+- [`Generation`](https://reference.langchain.com/python/langchain-core/outputs/generation/Generation)：文本生成模型的一条输出。
+- [`GenerationChunk`](https://reference.langchain.com/python/langchain-core/outputs/generation/GenerationChunk)：文本生成结果的可拼接分块。
+- [`ChatGeneration`](https://reference.langchain.com/python/langchain-core/outputs/chat_generation/ChatGeneration)：聊天模型的一条生成结果。
+- [`ChatGenerationChunk`](https://reference.langchain.com/python/langchain-core/outputs/chat_generation/ChatGenerationChunk)：聊天模型生成结果的可拼接分块。
+- [`ChatResult`](https://reference.langchain.com/python/langchain-core/outputs/chat_result/ChatResult)：使用单个提示调用聊天模型时的结果容器。
+- [`LLMResult`](https://reference.langchain.com/python/langchain-core/outputs/llm_result/LLMResult)：保存一次语言模型调用结果的容器。
+- [`RunInfo`](https://reference.langchain.com/python/langchain-core/outputs/run_info/RunInfo)（`outputs.run_info`）：保存链或模型单次运行的元数据。
+- [`FakeEmbeddings`](https://reference.langchain.com/python/langchain-core/embeddings/fake/FakeEmbeddings)：用于单元测试的模拟嵌入模型。
+- [`DeterministicFakeEmbedding`](https://reference.langchain.com/python/langchain-core/embeddings/fake/DeterministicFakeEmbedding)：用于单元测试的确定性模拟嵌入模型。
+- [`Embeddings`](https://reference.langchain.com/python/langchain-core/embeddings/embeddings/Embeddings)：用于实现文本嵌入模型的抽象接口。
+- [`BaseDecisionModel`](https://reference.langchain.com/python/langchain-core/decisions/base/BaseDecisionModel)：针对文本、消息或结构化状态回答带类型的问题。
+- [`NoulCriteria`](https://reference.langchain.com/python/langchain-core/decisions/types/NoulCriteria)：为 Noul 问题的肯定和否定结果提供可选说明。
+- [`Noul`](https://reference.langchain.com/python/langchain-core/decisions/types/Noul)：提出一个二元问题，获取答案为“是”的概率。
+- [`Choice`](https://reference.langchain.com/python/langchain-core/decisions/types/Choice)：从一组给定的候选标签中选择一个。
+- [`Score`](https://reference.langchain.com/python/langchain-core/decisions/types/Score)：按一组有序的评分标准评估状态。
+- [`Box`](https://reference.langchain.com/python/langchain-core/decisions/types/Box)：在输入状态中的图像里定位指令所描述的目标。
+- [`ClassifierRequest`](https://reference.langchain.com/python/langchain-core/decisions/types/ClassifierRequest)：调用决策模型一次所需的完整输入。
+- [`NoulAnswer`](https://reference.langchain.com/python/langchain-core/decisions/types/NoulAnswer)：Noul 问题的答案为“是”的概率。
+- [`ChoiceAnswer`](https://reference.langchain.com/python/langchain-core/decisions/types/ChoiceAnswer)：Choice 选中的标签，以及各标签的概率分布和选中标签的置信度。
+- [`ScoreAnswer`](https://reference.langchain.com/python/langchain-core/decisions/types/ScoreAnswer)：Score 的期望分数、评分标准、概率分布和置信度。
+- [`BoxCoordinates`](https://reference.langchain.com/python/langchain-core/decisions/types/BoxCoordinates)：用 0 到 1 的比例表示边界框四条边在图像上的位置。
+- [`BoxAnswer`](https://reference.langchain.com/python/langchain-core/decisions/types/BoxAnswer)：Box 问题所描述目标的位置。
+- [`ClassifierResponse`](https://reference.langchain.com/python/langchain-core/decisions/types/ClassifierResponse)：一次分类请求返回的带类型的答案和元数据。
+- [`RetrieverManagerMixin`](https://reference.langchain.com/python/langchain-core/callbacks/base/RetrieverManagerMixin)：提供 `Retriever` 回调的混入类。
+- [`LLMManagerMixin`](https://reference.langchain.com/python/langchain-core/callbacks/base/LLMManagerMixin)：提供 LLM 回调的混入类。
+- [`ChainManagerMixin`](https://reference.langchain.com/python/langchain-core/callbacks/base/ChainManagerMixin)：提供链回调的混入类。
+- [`ToolManagerMixin`](https://reference.langchain.com/python/langchain-core/callbacks/base/ToolManagerMixin)：提供工具回调的混入类。
+- [`CallbackManagerMixin`](https://reference.langchain.com/python/langchain-core/callbacks/base/CallbackManagerMixin)：供回调管理器使用的混入类。
+- [`RunManagerMixin`](https://reference.langchain.com/python/langchain-core/callbacks/base/RunManagerMixin)：供运行管理器使用的混入类。
+- [`BaseCallbackHandler`](https://reference.langchain.com/python/langchain-core/callbacks/base/BaseCallbackHandler)：回调处理器的基类。
+- [`AsyncCallbackHandler`](https://reference.langchain.com/python/langchain-core/callbacks/base/AsyncCallbackHandler)：异步回调处理器的基类。
+- [`BaseCallbackManager`](https://reference.langchain.com/python/langchain-core/callbacks/base/BaseCallbackManager)：回调管理器的基类。
+- [`BaseRunManager`](https://reference.langchain.com/python/langchain-core/callbacks/manager/BaseRunManager)：运行管理器的基类。它是与一次具体运行绑定的回调管理器。
+- [`RunManager`](https://reference.langchain.com/python/langchain-core/callbacks/manager/RunManager)：同步运行管理器。
+- [`ParentRunManager`](https://reference.langchain.com/python/langchain-core/callbacks/manager/ParentRunManager)：同步父级运行管理器。
+- [`AsyncRunManager`](https://reference.langchain.com/python/langchain-core/callbacks/manager/AsyncRunManager)：异步运行管理器。
+- [`AsyncParentRunManager`](https://reference.langchain.com/python/langchain-core/callbacks/manager/AsyncParentRunManager)：异步父级运行管理器。
+- [`CallbackManagerForLLMRun`](https://reference.langchain.com/python/langchain-core/callbacks/manager/CallbackManagerForLLMRun)：LLM 运行的同步回调管理器。
+- [`AsyncCallbackManagerForLLMRun`](https://reference.langchain.com/python/langchain-core/callbacks/manager/AsyncCallbackManagerForLLMRun)：LLM 运行的异步回调管理器。
+- [`CallbackManagerForChainRun`](https://reference.langchain.com/python/langchain-core/callbacks/manager/CallbackManagerForChainRun)：链运行的同步回调管理器。
+- [`AsyncCallbackManagerForChainRun`](https://reference.langchain.com/python/langchain-core/callbacks/manager/AsyncCallbackManagerForChainRun)：链运行的异步回调管理器。
+- [`CallbackManagerForToolRun`](https://reference.langchain.com/python/langchain-core/callbacks/manager/CallbackManagerForToolRun)：工具运行的同步回调管理器。
+- [`AsyncCallbackManagerForToolRun`](https://reference.langchain.com/python/langchain-core/callbacks/manager/AsyncCallbackManagerForToolRun)：工具运行的异步回调管理器。
+- [`CallbackManagerForRetrieverRun`](https://reference.langchain.com/python/langchain-core/callbacks/manager/CallbackManagerForRetrieverRun)：检索器运行的同步回调管理器。
+- [`AsyncCallbackManagerForRetrieverRun`](https://reference.langchain.com/python/langchain-core/callbacks/manager/AsyncCallbackManagerForRetrieverRun)：检索器运行的异步回调管理器。
+- [`CallbackManager`](https://reference.langchain.com/python/langchain-core/callbacks/manager/CallbackManager)：LangChain 的同步回调管理器。
+- [`CallbackManagerForChainGroup`](https://reference.langchain.com/python/langchain-core/callbacks/manager/CallbackManagerForChainGroup)：链组的同步回调管理器。
+- [`AsyncCallbackManager`](https://reference.langchain.com/python/langchain-core/callbacks/manager/AsyncCallbackManager)：处理 LangChain 回调的异步回调管理器。
+- [`AsyncCallbackManagerForChainGroup`](https://reference.langchain.com/python/langchain-core/callbacks/manager/AsyncCallbackManagerForChainGroup)：链组的异步回调管理器。
+- [`StdOutCallbackHandler`](https://reference.langchain.com/python/langchain-core/callbacks/stdout/StdOutCallbackHandler)：将内容写到标准输出的回调处理器。
+- [`StreamingStdOutCallbackHandler`](https://reference.langchain.com/python/langchain-core/callbacks/streaming_stdout/StreamingStdOutCallbackHandler)：用于流式输出的回调处理器。
+- [`UsageMetadataCallbackHandler`](https://reference.langchain.com/python/langchain-core/callbacks/usage/UsageMetadataCallbackHandler)：跟踪 `AIMessage.usage_metadata` 的回调处理器。
+- [`FileCallbackHandler`](https://reference.langchain.com/python/langchain-core/callbacks/file/FileCallbackHandler)：将回调输出写入文件的处理器。
+- [`LangChainDeprecationWarning`](https://reference.langchain.com/python/langchain-core/_api/deprecation/LangChainDeprecationWarning)：用于提醒 LangChain 用户某个 API 已弃用的警告类。
+- [`LangChainPendingDeprecationWarning`](https://reference.langchain.com/python/langchain-core/_api/deprecation/LangChainPendingDeprecationWarning)：用于提醒 LangChain 用户某个 API 将在未来弃用的警告类。
+- [`LangChainBetaWarning`](https://reference.langchain.com/python/langchain-core/_api/beta_decorator/LangChainBetaWarning)：用于提醒 LangChain 用户某个 API 仍处于 beta 阶段的警告类。
+- [`RecordManager`](https://reference.langchain.com/python/langchain-core/indexing/base/RecordManager)：记录已写入文档和写入时间的抽象接口。
+- [`InMemoryRecordManager`](https://reference.langchain.com/python/langchain-core/indexing/base/InMemoryRecordManager)：供测试使用的内存记录管理器。
+- [`UpsertResponse`](https://reference.langchain.com/python/langchain-core/indexing/base/UpsertResponse)：新增或更新操作的通用响应。
+- [`DeleteResponse`](https://reference.langchain.com/python/langchain-core/indexing/base/DeleteResponse)：删除操作的通用响应。
+- [`DocumentIndex`](https://reference.langchain.com/python/langchain-core/indexing/base/DocumentIndex)：支持写入、删除和查询的文档检索器接口。
+- [`InMemoryDocumentIndex`](https://reference.langchain.com/python/langchain-core/indexing/in_memory/InMemoryDocumentIndex)：在内存中存储并按查询文本的出现次数检索文档。
+- [`IndexingException`](https://reference.langchain.com/python/langchain-core/indexing/api/IndexingException)：索引操作失败时抛出的异常。
+- [`IndexingResult`](https://reference.langchain.com/python/langchain-core/indexing/api/IndexingResult)：汇总一次索引操作中新增、更新、删除和跳过的文档数量。
+- [`SSRFSafeTransport`](https://reference.langchain.com/python/langchain-core/_security/_transport/SSRFSafeTransport)：按 SSRF 防护策略检查 DNS 解析结果的 HTTPX 异步传输层。
+- [`SSRFSafeSyncTransport`](https://reference.langchain.com/python/langchain-core/_security/_transport/SSRFSafeSyncTransport)：按 SSRF 防护策略检查 DNS 解析结果的 HTTPX 同步传输层。
+- [`SSRFPolicy`](https://reference.langchain.com/python/langchain-core/_security/_policy/SSRFPolicy)：定义哪些 URL 和 IP 地址符合 SSRF 防护要求的不可变策略。
+- [`SSRFBlockedError`](https://reference.langchain.com/python/langchain-core/_security/_exceptions/SSRFBlockedError)：请求被服务端请求伪造（SSRF）防护策略阻止时抛出的异常。
+- [`BaseMedia`](https://reference.langchain.com/python/langchain-core/documents/base/BaseMedia)：检索与数据处理流程所用内容的基类。
+- [`Blob`](https://reference.langchain.com/python/langchain-core/documents/base/Blob)：用于文档加载和文件处理的原始数据抽象。
+- [`Document`](https://reference.langchain.com/python/langchain-core/documents/base/Document)：保存一段文本及其元数据。
+- [`BaseDocumentTransformer`](https://reference.langchain.com/python/langchain-core/documents/transformers/BaseDocumentTransformer)：文档转换器的抽象基类。
+- [`BaseDocumentCompressor`](https://reference.langchain.com/python/langchain-core/documents/compressor/BaseDocumentCompressor)：文档压缩器的基类。
+- [`Reviver`](https://reference.langchain.com/python/langchain-core/load/load/Reviver)：从 JSON 反序列化记录还原 LangChain 对象的可调用对象。
+- [`BaseSerialized`](https://reference.langchain.com/python/langchain-core/load/serializable/BaseSerialized)：序列化记录的基础字典类型。
+- [`SerializedConstructor`](https://reference.langchain.com/python/langchain-core/load/serializable/SerializedConstructor)：保存对象构造信息的序列化记录。
+- [`SerializedSecret`](https://reference.langchain.com/python/langchain-core/load/serializable/SerializedSecret)：保存密钥引用的序列化记录。
+- [`SerializedNotImplemented`](https://reference.langchain.com/python/langchain-core/load/serializable/SerializedNotImplemented)：不支持序列化的对象所用的占位记录。
+- [`Serializable`](https://reference.langchain.com/python/langchain-core/load/serializable/Serializable)：LangChain 可序列化对象的基类。
+- [`GatewayConfig`](https://reference.langchain.com/python/langchain-core/utils/_gateway/GatewayConfig)
+- [`FunctionDescription`](https://reference.langchain.com/python/langchain-core/utils/function_calling/FunctionDescription)：描述可发送给大语言模型（LLM）的可调用函数。
+- [`ToolDescription`](https://reference.langchain.com/python/langchain-core/utils/function_calling/ToolDescription)：描述可发送给 OpenAI API 的函数工具。
+- [`NoLock`](https://reference.langchain.com/python/langchain-core/utils/aiter/NoLock)（`utils.aiter`）
+- [`Tee`](https://reference.langchain.com/python/langchain-core/utils/aiter/Tee)（`utils.aiter`）
+- [`aclosing`](https://reference.langchain.com/python/langchain-core/utils/aiter/aclosing)
+- [`ChevronError`](https://reference.langchain.com/python/langchain-core/utils/mustache/ChevronError)
+- [`NoLock`](https://reference.langchain.com/python/langchain-core/utils/iter/NoLock)（`utils.iter`）
+- [`Tee`](https://reference.langchain.com/python/langchain-core/utils/iter/Tee)（`utils.iter`）
+- [`StrictFormatter`](https://reference.langchain.com/python/langchain-core/utils/formatting/StrictFormatter)
+- [`ParsedDataUri`](https://reference.langchain.com/python/langchain-core/language_models/_utils/ParsedDataUri)：解析后的数据 URI，由来源类型、MIME 类型和数据负载组成。
+- [`LangSmithParams`](https://reference.langchain.com/python/langchain-core/language_models/base/LangSmithParams)：用于跟踪的 LangSmith 参数。
+- [`BaseLanguageModel`](https://reference.langchain.com/python/langchain-core/language_models/base/BaseLanguageModel)：用于与语言模型交互的抽象基类。
+- [`FakeListLLM`](https://reference.langchain.com/python/langchain-core/language_models/fake/FakeListLLM)：用于测试的模拟 LLM。
+- [`FakeListLLMError`](https://reference.langchain.com/python/langchain-core/language_models/fake/FakeListLLMError)：用于测试的模拟错误。
+- [`FakeStreamingListLLM`](https://reference.langchain.com/python/langchain-core/language_models/fake/FakeStreamingListLLM)：用于测试的流式模拟列表 LLM。
+- [`ModelProfile`](https://reference.langchain.com/python/langchain-core/language_models/model_profile/ModelProfile)：描述聊天模型能力的可选字段集合。
+- [`FakeMessagesListChatModel`](https://reference.langchain.com/python/langchain-core/language_models/fake_chat_models/FakeMessagesListChatModel)：用于测试的模拟聊天模型。
+- [`FakeListChatModelError`](https://reference.langchain.com/python/langchain-core/language_models/fake_chat_models/FakeListChatModelError)：用于测试的模拟错误。
+- [`FakeListChatModel`](https://reference.langchain.com/python/langchain-core/language_models/fake_chat_models/FakeListChatModel)：用于测试的模拟聊天模型。
+- [`FakeChatModel`](https://reference.langchain.com/python/langchain-core/language_models/fake_chat_models/FakeChatModel)：用于测试的模拟聊天模型包装器。
+- [`GenericFakeChatModel`](https://reference.langchain.com/python/langchain-core/language_models/fake_chat_models/GenericFakeChatModel)：用于测试聊天模型接口的通用模拟模型。
+- [`ParrotFakeChatModel`](https://reference.langchain.com/python/langchain-core/language_models/fake_chat_models/ParrotFakeChatModel)：可用于测试聊天模型接口的通用模拟聊天模型。
+- [`BaseLLM`](https://reference.langchain.com/python/langchain-core/language_models/llms/BaseLLM)：LLM 的基础抽象接口。
+- [`LLM`](https://reference.langchain.com/python/langchain-core/language_models/llms/LLM)：实现自定义 LLM 的简明接口。
+- [`SyncProjection`](https://reference.langchain.com/python/langchain-core/language_models/chat_model_stream/SyncProjection)：可同步迭代增量的对象，以拉取方式实现背压。
+- [`SyncTextProjection`](https://reference.langchain.com/python/langchain-core/language_models/chat_model_stream/SyncTextProjection)：针对字符串优化的同步投影。
+- [`AsyncProjection`](https://reference.langchain.com/python/langchain-core/language_models/chat_model_stream/AsyncProjection)：可异步迭代增量的对象，也可等待取得最终值。
+- [`AsyncTextProjection`](https://reference.langchain.com/python/langchain-core/language_models/chat_model_stream/AsyncTextProjection)：为 `.text` 和 `.reasoning` 提供的字符串专用异步投影。
+- [`ChatModelStream`](https://reference.langchain.com/python/langchain-core/language_models/chat_model_stream/ChatModelStream)：针对单次 LLM 响应、按消息提供的同步流式对象。
+- [`AsyncChatModelStream`](https://reference.langchain.com/python/langchain-core/language_models/chat_model_stream/AsyncChatModelStream)：针对单次 LLM 响应、按消息提供的异步流式对象。
+- [`BaseChatModel`](https://reference.langchain.com/python/langchain-core/language_models/chat_models/BaseChatModel)：聊天模型集成的抽象基类。
+- [`SimpleChatModel`](https://reference.langchain.com/python/langchain-core/language_models/chat_models/SimpleChatModel)：供聊天模型继承的简化实现。
+- [`SchemaAnnotationError`](https://reference.langchain.com/python/langchain-core/tools/base/SchemaAnnotationError)：工具参数模式的类型注解缺失或写法不正确时抛出的异常。
+- [`ToolException`](https://reference.langchain.com/python/langchain-core/tools/base/ToolException)：可通过工具的错误处理配置返回给智能体的工具执行异常。
+- [`BaseTool`](https://reference.langchain.com/python/langchain-core/tools/base/BaseTool)：所有 LangChain 工具的抽象基类。
+- [`InjectedToolArg`](https://reference.langchain.com/python/langchain-core/tools/base/InjectedToolArg)：标记由运行时注入、无需语言模型提供的工具参数。
+- [`InjectedToolCallId`](https://reference.langchain.com/python/langchain-core/tools/base/InjectedToolCallId)：标记由运行时注入工具调用 ID 的参数。
+- [`BaseToolkit`](https://reference.langchain.com/python/langchain-core/tools/base/BaseToolkit)：相关工具集合的抽象基类。
+- [`Tool`](https://reference.langchain.com/python/langchain-core/tools/simple/Tool)：从普通函数或协程函数构建的单输入工具。
+- [`RetrieverInput`](https://reference.langchain.com/python/langchain-core/tools/retriever/RetrieverInput)：检索工具接收的查询输入模型。
+- [`StructuredTool`](https://reference.langchain.com/python/langchain-core/tools/structured/StructuredTool)：支持任意数量输入参数的工具。
+- [`BaseLoader`](https://reference.langchain.com/python/langchain-core/document_loaders/base/BaseLoader)：文档加载器的基类。
+- [`BaseBlobParser`](https://reference.langchain.com/python/langchain-core/document_loaders/base/BaseBlobParser)：原始数据解析器的抽象基类。
+- [`BlobLoader`](https://reference.langchain.com/python/langchain-core/document_loaders/blob_loaders/BlobLoader)：原始数据块加载器的抽象基类。
+- [`LangSmithLoader`](https://reference.langchain.com/python/langchain-core/document_loaders/langsmith/LangSmithLoader)：将 LangSmith 数据集示例加载为 Document 对象。
+- [`BaseChatMessageHistory`](https://reference.langchain.com/python/langchain-core/chat_history/BaseChatMessageHistory)：聊天消息历史记录的抽象基类。
+- [`InMemoryChatMessageHistory`](https://reference.langchain.com/python/langchain-core/chat_history/InMemoryChatMessageHistory)：将聊天消息保存在内存列表中。
+
+## 函数 {#section-functions}
+
+- [`import_attr`](https://reference.langchain.com/python/langchain-core/_import_utils/import_attr)：从指定 Python 包中的模块导入属性。
+- [`get_runtime_environment`](https://reference.langchain.com/python/langchain-core/env/get_runtime_environment)：获取 LangChain 的运行环境信息。
+- [`print_sys_info`](https://reference.langchain.com/python/langchain-core/sys_info/print_sys_info)：打印用于排查问题的系统及 Python 包信息。
+- [`set_verbose`](https://reference.langchain.com/python/langchain-core/globals/set_verbose)：设置全局详细输出开关。
+- [`get_verbose`](https://reference.langchain.com/python/langchain-core/globals/get_verbose)：读取全局详细输出设置。
+- [`set_debug`](https://reference.langchain.com/python/langchain-core/globals/set_debug)：设置全局调试开关。
+- [`get_debug`](https://reference.langchain.com/python/langchain-core/globals/get_debug)：读取全局调试设置。
+- [`set_llm_cache`](https://reference.langchain.com/python/langchain-core/globals/set_llm_cache)：设置或替换全局语言模型缓存。
+- [`get_llm_cache`](https://reference.langchain.com/python/langchain-core/globals/get_llm_cache)：获取当前全局语言模型缓存。
+- [`create_message`](https://reference.langchain.com/python/langchain-core/exceptions/create_message)：生成附带 LangChain 故障排查链接的消息。
+- [`sorted_values`](https://reference.langchain.com/python/langchain-core/example_selectors/semantic_similarity/sorted_values)：按字典键的顺序取出各键对应的值。
+- [`merge_content`](https://reference.langchain.com/python/langchain-core/messages/base/merge_content)：合并多段消息内容。
+- [`message_to_dict`](https://reference.langchain.com/python/langchain-core/messages/base/message_to_dict)：将消息转换为字典。
+- [`messages_to_dict`](https://reference.langchain.com/python/langchain-core/messages/base/messages_to_dict)：将消息序列转换为字典列表。
+- [`get_msg_title_repr`](https://reference.langchain.com/python/langchain-core/messages/base/get_msg_title_repr)：生成消息标题的显示文本。
+- [`tool_call`](https://reference.langchain.com/python/langchain-core/messages/tool/tool_call)：创建一个工具调用。
+- [`tool_call_chunk`](https://reference.langchain.com/python/langchain-core/messages/tool/tool_call_chunk)：创建一个工具调用分块。
+- [`invalid_tool_call`](https://reference.langchain.com/python/langchain-core/messages/tool/invalid_tool_call)：创建一个无效工具调用。
+- [`default_tool_parser`](https://reference.langchain.com/python/langchain-core/messages/tool/default_tool_parser)：尽可能解析工具调用。
+- [`default_tool_chunk_parser`](https://reference.langchain.com/python/langchain-core/messages/tool/default_tool_chunk_parser)：尽可能解析工具调用分块。
+- [`get_buffer_string`](https://reference.langchain.com/python/langchain-core/messages/utils/get_buffer_string)：将消息序列转换为字符串，再拼接成一个字符串。
+- [`messages_from_dict`](https://reference.langchain.com/python/langchain-core/messages/utils/messages_from_dict)：将一组消息字典转换为消息对象。
+- [`message_chunk_to_message`](https://reference.langchain.com/python/langchain-core/messages/utils/message_chunk_to_message)：将消息分块转换为消息。
+- [`convert_to_messages`](https://reference.langchain.com/python/langchain-core/messages/utils/convert_to_messages)：将一组消息表示转换为消息对象列表。
+- [`filter_messages`](https://reference.langchain.com/python/langchain-core/messages/utils/filter_messages)：根据 `name`、`type` 或 `id` 筛选消息。
+- [`merge_message_runs`](https://reference.langchain.com/python/langchain-core/messages/utils/merge_message_runs)：合并相邻的同类型消息。
+- [`trim_messages`](https://reference.langchain.com/python/langchain-core/messages/utils/trim_messages)：修剪消息，使其不超过 token 上限。
+- [`convert_to_openai_messages`](https://reference.langchain.com/python/langchain-core/messages/utils/convert_to_openai_messages)：将 LangChain 消息转换为 OpenAI 格式的消息字典。
+- [`count_tokens_approximately`](https://reference.langchain.com/python/langchain-core/messages/utils/count_tokens_approximately)：估算多条消息的 token 总数。
+- [`add_notification_metadata`](https://reference.langchain.com/python/langchain-core/messages/notification/add_notification_metadata)：返回 `message` 的副本，并将其标记为由智能体运行框架添加。
+- [`get_notification_metadata`](https://reference.langchain.com/python/langchain-core/messages/notification/get_notification_metadata)：返回 `message` 的通知元数据。
+- [`add_ai_message_chunks`](https://reference.langchain.com/python/langchain-core/messages/ai/add_ai_message_chunks)：将多个 `AIMessageChunk` 合并在一起。
+- [`add_usage`](https://reference.langchain.com/python/langchain-core/messages/ai/add_usage)：递归地将两个 `UsageMetadata` 对象对应的值相加。
+- [`subtract_usage`](https://reference.langchain.com/python/langchain-core/messages/ai/subtract_usage)：递归地将两个 `UsageMetadata` 对象对应的值相减。
+- [`is_data_content_block`](https://reference.langchain.com/python/langchain-core/messages/content/is_data_content_block)：判断传入的内容块是不是数据内容块。
+- [`create_text_block`](https://reference.langchain.com/python/langchain-core/messages/content/create_text_block)：创建一个 `TextContentBlock`。
+- [`create_image_block`](https://reference.langchain.com/python/langchain-core/messages/content/create_image_block)：创建一个 `ImageContentBlock`。
+- [`create_video_block`](https://reference.langchain.com/python/langchain-core/messages/content/create_video_block)：创建一个 `VideoContentBlock`。
+- [`create_audio_block`](https://reference.langchain.com/python/langchain-core/messages/content/create_audio_block)：创建一个 `AudioContentBlock`。
+- [`create_file_block`](https://reference.langchain.com/python/langchain-core/messages/content/create_file_block)：创建一个 `FileContentBlock`。
+- [`create_plaintext_block`](https://reference.langchain.com/python/langchain-core/messages/content/create_plaintext_block)：创建一个 `PlainTextContentBlock`。
+- [`create_tool_call`](https://reference.langchain.com/python/langchain-core/messages/content/create_tool_call)：创建一个 `ToolCall`。
+- [`create_reasoning_block`](https://reference.langchain.com/python/langchain-core/messages/content/create_reasoning_block)：创建一个 `ReasoningContentBlock`。
+- [`create_citation`](https://reference.langchain.com/python/langchain-core/messages/content/create_citation)：创建一个 `Citation`。
+- [`create_non_standard_block`](https://reference.langchain.com/python/langchain-core/messages/content/create_non_standard_block)：创建一个 `NonStandardContentBlock`。
+- [`register_translator`](https://reference.langchain.com/python/langchain-core/messages/block_translators/register_translator)：在 `PROVIDER_TRANSLATORS` 中注册指定提供商的内容转换器。
+- [`get_translator`](https://reference.langchain.com/python/langchain-core/messages/block_translators/get_translator)：获取指定提供商已注册的内容转换函数。
+- [`convert_to_openai_image_block`](https://reference.langchain.com/python/langchain-core/messages/block_translators/openai/convert_to_openai_image_block)：将 `ImageContentBlock` 转换为 OpenAI Chat Completions 所要求的格式。
+- [`convert_to_openai_data_block`](https://reference.langchain.com/python/langchain-core/messages/block_translators/openai/convert_to_openai_data_block)：将标准数据内容块转换为 OpenAI API 要求的格式。
+- [`translate_content`](https://reference.langchain.com/python/langchain-core/messages/block_translators/openai/translate_content)（`messages.block_translators.openai`）：从包含 OpenAI 格式内容的消息中提取标准内容块。
+- [`translate_content_chunk`](https://reference.langchain.com/python/langchain-core/messages/block_translators/openai/translate_content_chunk)（`messages.block_translators.openai`）：从包含 OpenAI 格式内容的消息分块中提取标准内容块。
+- [`translate_content`](https://reference.langchain.com/python/langchain-core/messages/block_translators/bedrock/translate_content)（`messages.block_translators.bedrock`）：从包含 Bedrock 格式内容的消息中提取标准内容块。
+- [`translate_content_chunk`](https://reference.langchain.com/python/langchain-core/messages/block_translators/bedrock/translate_content_chunk)（`messages.block_translators.bedrock`）：从包含 Bedrock 格式内容的消息分块中提取标准内容块。
+- [`translate_content`](https://reference.langchain.com/python/langchain-core/messages/block_translators/bedrock_converse/translate_content)（`messages.block_translators.bedrock_converse`）：从包含 Bedrock Converse 格式内容的消息中提取标准内容块。
+- [`translate_content_chunk`](https://reference.langchain.com/python/langchain-core/messages/block_translators/bedrock_converse/translate_content_chunk)（`messages.block_translators.bedrock_converse`）：从包含 Bedrock Converse 格式内容的分块中提取标准内容块。
+- [`translate_grounding_metadata_to_citations`](https://reference.langchain.com/python/langchain-core/messages/block_translators/google_genai/translate_grounding_metadata_to_citations)：将 Google AI 的参考来源元数据（grounding metadata）转换为 LangChain 引用。
+- [`translate_content`](https://reference.langchain.com/python/langchain-core/messages/block_translators/google_genai/translate_content)（`messages.block_translators.google_genai`）：从包含 Google GenAI 格式内容的消息中提取标准内容块。
+- [`translate_content_chunk`](https://reference.langchain.com/python/langchain-core/messages/block_translators/google_genai/translate_content_chunk)（`messages.block_translators.google_genai`）：从包含 Google GenAI 格式内容的分块中提取标准内容块。
+- [`translate_content`](https://reference.langchain.com/python/langchain-core/messages/block_translators/groq/translate_content)（`messages.block_translators.groq`）：从包含 Groq 格式内容的消息中提取标准内容块。
+- [`translate_content_chunk`](https://reference.langchain.com/python/langchain-core/messages/block_translators/groq/translate_content_chunk)（`messages.block_translators.groq`）：从包含 Groq 格式内容的消息分块中提取标准内容块。
+- [`translate_content`](https://reference.langchain.com/python/langchain-core/messages/block_translators/anthropic/translate_content)（`messages.block_translators.anthropic`）：从包含 Anthropic 格式内容的消息中提取标准内容块。
+- [`translate_content_chunk`](https://reference.langchain.com/python/langchain-core/messages/block_translators/anthropic/translate_content_chunk)（`messages.block_translators.anthropic`）：从包含 Anthropic 格式内容的消息分块中提取标准内容块。
+- [`format_document`](https://reference.langchain.com/python/langchain-core/prompts/base/format_document)：用提示模板将文档格式化为字符串。
+- [`aformat_document`](https://reference.langchain.com/python/langchain-core/prompts/base/aformat_document)：用提示模板异步将文档格式化为字符串。
+- [`jinja2_formatter`](https://reference.langchain.com/python/langchain-core/prompts/string/jinja2_formatter)：使用 Jinja2 格式化模板。
+- [`validate_jinja2`](https://reference.langchain.com/python/langchain-core/prompts/string/validate_jinja2)：检查输入变量是否与模板匹配。
+- [`mustache_formatter`](https://reference.langchain.com/python/langchain-core/prompts/string/mustache_formatter)：使用 Mustache 格式化模板。
+- [`mustache_template_vars`](https://reference.langchain.com/python/langchain-core/prompts/string/mustache_template_vars)：提取 Mustache 模板中的顶层变量。
+- [`mustache_schema`](https://reference.langchain.com/python/langchain-core/prompts/string/mustache_schema)：提取 Mustache 模板中的变量。
+- [`validate_f_string_template`](https://reference.langchain.com/python/langchain-core/prompts/string/validate_f_string_template)：验证 f-string 模板并返回其输入变量。
+- [`check_valid_template`](https://reference.langchain.com/python/langchain-core/prompts/string/check_valid_template)：检查模板字符串是否有效。
+- [`get_template_variables`](https://reference.langchain.com/python/langchain-core/prompts/string/get_template_variables)：获取模板中的变量。
+- [`is_subsequence`](https://reference.langchain.com/python/langchain-core/prompts/string/is_subsequence)：如果 `child` 是 `parent` 的子序列，则返回 `True`。
+- [`coerce_to_runnable`](https://reference.langchain.com/python/langchain-core/runnables/base/coerce_to_runnable)：将支持的可调用对象或映射包装为可运行组件。
+- [`chain`](https://reference.langchain.com/python/langchain-core/runnables/base/chain)：用装饰器将函数转换成 `Runnable`。
+- [`prefix_config_spec`](https://reference.langchain.com/python/langchain-core/runnables/configurable/prefix_config_spec)：为 `ConfigurableFieldSpec` 的标识符添加前缀。
+- [`make_options_spec`](https://reference.langchain.com/python/langchain-core/runnables/configurable/make_options_spec)：构造选项规范。
+- [`gated_coro`](https://reference.langchain.com/python/langchain-core/runnables/utils/gated_coro)：使用信号量控制协程的运行。
+- [`gather_with_concurrency`](https://reference.langchain.com/python/langchain-core/runnables/utils/gather_with_concurrency)：等待一组协程，并限制同时运行的协程数量。
+- [`accepts_run_manager`](https://reference.langchain.com/python/langchain-core/runnables/utils/accepts_run_manager)：检查可调用对象是否接收名为 `run_manager` 的参数。
+- [`accepts_config`](https://reference.langchain.com/python/langchain-core/runnables/utils/accepts_config)：检查可调用对象是否接收名为 `config` 的参数。
+- [`accepts_context`](https://reference.langchain.com/python/langchain-core/runnables/utils/accepts_context)：检查可调用对象是否接收名为 `context` 的参数。
+- [`asyncio_accepts_context`](https://reference.langchain.com/python/langchain-core/runnables/utils/asyncio_accepts_context)：检查 `asyncio.create_task` 是否接收 `context` 参数。
+- [`coro_with_context`](https://reference.langchain.com/python/langchain-core/runnables/utils/coro_with_context)：使用指定上下文等待协程执行。
+- [`get_function_first_arg_dict_keys`](https://reference.langchain.com/python/langchain-core/runnables/utils/get_function_first_arg_dict_keys)：如果函数的第一个参数按字典使用，获取访问到的键。
+- [`get_lambda_source`](https://reference.langchain.com/python/langchain-core/runnables/utils/get_lambda_source)：获取 lambda 函数的源代码。
+- [`get_function_nonlocals`](https://reference.langchain.com/python/langchain-core/runnables/utils/get_function_nonlocals)：获取函数所访问的非局部变量。
+- [`indent_lines_after_first`](https://reference.langchain.com/python/langchain-core/runnables/utils/indent_lines_after_first)：缩进除第一行以外的各行文本。
+- [`add`](https://reference.langchain.com/python/langchain-core/runnables/utils/add)：依次相加一系列支持加法的对象。
+- [`aadd`](https://reference.langchain.com/python/langchain-core/runnables/utils/aadd)：异步依次相加一系列支持加法的对象。
+- [`get_unique_config_specs`](https://reference.langchain.com/python/langchain-core/runnables/utils/get_unique_config_specs)：对一组配置字段规范进行去重。
+- [`is_async_generator`](https://reference.langchain.com/python/langchain-core/runnables/utils/is_async_generator)：检查函数是否为异步生成器函数。
+- [`is_async_callable`](https://reference.langchain.com/python/langchain-core/runnables/utils/is_async_callable)：检查函数是否为异步可调用对象。
+- [`is_uuid`](https://reference.langchain.com/python/langchain-core/runnables/graph/is_uuid)：检查字符串是否为有效 UUID。
+- [`node_data_str`](https://reference.langchain.com/python/langchain-core/runnables/graph/node_data_str)：将节点的数据转换为字符串。
+- [`node_data_json`](https://reference.langchain.com/python/langchain-core/runnables/graph/node_data_json)：将节点的数据转换为可序列化为 JSON 的格式。
+- [`identity`](https://reference.langchain.com/python/langchain-core/runnables/passthrough/identity)：原样返回输入的恒等函数。
+- [`aidentity`](https://reference.langchain.com/python/langchain-core/runnables/passthrough/aidentity)：原样返回输入的异步恒等函数。
+- [`set_config_context`](https://reference.langchain.com/python/langchain-core/runnables/config/set_config_context)：设置子级 Runnable 的配置和追踪上下文。
+- [`ensure_config`](https://reference.langchain.com/python/langchain-core/runnables/config/ensure_config)：将配置规范化为字典，并补上默认值。
+- [`get_config_list`](https://reference.langchain.com/python/langchain-core/runnables/config/get_config_list)：由单份配置或配置列表得到配置列表。
+- [`patch_config`](https://reference.langchain.com/python/langchain-core/runnables/config/patch_config)：使用新值更新配置。
+- [`merge_configs`](https://reference.langchain.com/python/langchain-core/runnables/config/merge_configs)：将多份配置合并为一份配置。
+- [`call_func_with_variable_args`](https://reference.langchain.com/python/langchain-core/runnables/config/call_func_with_variable_args)：调用可接收 `run_manager`、`config` 或两者的函数。
+- [`acall_func_with_variable_args`](https://reference.langchain.com/python/langchain-core/runnables/config/acall_func_with_variable_args)：异步调用可接收 `run_manager`、`config` 或两者的函数。
+- [`get_callback_manager_for_config`](https://reference.langchain.com/python/langchain-core/runnables/config/get_callback_manager_for_config)：获取配置对应的回调管理器。
+- [`get_async_callback_manager_for_config`](https://reference.langchain.com/python/langchain-core/runnables/config/get_async_callback_manager_for_config)：获取配置对应的异步回调管理器。
+- [`get_executor_for_config`](https://reference.langchain.com/python/langchain-core/runnables/config/get_executor_for_config)：获取配置对应的执行器。
+- [`run_in_executor`](https://reference.langchain.com/python/langchain-core/runnables/config/run_in_executor)：在执行器中运行函数。
+- [`draw_ascii`](https://reference.langchain.com/python/langchain-core/runnables/graph_ascii/draw_ascii)：构建有向无环图（DAG），并用 ASCII 字符绘制。
+- [`draw_mermaid`](https://reference.langchain.com/python/langchain-core/runnables/graph_mermaid/draw_mermaid)：根据提供的数据绘制 Mermaid 图。
+- [`draw_mermaid_png`](https://reference.langchain.com/python/langchain-core/runnables/graph_mermaid/draw_mermaid_png)：将指定的 Mermaid 语法绘制为 PNG 图像。
+- [`log_error_once`](https://reference.langchain.com/python/langchain-core/tracers/langchain/log_error_once)：每种错误只记录一次。
+- [`wait_for_all_tracers`](https://reference.langchain.com/python/langchain-core/tracers/langchain/wait_for_all_tracers)：等待追踪器完成待发送的记录。
+- [`get_client`](https://reference.langchain.com/python/langchain-core/tracers/langchain/get_client)：获取缓存的 LangSmith 客户端。
+- [`try_json_stringify`](https://reference.langchain.com/python/langchain-core/tracers/stdout/try_json_stringify)：尝试将对象序列化为 JSON 字符串。
+- [`elapsed`](https://reference.langchain.com/python/langchain-core/tracers/stdout/elapsed)：计算并格式化运行耗时。
+- [`run_to_dict`](https://reference.langchain.com/python/langchain-core/tracers/_compat/run_to_dict)：将运行转换为字典，兼容 Pydantic v1 与 v2。
+- [`run_copy`](https://reference.langchain.com/python/langchain-core/tracers/_compat/run_copy)：复制运行对象，兼容 Pydantic v1 与 v2。
+- [`run_construct`](https://reference.langchain.com/python/langchain-core/tracers/_compat/run_construct)：不执行验证，直接构造 `Run`；兼容 Pydantic v1 与 v2。
+- [`pydantic_to_dict`](https://reference.langchain.com/python/langchain-core/tracers/_compat/pydantic_to_dict)：将 Pydantic 模型转换为字典，兼容 v1 和 v2。
+- [`pydantic_copy`](https://reference.langchain.com/python/langchain-core/tracers/_compat/pydantic_copy)：复制 Pydantic 模型，兼容 v1 和 v2。
+- [`wait_for_all_evaluators`](https://reference.langchain.com/python/langchain-core/tracers/evaluation/wait_for_all_evaluators)：等待当前所有评估追踪器的任务完成。
+- [`tracing_v2_enabled`](https://reference.langchain.com/python/langchain-core/tracers/context/tracing_v2_enabled)：在当前上下文中启用 LangChain 追踪，将运行记录发送到 LangSmith。
+- [`collect_runs`](https://reference.langchain.com/python/langchain-core/tracers/context/collect_runs)：在当前上下文中收集所有运行的轨迹。
+- [`register_configure_hook`](https://reference.langchain.com/python/langchain-core/tracers/context/register_configure_hook)：注册一个回调管理器的配置钩子。
+- [`maximal_marginal_relevance`](https://reference.langchain.com/python/langchain-core/vectorstores/utils/maximal_marginal_relevance)：计算最大边际相关性。
+- [`raise_if_refused`](https://reference.langchain.com/python/langchain-core/output_parsers/_refusal/raise_if_refused)：如果模型拒绝作答，则抛出 `ModelRefusalError`。
+- [`nested_element`](https://reference.langchain.com/python/langchain-core/output_parsers/xml/nested_element)：按路径获取嵌套元素。
+- [`parse_tool_call`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_tools/parse_tool_call)：解析单个工具调用。
+- [`make_invalid_tool_call`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_tools/make_invalid_tool_call)：从原始工具调用构造 `InvalidToolCall`。
+- [`parse_tool_calls`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_tools/parse_tool_calls)：解析一组工具调用。
+- [`droplastn`](https://reference.langchain.com/python/langchain-core/output_parsers/list/droplastn)：丢弃迭代器的最后 `n` 个元素。
+- [`merge_chat_generation_chunks`](https://reference.langchain.com/python/langchain-core/outputs/chat_generation/merge_chat_generation_chunks)：将聊天生成分块列表合并成一个分块。
+- [`trace_as_chain_group`](https://reference.langchain.com/python/langchain-core/callbacks/manager/trace_as_chain_group)：在上下文管理器内取得链组的回调管理器。
+- [`atrace_as_chain_group`](https://reference.langchain.com/python/langchain-core/callbacks/manager/atrace_as_chain_group)：在上下文管理器内取得链组的异步回调管理器。
+- [`shielded`](https://reference.langchain.com/python/langchain-core/callbacks/manager/shielded)：保护可等待方法，使其不受等待方取消操作的影响。
+- [`handle_event`](https://reference.langchain.com/python/langchain-core/callbacks/manager/handle_event)：供 `CallbackManager` 使用的通用事件处理函数。
+- [`ahandle_event`](https://reference.langchain.com/python/langchain-core/callbacks/manager/ahandle_event)：供 `AsyncCallbackManager` 使用的通用异步事件处理函数。
+- [`adispatch_custom_event`](https://reference.langchain.com/python/langchain-core/callbacks/manager/adispatch_custom_event)：向处理器分发自定义事件。
+- [`dispatch_custom_event`](https://reference.langchain.com/python/langchain-core/callbacks/manager/dispatch_custom_event)：分发自定义事件。
+- [`get_usage_metadata_callback`](https://reference.langchain.com/python/langchain-core/callbacks/usage/get_usage_metadata_callback)：获取用于跟踪用量元数据的回调。
+- [`is_caller_internal`](https://reference.langchain.com/python/langchain-core/_api/internal/is_caller_internal)：根据调用栈深度判断调用方是否来自 LangChain 内部。
+- [`deprecated`](https://reference.langchain.com/python/langchain-core/_api/deprecation/deprecated)：将函数、类或属性标记为已弃用的装饰器工厂。
+- [`suppress_langchain_deprecation_warning`](https://reference.langchain.com/python/langchain-core/_api/deprecation/suppress_langchain_deprecation_warning)：在上下文范围内屏蔽 LangChain 的弃用警告。
+- [`warn_deprecated`](https://reference.langchain.com/python/langchain-core/_api/deprecation/warn_deprecated)：发出标准格式的弃用警告。
+- [`surface_langchain_deprecation_warnings`](https://reference.langchain.com/python/langchain-core/_api/deprecation/surface_langchain_deprecation_warnings)：恢复显示 LangChain 的弃用警告。
+- [`rename_parameter`](https://reference.langchain.com/python/langchain-core/_api/deprecation/rename_parameter)：以装饰器声明函数参数从 old 改名为 new。
+- [`get_relative_path`](https://reference.langchain.com/python/langchain-core/_api/path/get_relative_path)：获取文件相对于基准目录的路径。
+- [`as_import_path`](https://reference.langchain.com/python/langchain-core/_api/path/as_import_path)：将文件路径转换为不含 LangChain 顶层包名的导入路径。
+- [`beta`](https://reference.langchain.com/python/langchain-core/_api/beta_decorator/beta)：将函数、类或属性标记为 beta 的装饰器工厂。
+- [`suppress_langchain_beta_warning`](https://reference.langchain.com/python/langchain-core/_api/beta_decorator/suppress_langchain_beta_warning)：在上下文范围内屏蔽 LangChainBetaWarning。
+- [`warn_beta`](https://reference.langchain.com/python/langchain-core/_api/beta_decorator/warn_beta)：发出标准格式的 beta 警告。
+- [`surface_langchain_beta_warnings`](https://reference.langchain.com/python/langchain-core/_api/beta_decorator/surface_langchain_beta_warnings)：恢复显示 LangChain 的测试版功能警告。
+- [`index`](https://reference.langchain.com/python/langchain-core/indexing/api/index)：将文档写入向量存储或文档索引。
+- [`aindex`](https://reference.langchain.com/python/langchain-core/indexing/api/aindex)：异步将文档写入向量存储或文档索引。
+- [`ssrf_safe_client`](https://reference.langchain.com/python/langchain-core/_security/_transport/ssrf_safe_client)：创建启用 SSRF 防护的 HTTPX 同步客户端。
+- [`ssrf_safe_async_client`](https://reference.langchain.com/python/langchain-core/_security/_transport/ssrf_safe_async_client)：创建启用 SSRF 防护的 HTTPX 异步客户端。
+- [`validate_resolved_ip`](https://reference.langchain.com/python/langchain-core/_security/_policy/validate_resolved_ip)：依据 SSRF 防护策略校验解析得到的 IP 地址。
+- [`validate_hostname`](https://reference.langchain.com/python/langchain-core/_security/_policy/validate_hostname)：依据 SSRF 防护策略校验主机名。
+- [`validate_url`](https://reference.langchain.com/python/langchain-core/_security/_policy/validate_url)：异步执行包含 DNS 解析的 URL 安全校验。
+- [`validate_url_sync`](https://reference.langchain.com/python/langchain-core/_security/_policy/validate_url_sync)：同步校验 URL 的协议方案与主机名，不执行 DNS 解析。
+- [`validate_safe_url`](https://reference.langchain.com/python/langchain-core/_security/_ssrf_protection/validate_safe_url)：校验 URL，提供服务端请求伪造（SSRF）防护。
+- [`is_safe_url`](https://reference.langchain.com/python/langchain-core/_security/_ssrf_protection/is_safe_url)：以布尔值表示 URL 是否通过 SSRF 防护校验。
+- [`default_init_validator`](https://reference.langchain.com/python/langchain-core/load/load/default_init_validator)：反序列化时阻止 Jinja2 模板的默认校验函数。
+- [`loads`](https://reference.langchain.com/python/langchain-core/load/load/loads)：从 JSON 字符串还原 LangChain 对象。
+- [`load`](https://reference.langchain.com/python/langchain-core/load/load/load)：从已解析的 JSON 值还原 LangChain 对象。
+- [`default`](https://reference.langchain.com/python/langchain-core/load/dump/default)：为待序列化对象提供 JSON 兼容的替代表示。
+- [`dumps`](https://reference.langchain.com/python/langchain-core/load/dump/dumps)：将对象序列化为 JSON 字符串。
+- [`dumpd`](https://reference.langchain.com/python/langchain-core/load/dump/dumpd)：返回对象的 Python 序列化表示。
+- [`try_neq_default`](https://reference.langchain.com/python/langchain-core/load/serializable/try_neq_default)：判断模型字段值是否与默认值不同。
+- [`to_json_not_implemented`](https://reference.langchain.com/python/langchain-core/load/serializable/to_json_not_implemented)：将不支持序列化的对象表示为占位记录。
+- [`convert_to_openai_function`](https://reference.langchain.com/python/langchain-core/utils/function_calling/convert_to_openai_function)：将字典、类、函数或 LangChain 工具转换为 OpenAI 函数定义。
+- [`convert_to_openai_tool`](https://reference.langchain.com/python/langchain-core/utils/function_calling/convert_to_openai_tool)：把工具或能描述工具的对象转换为 OpenAI 工具定义。
+- [`convert_to_json_schema`](https://reference.langchain.com/python/langchain-core/utils/function_calling/convert_to_json_schema)：把函数、工具或模型等模式表示转换为 JSON Schema。
+- [`tool_example_to_messages`](https://reference.langchain.com/python/langchain-core/utils/function_calling/tool_example_to_messages)：将结构化提取示例转换为可传给聊天模型的消息列表。
+- [`is_pydantic_v1_subclass`](https://reference.langchain.com/python/langchain-core/utils/pydantic/is_pydantic_v1_subclass)：判断指定的类是否继承自 Pydantic v1 兼容层的 BaseModel。
+- [`is_pydantic_v2_subclass`](https://reference.langchain.com/python/langchain-core/utils/pydantic/is_pydantic_v2_subclass)：判断指定的类是否继承自 Pydantic v2 的 BaseModel。
+- [`is_basemodel_subclass`](https://reference.langchain.com/python/langchain-core/utils/pydantic/is_basemodel_subclass)：判断指定的类是否继承自 Pydantic v2 或 v1 兼容层的 BaseModel。
+- [`is_basemodel_instance`](https://reference.langchain.com/python/langchain-core/utils/pydantic/is_basemodel_instance)：判断对象是否是 Pydantic v2 模型或 v1 兼容模型的实例。
+- [`pre_init`](https://reference.langchain.com/python/langchain-core/utils/pydantic/pre_init)：将函数装饰为模型初始化前执行的验证器。
+- [`get_fields`](https://reference.langchain.com/python/langchain-core/utils/pydantic/get_fields)：获取 Pydantic 模型的字段名及相应的字段对象。
+- [`model_json_schema`](https://reference.langchain.com/python/langchain-core/utils/pydantic/model_json_schema)：返回 Pydantic 模型类的 JSON Schema，兼容 v1 和 v2 模型。
+- [`model_validate`](https://reference.langchain.com/python/langchain-core/utils/pydantic/model_validate)：使用 Pydantic 模型类校验对象，兼容 v1 和 v2 模型。
+- [`create_model`](https://reference.langchain.com/python/langchain-core/utils/pydantic/create_model)：根据字段定义创建 Pydantic 模型；新代码应改用 create_model_v2。
+- [`create_model_v2`](https://reference.langchain.com/python/langchain-core/utils/pydantic/create_model_v2)：根据给定的字段定义创建 Pydantic 模型。
+- [`stringify_value`](https://reference.langchain.com/python/langchain-core/utils/strings/stringify_value)
+- [`stringify_dict`](https://reference.langchain.com/python/langchain-core/utils/strings/stringify_dict)
+- [`comma_list`](https://reference.langchain.com/python/langchain-core/utils/strings/comma_list)
+- [`sanitize_for_postgres`](https://reference.langchain.com/python/langchain-core/utils/strings/sanitize_for_postgres)
+- [`xor_args`](https://reference.langchain.com/python/langchain-core/utils/utils/xor_args)
+- [`raise_for_status_with_text`](https://reference.langchain.com/python/langchain-core/utils/utils/raise_for_status_with_text)
+- [`mock_now`](https://reference.langchain.com/python/langchain-core/utils/utils/mock_now)
+- [`guard_import`](https://reference.langchain.com/python/langchain-core/utils/utils/guard_import)
+- [`check_package_version`](https://reference.langchain.com/python/langchain-core/utils/utils/check_package_version)
+- [`get_pydantic_field_names`](https://reference.langchain.com/python/langchain-core/utils/utils/get_pydantic_field_names)
+- [`build_extra_kwargs`](https://reference.langchain.com/python/langchain-core/utils/utils/build_extra_kwargs)
+- [`convert_to_secret_str`](https://reference.langchain.com/python/langchain-core/utils/utils/convert_to_secret_str)
+- [`from_env`](https://reference.langchain.com/python/langchain-core/utils/utils/from_env)
+- [`secret_from_env`](https://reference.langchain.com/python/langchain-core/utils/utils/secret_from_env)
+- [`ensure_id`](https://reference.langchain.com/python/langchain-core/utils/utils/ensure_id)
+- [`find_all_links`](https://reference.langchain.com/python/langchain-core/utils/html/find_all_links)
+- [`extract_sub_links`](https://reference.langchain.com/python/langchain-core/utils/html/extract_sub_links)
+- [`env_var_is_set`](https://reference.langchain.com/python/langchain-core/utils/env/env_var_is_set)
+- [`get_from_dict_or_env`](https://reference.langchain.com/python/langchain-core/utils/env/get_from_dict_or_env)
+- [`get_from_env`](https://reference.langchain.com/python/langchain-core/utils/env/get_from_env)
+- [`tee_peer`](https://reference.langchain.com/python/langchain-core/utils/aiter/tee_peer)（`utils.aiter`）
+- [`abatch_iterate`](https://reference.langchain.com/python/langchain-core/utils/aiter/abatch_iterate)
+- [`grab_literal`](https://reference.langchain.com/python/langchain-core/utils/mustache/grab_literal)
+- [`l_sa_check`](https://reference.langchain.com/python/langchain-core/utils/mustache/l_sa_check)
+- [`r_sa_check`](https://reference.langchain.com/python/langchain-core/utils/mustache/r_sa_check)
+- [`parse_tag`](https://reference.langchain.com/python/langchain-core/utils/mustache/parse_tag)
+- [`tokenize`](https://reference.langchain.com/python/langchain-core/utils/mustache/tokenize)
+- [`render`](https://reference.langchain.com/python/langchain-core/utils/mustache/render)
+- [`get_color_mapping`](https://reference.langchain.com/python/langchain-core/utils/input/get_color_mapping)
+- [`get_colored_text`](https://reference.langchain.com/python/langchain-core/utils/input/get_colored_text)
+- [`get_bolded_text`](https://reference.langchain.com/python/langchain-core/utils/input/get_bolded_text)
+- [`print_text`](https://reference.langchain.com/python/langchain-core/utils/input/print_text)
+- [`is_interactive_env`](https://reference.langchain.com/python/langchain-core/utils/interactive_env/is_interactive_env)
+- [`tee_peer`](https://reference.langchain.com/python/langchain-core/utils/iter/tee_peer)（`utils.iter`）
+- [`batch_iterate`](https://reference.langchain.com/python/langchain-core/utils/iter/batch_iterate)
+- [`merge_dicts`](https://reference.langchain.com/python/langchain-core/utils/_merge/merge_dicts)
+- [`merge_lists`](https://reference.langchain.com/python/langchain-core/utils/_merge/merge_lists)
+- [`merge_obj`](https://reference.langchain.com/python/langchain-core/utils/_merge/merge_obj)
+- [`parse_partial_json`](https://reference.langchain.com/python/langchain-core/utils/json/parse_partial_json)：解析可能缺少右花括号等结束符号的 JSON 文本。
+- [`parse_json_markdown`](https://reference.langchain.com/python/langchain-core/utils/json/parse_json_markdown)：从 Markdown 文本中提取并解析 JSON。
+- [`parse_and_check_json_markdown`](https://reference.langchain.com/python/langchain-core/utils/json/parse_and_check_json_markdown)：解析 Markdown 中的 JSON 对象并检查其中是否包含预期的键。
+- [`dereference_refs`](https://reference.langchain.com/python/langchain-core/utils/json_schema/dereference_refs)：解析 JSON Schema 中的 $ref，并用引用指向的定义替换引用。
+- [`uuid7`](https://reference.langchain.com/python/langchain-core/utils/uuid/uuid7)
+- [`is_openai_data_block`](https://reference.langchain.com/python/langchain-core/language_models/_utils/is_openai_data_block)：检查内容块是否包含 OpenAI Chat Completions 格式的多模态数据。
+- [`get_tokenizer`](https://reference.langchain.com/python/langchain-core/language_models/base/get_tokenizer)：获取 GPT-2 分词器实例。
+- [`finalize_tool_call_chunk`](https://reference.langchain.com/python/langchain-core/language_models/_compat_bridge/finalize_tool_call_chunk)：将累积的工具调用分块参数解析为最终内容块。
+- [`chunks_to_events`](https://reference.langchain.com/python/langchain-core/language_models/_compat_bridge/chunks_to_events)：将 `ChatGenerationChunk` 流转换为协议事件。
+- [`achunks_to_events`](https://reference.langchain.com/python/langchain-core/language_models/_compat_bridge/achunks_to_events)：用于异步流式处理的 `chunks_to_events` 对应版本。
+- [`message_to_events`](https://reference.langchain.com/python/langchain-core/language_models/_compat_bridge/message_to_events)：将已完成的消息重放为一组模拟的生命周期事件。
+- [`amessage_to_events`](https://reference.langchain.com/python/langchain-core/language_models/_compat_bridge/amessage_to_events)：用于异步重放消息事件的 `message_to_events` 对应版本。
+- [`create_base_retry_decorator`](https://reference.langchain.com/python/langchain-core/language_models/llms/create_base_retry_decorator)：为给定 LLM 和一组错误类型创建重试装饰器。
+- [`get_prompts`](https://reference.langchain.com/python/langchain-core/language_models/llms/get_prompts)：获取已缓存的提示。
+- [`aget_prompts`](https://reference.langchain.com/python/langchain-core/language_models/llms/aget_prompts)：获取已缓存的提示。
+- [`update_cache`](https://reference.langchain.com/python/langchain-core/language_models/llms/update_cache)：更新缓存并获取 LLM 输出。
+- [`aupdate_cache`](https://reference.langchain.com/python/langchain-core/language_models/llms/aupdate_cache)：更新缓存并获取 LLM 输出。
+- [`generate_from_stream`](https://reference.langchain.com/python/langchain-core/language_models/chat_models/generate_from_stream)：根据流生成结果。
+- [`agenerate_from_stream`](https://reference.langchain.com/python/langchain-core/language_models/chat_models/agenerate_from_stream)：根据流异步生成结果。
+- [`create_schema_from_function`](https://reference.langchain.com/python/langchain-core/tools/base/create_schema_from_function)：从函数签名生成 Pydantic 参数模式。
+- [`get_all_basemodel_annotations`](https://reference.langchain.com/python/langchain-core/tools/base/get_all_basemodel_annotations)：获取 Pydantic 模型及其父类的类型注解。
+- [`tool`](https://reference.langchain.com/python/langchain-core/tools/convert/tool)：把 Python 函数或 Runnable 转换成 LangChain 工具。
+- [`convert_runnable_to_tool`](https://reference.langchain.com/python/langchain-core/tools/convert/convert_runnable_to_tool)：将 Runnable 封装为 BaseTool。
+- [`create_retriever_tool`](https://reference.langchain.com/python/langchain-core/tools/retriever/create_retriever_tool)：将文档检索器封装为可供智能体调用的结构化工具。
+- [`render_text_description`](https://reference.langchain.com/python/langchain-core/tools/render/render_text_description)：将工具名称和描述输出为纯文本。
+- [`render_text_description_and_args`](https://reference.langchain.com/python/langchain-core/tools/render/render_text_description_and_args)：将工具名称、描述和参数模式输出为纯文本。
+- [`load_prompt_from_config`](https://reference.langchain.com/python/langchain-core/prompts/loading/load_prompt_from_config)：从配置字典加载提示。
+- [`load_prompt`](https://reference.langchain.com/python/langchain-core/prompts/loading/load_prompt)：从本地文件加载提示；此入口以前也支持旧版 LangChainHub。
+- [`get_pydantic_major_version`](https://reference.langchain.com/python/langchain-core/utils/pydantic/get_pydantic_major_version)：获取 Pydantic 的主版本号；此函数已弃用。
+- [`py_anext`](https://reference.langchain.com/python/langchain-core/utils/aiter/py_anext)
+
+## 模块 {#section-modules}
+
+- [`langchain_core`](https://reference.langchain.com/python/langchain-core/langchain_core)：定义 LangChain 生态系统的基础抽象。
+- [`chat_history`](https://reference.langchain.com/python/langchain-core/chat_history)：记录聊天中的消息往来。
+- [`version`](https://reference.langchain.com/python/langchain-core/version)：提供 LangChain Core 的版本信息。
+- [`agents`](https://reference.langchain.com/python/langchain-core/agents)：表示智能体动作、观察结果和最终返回值的结构定义。
+- [`retrievers`](https://reference.langchain.com/python/langchain-core/retrievers)：用于文档检索的抽象接口。
+- [`env`](https://reference.langchain.com/python/langchain-core/env)：提供读取 LangChain 运行环境信息的工具。
+- [`prompt_values`](https://reference.langchain.com/python/langchain-core/prompt_values)：用于语言模型输入的提示值。
+- [`rate_limiters`](https://reference.langchain.com/python/langchain-core/rate_limiters)：限流器接口及进程内令牌桶实现。
+- [`sys_info`](https://reference.langchain.com/python/langchain-core/sys_info)：提供用于排查问题的系统和 Python 包信息。
+- [`globals`](https://reference.langchain.com/python/langchain-core/globals)：用于读取和修改 LangChain 的全局配置。
+- [`exceptions`](https://reference.langchain.com/python/langchain-core/exceptions)：LangChain 的自定义异常、错误代码和故障排查消息。
+- [`chat_sessions`](https://reference.langchain.com/python/langchain-core/chat_sessions)：聊天会话及其字段的类型定义。
+- [`caches`](https://reference.langchain.com/python/langchain-core/caches)：LLM 和聊天模型可选用的响应缓存。
+- [`chat_loaders`](https://reference.langchain.com/python/langchain-core/chat_loaders)：聊天记录加载器的基础模块。
+- [`stores`](https://reference.langchain.com/python/langchain-core/stores)：实现统一的键值存储接口及相关辅助功能。
+- [`structured_query`](https://reference.langchain.com/python/langchain-core/structured_query)：结构化查询语言的内部表示。
+- [`cross_encoders`](https://reference.langchain.com/python/langchain-core/cross_encoders)：定义交叉编码器（cross-encoder）的接口。
+- [`example_selectors`](https://reference.langchain.com/python/langchain-core/example_selectors)：从候选示例中为提示词选择例子。
+- [`base`](https://reference.langchain.com/python/langchain-core/example_selectors/base)（`example_selectors`）：定义在提示词中选用示例的接口。
+- [`semantic_similarity`](https://reference.langchain.com/python/langchain-core/example_selectors/semantic_similarity)：利用向量存储按语义相关性为提示词选择示例。
+- [`length_based`](https://reference.langchain.com/python/langchain-core/example_selectors/length_based)：根据长度预算选择提示词示例。
+- [`messages`](https://reference.langchain.com/python/langchain-core/messages)：消息是用于提示词和聊天对话的对象。
+- [`base`](https://reference.langchain.com/python/langchain-core/messages/base)（`messages`）：定义聊天消息和消息分块的基类，并提供合并内容及转换消息为字典的函数。
+- [`modifier`](https://reference.langchain.com/python/langchain-core/messages/modifier)：用于删除其他消息的消息。
+- [`system`](https://reference.langchain.com/python/langchain-core/messages/system)：定义用于配置模型行为的系统消息及其分块。
+- [`tool`](https://reference.langchain.com/python/langchain-core/messages/tool)：定义用于表达工具调用及其执行结果的消息类型，并提供解析和创建工具调用的函数。
+- [`utils`](https://reference.langchain.com/python/langchain-core/messages/utils)（`messages`）：此模块提供处理消息的实用函数。
+- [`function`](https://reference.langchain.com/python/langchain-core/messages/function)：定义用于把函数执行结果传回模型的消息及其分块。
+- [`notification`](https://reference.langchain.com/python/langchain-core/messages/notification)：智能体运行框架添加到对话中的消息所带的元数据。
+- [`human`](https://reference.langchain.com/python/langchain-core/messages/human)：定义代表用户输入的消息及其可拼接分块。
+- [`ai`](https://reference.langchain.com/python/langchain-core/messages/ai)：定义模型返回的 AI 消息和流式消息分块，并提供合并分块及计算 token 用量的实用函数。
+- [`content`](https://reference.langchain.com/python/langchain-core/messages/content)：用于大语言模型输入和输出的标准多模态内容块。
+- [`chat`](https://reference.langchain.com/python/langchain-core/messages/chat)（`messages`）：定义可自定义发言者角色的聊天消息和聊天消息分块。
+- [`block_translators`](https://reference.langchain.com/python/langchain-core/messages/block_translators)：将模型提供商返回的内容转换为标准内容块。
+- [`openai`](https://reference.langchain.com/python/langchain-core/messages/block_translators/openai)：将 OpenAI 格式的内容转换为标准内容块。
+- [`google_vertexai`](https://reference.langchain.com/python/langchain-core/messages/block_translators/google_vertexai)
+- [`bedrock`](https://reference.langchain.com/python/langchain-core/messages/block_translators/bedrock)：将 Bedrock 格式的内容转换为标准内容块。
+- [`langchain_v0`](https://reference.langchain.com/python/langchain-core/messages/block_translators/langchain_v0)
+- [`bedrock_converse`](https://reference.langchain.com/python/langchain-core/messages/block_translators/bedrock_converse)：将 Amazon Bedrock Converse 格式的内容转换为标准内容块。
+- [`google_genai`](https://reference.langchain.com/python/langchain-core/messages/block_translators/google_genai)：将 Google GenAI 格式的内容转换为标准内容块。
+- [`groq`](https://reference.langchain.com/python/langchain-core/messages/block_translators/groq)：将 Groq 格式的内容转换为标准内容块。
+- [`anthropic`](https://reference.langchain.com/python/langchain-core/messages/block_translators/anthropic)：将 Anthropic 格式的内容转换为标准内容块。
+- [`prompts`](https://reference.langchain.com/python/langchain-core/prompts)：用模板生成语言模型所需的文本、聊天消息和结构化输出提示。
+- [`base`](https://reference.langchain.com/python/langchain-core/prompts/base)（`prompts`）：提示模板的基类。
+- [`image`](https://reference.langchain.com/python/langchain-core/prompts/image)（`prompts`）：用于多模态模型的图像提示模板。
+- [`structured`](https://reference.langchain.com/python/langchain-core/prompts/structured)（`prompts`）：语言模型的结构化提示模板。
+- [`prompt`](https://reference.langchain.com/python/langchain-core/prompts/prompt)：提示模式定义。
+- [`few_shot`](https://reference.langchain.com/python/langchain-core/prompts/few_shot)：包含少样本示例的提示模板。
+- [`dict`](https://reference.langchain.com/python/langchain-core/prompts/dict)：字典提示模板。
+- [`loading`](https://reference.langchain.com/python/langchain-core/prompts/loading)：从配置或文件加载提示模板。
+- [`string`](https://reference.langchain.com/python/langchain-core/prompts/string)（`prompts`）：`BasePrompt` 模式定义。
+- [`chat`](https://reference.langchain.com/python/langchain-core/prompts/chat)（`prompts`）：聊天提示模板相关接口。
+- [`message`](https://reference.langchain.com/python/langchain-core/prompts/message)：消息提示模板。
+- [`few_shot_with_templates`](https://reference.langchain.com/python/langchain-core/prompts/few_shot_with_templates)：包含少样本示例的提示模板。
+- [`runnables`](https://reference.langchain.com/python/langchain-core/runnables)：可运行组件：调用、批处理、组合与流式处理。
+- [`fallbacks`](https://reference.langchain.com/python/langchain-core/runnables/fallbacks)：可在运行失败时尝试其他 `Runnable` 的可运行组件。
+- [`retry`](https://reference.langchain.com/python/langchain-core/runnables/retry)：定义失败后可以重试其他 `Runnable` 的可运行组件。
+- [`base`](https://reference.langchain.com/python/langchain-core/runnables/base)（`runnables`）：提供 `Runnable` 对象的基础类和辅助工具。
+- [`router`](https://reference.langchain.com/python/langchain-core/runnables/router)：定义将输入路由给一组 `Runnable` 中某一个的可运行组件。
+- [`configurable`](https://reference.langchain.com/python/langchain-core/runnables/configurable)：定义可在运行时动态配置的 `Runnable` 对象。
+- [`schema`](https://reference.langchain.com/python/langchain-core/runnables/schema)：定义 `Runnable` 对象使用的类型。
+- [`utils`](https://reference.langchain.com/python/langchain-core/runnables/utils)（`runnables`）：提供 `Runnable` 对象共用的各类辅助功能。
+- [`graph`](https://reference.langchain.com/python/langchain-core/runnables/graph)：定义 `Runnable` 对象使用的图结构。
+- [`branch`](https://reference.langchain.com/python/langchain-core/runnables/branch)：可根据条件选择执行哪个分支的可运行组件。
+- [`passthrough`](https://reference.langchain.com/python/langchain-core/runnables/passthrough)：实现将输入原样传递的 `RunnablePassthrough` 组件。
+- [`graph_png`](https://reference.langchain.com/python/langchain-core/runnables/graph_png)：将状态图绘制为 PNG 文件的辅助类。
+- [`history`](https://reference.langchain.com/python/langchain-core/runnables/history)：为另一个 `Runnable` 管理聊天消息历史的可运行组件。
+- [`config`](https://reference.langchain.com/python/langchain-core/runnables/config)：提供 `Runnable` 对象使用的配置选项和辅助函数。
+- [`graph_ascii`](https://reference.langchain.com/python/langchain-core/runnables/graph_ascii)：将有向无环图绘制为 ASCII 图形。
+- [`graph_mermaid`](https://reference.langchain.com/python/langchain-core/runnables/graph_mermaid)：用于绘制 Mermaid 图形的辅助工具。
+- [`tracers`](https://reference.langchain.com/python/langchain-core/tracers)：追踪器用来记录运行的轨迹（trace）。
+- [`langchain`](https://reference.langchain.com/python/langchain-core/tracers/langchain)：将运行记录发送到 LangSmith 的追踪器实现。
+- [`base`](https://reference.langchain.com/python/langchain-core/tracers/base)（`tracers`）：追踪运行所用的基础接口。
+- [`log_stream`](https://reference.langchain.com/python/langchain-core/tracers/log_stream)：以流的形式输出运行日志的追踪器。
+- [`memory_stream`](https://reference.langchain.com/python/langchain-core/tracers/memory_stream)：供两个协程通信的内存流。
+- [`stdout`](https://reference.langchain.com/python/langchain-core/tracers/stdout)（`tracers`）：将运行相关消息输出到控制台的追踪器。也可指定函数接收日志字符串。
+- [`schemas`](https://reference.langchain.com/python/langchain-core/tracers/schemas)：追踪器使用的数据结构。
+- [`run_collector`](https://reference.langchain.com/python/langchain-core/tracers/run_collector)：在列表中收集运行及其所有嵌套运行的追踪器。
+- [`core`](https://reference.langchain.com/python/langchain-core/tracers/core)：为追踪器提供公共的内部工具。
+- [`event_stream`](https://reference.langchain.com/python/langchain-core/tracers/event_stream)：为流式事件 API 提供支持的内部追踪器。
+- [`evaluation`](https://reference.langchain.com/python/langchain-core/tracers/evaluation)：对已完成的运行执行评估的追踪器。
+- [`root_listeners`](https://reference.langchain.com/python/langchain-core/tracers/root_listeners)：在开始、结束或出错时调用监听器的追踪器。提供同步与异步版本。
+- [`context`](https://reference.langchain.com/python/langchain-core/tracers/context)：管理追踪器的上下文。
+- [`vectorstores`](https://reference.langchain.com/python/langchain-core/vectorstores)：通过向量嵌入存储与检索相关文档。
+- [`base`](https://reference.langchain.com/python/langchain-core/vectorstores/base)（`vectorstores`）：向量存储保存嵌入后的数据，并提供向量搜索。
+- [`utils`](https://reference.langchain.com/python/langchain-core/vectorstores/utils)（`vectorstores`）：为 `VectorStore` 内存实现提供的内部工具。
+- [`in_memory`](https://reference.langchain.com/python/langchain-core/vectorstores/in_memory)（`vectorstores`）：内存向量存储。
+- [`output_parsers`](https://reference.langchain.com/python/langchain-core/output_parsers)：`OutputParser` 类将大语言模型的调用输出解析为结构化数据。
+- [`base`](https://reference.langchain.com/python/langchain-core/output_parsers/base)（`output_parsers`）：语言模型输出解析器的基础接口。
+- [`format_instructions`](https://reference.langchain.com/python/langchain-core/output_parsers/format_instructions)：语言模型输出的格式说明。
+- [`pydantic`](https://reference.langchain.com/python/langchain-core/output_parsers/pydantic)（`output_parsers`）：基于 Pydantic 的输出解析器。
+- [`openai_functions`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_functions)：解析 OpenAI 函数调用输出的解析器。
+- [`xml`](https://reference.langchain.com/python/langchain-core/output_parsers/xml)：用于 XML 格式的输出解析器。
+- [`openai_tools`](https://reference.langchain.com/python/langchain-core/output_parsers/openai_tools)：解析 OpenAI 工具调用输出的工具。
+- [`string`](https://reference.langchain.com/python/langchain-core/output_parsers/string)（`output_parsers`）：字符串输出解析器。
+- [`list`](https://reference.langchain.com/python/langchain-core/output_parsers/list)：用于列表输出的解析器。
+- [`json`](https://reference.langchain.com/python/langchain-core/output_parsers/json)（`output_parsers`）：用于 JSON 输出的解析器。
+- [`transform`](https://reference.langchain.com/python/langchain-core/output_parsers/transform)：可处理流式输入的输出解析器基类。
+- [`outputs`](https://reference.langchain.com/python/langchain-core/outputs)：语言模型和聊天模型的输出类型。
+- [`generation`](https://reference.langchain.com/python/langchain-core/outputs/generation)：文本生成模型的输出结构。
+- [`chat_generation`](https://reference.langchain.com/python/langchain-core/outputs/chat_generation)：聊天模型生成结果的类型。
+- [`chat_result`](https://reference.langchain.com/python/langchain-core/outputs/chat_result)：单次聊天模型调用的结果结构。
+- [`llm_result`](https://reference.langchain.com/python/langchain-core/outputs/llm_result)：语言模型调用的通用结果容器。
+- [`run_info`](https://reference.langchain.com/python/langchain-core/outputs/run_info)：单次运行的元数据类型。
+- [`embeddings`](https://reference.langchain.com/python/langchain-core/embeddings)：文本嵌入模型的接口和供测试使用的模拟实现。
+- [`fake`](https://reference.langchain.com/python/langchain-core/embeddings/fake)（`embeddings`）：提供用于单元测试的模拟嵌入模型。
+- [`embeddings`](https://reference.langchain.com/python/langchain-core/embeddings/embeddings)（`embeddings`）：定义文本嵌入模型的接口。
+- [`decisions`](https://reference.langchain.com/python/langchain-core/decisions)：决策模型针对文本、消息或结构化状态作答，返回带类型的概率结果。
+- [`base`](https://reference.langchain.com/python/langchain-core/decisions/base)（`decisions`）：定义决策模型的基类。
+- [`types`](https://reference.langchain.com/python/langchain-core/decisions/types)：定义决策模型共用的问题、答案、请求和响应类型。
+- [`callbacks`](https://reference.langchain.com/python/langchain-core/callbacks)：通过回调处理器可以监听 LangChain 中的事件。
+- [`base`](https://reference.langchain.com/python/langchain-core/callbacks/base)（`callbacks`）：LangChain 回调处理器的基础接口。
+- [`manager`](https://reference.langchain.com/python/langchain-core/callbacks/manager)：运行管理器。
+- [`stdout`](https://reference.langchain.com/python/langchain-core/callbacks/stdout)（`callbacks`）：将内容写到标准输出的回调处理器。
+- [`streaming_stdout`](https://reference.langchain.com/python/langchain-core/callbacks/streaming_stdout)：LLM 生成新词元时，将其流式写到标准输出的回调处理模块。
+- [`usage`](https://reference.langchain.com/python/langchain-core/callbacks/usage)（`callbacks`）：跟踪 `AIMessage.usage_metadata` 的回调处理器。
+- [`file`](https://reference.langchain.com/python/langchain-core/callbacks/file)：将回调输出写入文件的处理器。
+- [`internal`](https://reference.langchain.com/python/langchain-core/_api/internal)：供 LangChain 内部使用的调用栈检查工具。
+- [`deprecation`](https://reference.langchain.com/python/langchain-core/_api/deprecation)：将 LangChain API 标记为已弃用的一组辅助函数。
+- [`path`](https://reference.langchain.com/python/langchain-core/_api/path)：将文件路径转换为包内相对路径或 Python 导入路径的内部工具。
+- [`beta_decorator`](https://reference.langchain.com/python/langchain-core/_api/beta_decorator)：为 LangChain API 添加 beta 标记的一组辅助函数。
+- [`indexing`](https://reference.langchain.com/python/langchain-core/indexing)：用于向量存储的文档索引工具。
+- [`base`](https://reference.langchain.com/python/langchain-core/indexing/base)（`indexing`）：定义索引所用的记录管理器、文档索引和写入响应。
+- [`in_memory`](https://reference.langchain.com/python/langchain-core/indexing/in_memory)（`indexing`）：提供通过字典存储文档的内存文档索引。
+- [`api`](https://reference.langchain.com/python/langchain-core/indexing/api)：将文档写入向量存储或文档索引，并跟踪变更和清理旧条目。
+- [`documents`](https://reference.langchain.com/python/langchain-core/documents)：定义用于检索的文档类型及相关数据结构。
+- [`base`](https://reference.langchain.com/python/langchain-core/documents/base)（`documents`）：媒体与文档的基础类。
+- [`transformers`](https://reference.langchain.com/python/langchain-core/documents/transformers)：文档转换器。
+- [`compressor`](https://reference.langchain.com/python/langchain-core/documents/compressor)：文档压缩器。
+- [`load`](https://reference.langchain.com/python/langchain-core/load)：序列化和反序列化 LangChain 对象。
+- [`load`](https://reference.langchain.com/python/langchain-core/load/load)（`load`）：从 JSON 字符串或已解析的值还原 LangChain 对象。
+- [`dump`](https://reference.langchain.com/python/langchain-core/load/dump)：将 LangChain 对象序列化为 JSON 兼容值或字符串。
+- [`serializable`](https://reference.langchain.com/python/langchain-core/load/serializable)：定义支持 LangChain 序列化的基类与返回结构。
+- [`mapping`](https://reference.langchain.com/python/langchain-core/load/mapping)：维护序列化类路径与实际导入路径之间的映射。
+- [`utils`](https://reference.langchain.com/python/langchain-core/utils)：用于转换工具定义和数据模式、解析 JSON、兼容 Pydantic 模型等的实用工具。
+- [`image`](https://reference.langchain.com/python/langchain-core/utils/image)（`utils`）
+- [`function_calling`](https://reference.langchain.com/python/langchain-core/utils/function_calling)：生成 OpenAI 函数调用格式所需的函数定义和工具定义。
+- [`pydantic`](https://reference.langchain.com/python/langchain-core/utils/pydantic)（`utils`）：提供创建模型、识别模型版本、读取字段、生成 JSON Schema 和验证数据的 Pydantic 工具。
+- [`strings`](https://reference.langchain.com/python/langchain-core/utils/strings)
+- [`utils`](https://reference.langchain.com/python/langchain-core/utils/utils)（`utils`）
+- [`html`](https://reference.langchain.com/python/langchain-core/utils/html)
+- [`env`](https://reference.langchain.com/python/langchain-core/utils/env)（`utils`）
+- [`aiter`](https://reference.langchain.com/python/langchain-core/utils/aiter)
+- [`mustache`](https://reference.langchain.com/python/langchain-core/utils/mustache)
+- [`input`](https://reference.langchain.com/python/langchain-core/utils/input)
+- [`interactive_env`](https://reference.langchain.com/python/langchain-core/utils/interactive_env)
+- [`iter`](https://reference.langchain.com/python/langchain-core/utils/iter)
+- [`formatting`](https://reference.langchain.com/python/langchain-core/utils/formatting)
+- [`json`](https://reference.langchain.com/python/langchain-core/utils/json)（`utils`）：解析完整或不完整的 JSON，提取 Markdown 中的 JSON，并检查所需的键。
+- [`usage`](https://reference.langchain.com/python/langchain-core/utils/usage)（`utils`）
+- [`json_schema`](https://reference.langchain.com/python/langchain-core/utils/json_schema)：处理 JSON Schema 中的引用。
+- [`uuid`](https://reference.langchain.com/python/langchain-core/utils/uuid)
+- [`language_models`](https://reference.langchain.com/python/langchain-core/language_models)：聊天模型与传统文本补全模型的核心抽象。
+- [`base`](https://reference.langchain.com/python/langchain-core/language_models/base)（`language_models`）：语言模型的基础类。
+- [`fake`](https://reference.langchain.com/python/langchain-core/language_models/fake)（`language_models`）：用于测试的模拟 LLM。
+- [`model_profile`](https://reference.langchain.com/python/langchain-core/language_models/model_profile)：模型能力档案的类型和工具。
+- [`fake_chat_models`](https://reference.langchain.com/python/langchain-core/language_models/fake_chat_models)：用于测试的模拟聊天模型。
+- [`llms`](https://reference.langchain.com/python/langchain-core/language_models/llms)：传统大型语言模型（LLM）应实现的基础接口。
+- [`chat_model_stream`](https://reference.langchain.com/python/langchain-core/language_models/chat_model_stream)：用于内容块协议事件的逐消息流式对象。
+- [`chat_models`](https://reference.langchain.com/python/langchain-core/language_models/chat_models)：面向对话 AI 的聊天模型。
+- [`tools`](https://reference.langchain.com/python/langchain-core/tools)：定义 Agent 可调用的工具及其转换辅助函数。
+- [`base`](https://reference.langchain.com/python/langchain-core/tools/base)（`tools`）：LangChain 工具的基类与实用函数。
+- [`convert`](https://reference.langchain.com/python/langchain-core/tools/convert)：将函数或 Runnable 转换为工具的函数。
+- [`simple`](https://reference.langchain.com/python/langchain-core/tools/simple)：提供直接接收函数或协程函数的单输入工具。
+- [`retriever`](https://reference.langchain.com/python/langchain-core/tools/retriever)：将文档检索器封装为工具的模块。
+- [`render`](https://reference.langchain.com/python/langchain-core/tools/render)：将工具名称、描述和参数转换成文本的实用函数。
+- [`structured`](https://reference.langchain.com/python/langchain-core/tools/structured)（`tools`）：提供支持多个输入参数的结构化工具。
+- [`document_loaders`](https://reference.langchain.com/python/langchain-core/document_loaders)：定义文档加载器和原始数据解析接口。
+- [`base`](https://reference.langchain.com/python/langchain-core/document_loaders/base)（`document_loaders`）：定义文档加载器的抽象接口。
+- [`blob_loaders`](https://reference.langchain.com/python/langchain-core/document_loaders/blob_loaders)：定义原始数据块及其惰性加载接口。
+- [`langsmith`](https://reference.langchain.com/python/langchain-core/document_loaders/langsmith)：从 LangSmith 数据集加载文档。
+
+## 类型 {#section-types}
+
+- [`MessageLikeRepresentation`](https://reference.langchain.com/python/langchain-core/messages/utils/MessageLikeRepresentation)（`messages.utils`）：表示消息在 API 中可以采用的各种数据形式。
+- [`Annotation`](https://reference.langchain.com/python/langchain-core/messages/content/Annotation)：所有已定义注解类型的联合，包括 `Citation` 和 `NonStandardAnnotation`。
+- [`DataContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/DataContentBlock)：所有已定义的多模态数据内容块类型的联合。
+- [`ToolContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/ToolContentBlock)：各种工具内容块的联合，包括工具调用、调用分块和服务端工具结果。
+- [`ContentBlock`](https://reference.langchain.com/python/langchain-core/messages/content/ContentBlock)：所有已定义内容块类型和别名的联合。
+- [`MessageLike`](https://reference.langchain.com/python/langchain-core/prompts/chat/MessageLike)：聊天提示可使用的消息、消息提示模板或聊天提示模板的联合类型。
+- [`MessageLikeRepresentation`](https://reference.langchain.com/python/langchain-core/prompts/chat/MessageLikeRepresentation)（`prompts.chat`）：聊天提示接受的消息表示类型，包括消息或模板对象、二元组、字符串及字典。
+- [`RunnableLike`](https://reference.langchain.com/python/langchain-core/runnables/base/RunnableLike)
+- [`StreamEvent`](https://reference.langchain.com/python/langchain-core/runnables/schema/StreamEvent)
+- [`AnyConfigurableField`](https://reference.langchain.com/python/langchain-core/runnables/utils/AnyConfigurableField)
+- [`MessagesOrDictWithMessages`](https://reference.langchain.com/python/langchain-core/runnables/history/MessagesOrDictWithMessages)
+- [`Listener`](https://reference.langchain.com/python/langchain-core/tracers/root_listeners/Listener)：同步运行监听器的类型别名。接收 `Run`，也可以同时接收 `RunnableConfig`，不返回值。
+- [`AsyncListener`](https://reference.langchain.com/python/langchain-core/tracers/root_listeners/AsyncListener)：异步运行监听器的类型别名。接收 `Run`，也可以同时接收 `RunnableConfig`，返回一个完成后结果为 `None` 的可等待对象。
+- [`Matrix`](https://reference.langchain.com/python/langchain-core/vectorstores/utils/Matrix)：矩阵的内部类型别名，支持嵌套浮点数列表、NumPy 浮点数组列表或单个 NumPy 浮点数组。
+- [`PydanticBaseModel`](https://reference.langchain.com/python/langchain-core/output_parsers/json/PydanticBaseModel)（`output_parsers.json`）：兼容 Pydantic v1 和 v2 基础模型的联合类型别名。
+- [`Content`](https://reference.langchain.com/python/langchain-core/decisions/types/Content)：问题指令可使用的文本、JSON 对象或 JSON 数组。
+- [`State`](https://reference.langchain.com/python/langchain-core/decisions/types/State)：决策模型接受的顶层状态。
+- [`Callbacks`](https://reference.langchain.com/python/langchain-core/callbacks/base/Callbacks)：用于配置回调的类型别名。可传入处理器列表、回调管理器或 `None`。
+- [`PathLike`](https://reference.langchain.com/python/langchain-core/documents/base/PathLike)：接受字符串或 `pathlib.PurePath` 的路径类型别名。
+- [`PydanticBaseModel`](https://reference.langchain.com/python/langchain-core/utils/pydantic/PydanticBaseModel)（`utils.pydantic`）：表示两类 Pydantic 模型实例的联合类型：v2 模型和 v1 兼容模型。
+- [`TypeBaseModel`](https://reference.langchain.com/python/langchain-core/utils/pydantic/TypeBaseModel)：表示两类 Pydantic 模型类的联合类型：v2 模型类和 v1 兼容模型类。
+- [`Scopes`](https://reference.langchain.com/python/langchain-core/utils/mustache/Scopes)
+- [`LanguageModelInput`](https://reference.langchain.com/python/langchain-core/language_models/base/LanguageModelInput)：语言模型可接受的输入类型。
+- [`LanguageModelOutput`](https://reference.langchain.com/python/langchain-core/language_models/base/LanguageModelOutput)：语言模型可返回的输出类型。
+- [`ArgsSchema`](https://reference.langchain.com/python/langchain-core/tools/base/ArgsSchema)：工具参数模式的类型别名，可以是 Pydantic 模型类或 JSON Schema 字典。
+- [`MessageContentBlock`](https://reference.langchain.com/python/langchain-core/tools/base/MessageContentBlock)：可用纯文本或字典表示的单个消息内容块。
+- [`ToolExceptionHandlerOutput`](https://reference.langchain.com/python/langchain-core/tools/base/ToolExceptionHandlerOutput)：工具错误处理器返回的字符串或消息内容块序列。
+
+## 按模块查找 {#modules}
+
+- [可运行组件（`runnables`）](https://reference.langchain.com/python/langchain-core/runnables)：可运行组件：调用、批处理、组合与流式处理。
+
+- [工具（`tools`）](https://reference.langchain.com/python/langchain-core/tools)：定义智能体可调用的工具及其转换辅助函数。
+
+- [文档（`documents`）](https://reference.langchain.com/python/langchain-core/documents)：定义用于检索的文档类型及相关数据结构。
+
+- [语言模型（`language_models`）](https://reference.langchain.com/python/langchain-core/language_models)：聊天模型与传统文本补全模型的核心抽象。
+
+- [提示模板（`prompts`）](https://reference.langchain.com/python/langchain-core/prompts)：用模板创建文本提示或聊天消息。
+
+- [向量存储（`vectorstores`）](https://reference.langchain.com/python/langchain-core/vectorstores)：通过向量嵌入存储与检索相关文档。
+
+- [输出解析器（`output_parsers`）](https://reference.langchain.com/python/langchain-core/output_parsers)：将语言模型输出解析为文本或结构化数据。
+
+- [消息（`messages`）](https://reference.langchain.com/python/langchain-core/messages)：消息类型、工具调用和用量信息。
+
+- [异常（`exceptions`）](https://reference.langchain.com/python/langchain-core/exceptions)：模型调用、解析与追踪等异常。
+
+## 其他常用接口 {#classes}
+
+- [`BaseRetriever`](https://reference.langchain.com/python/langchain-core/retrievers/BaseRetriever)：文档检索系统的抽象基类。
+- [`BaseStore`](https://reference.langchain.com/python/langchain-core/stores/BaseStore)：提供批量读写的键值存储抽象接口。
+- [`InMemoryRateLimiter`](https://reference.langchain.com/python/langchain-core/rate_limiters/InMemoryRateLimiter)：使用令牌桶算法限制请求频率。
+- [`on_llm_new_token`](https://reference.langchain.com/python/langchain-core/callbacks/base/AsyncCallbackHandler/on_llm_new_token)：生成新的输出词元时调用的异步回调。
+
+以下索引来源于上游包页面。已收录的条目打开中文参考；其余链接保留官方原文。对已核实上游未生成页面的条目，仅保留名称。

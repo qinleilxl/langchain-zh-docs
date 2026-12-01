@@ -1,0 +1,144 @@
+<svg role="img" width="477pt" height="845pt"
+ viewBox="0.00 0.00 357.98 634.02" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1.33 1.33) rotate(0) translate(12.24 621.78)">
+<title>混合 RAG</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<ellipse fill="#f3f9db" stroke="#6e8900" stroke-width="1.1" cx="142.5" cy="-591.15" rx="66.5" ry="18.27"/>
+<text text-anchor="middle" x="142.5" y="-587.75" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">用户提问</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M199,-541.77C199,-541.77 86,-541.77 86,-541.77 81,-541.77 76,-536.77 76,-531.77 76,-531.77 76,-521.77 76,-521.77 76,-516.77 81,-511.77 86,-511.77 86,-511.77 199,-511.77 199,-511.77 204,-511.77 209,-516.77 209,-521.77 209,-521.77 209,-531.77 209,-531.77 209,-536.77 204,-541.77 199,-541.77"/>
+<text text-anchor="middle" x="142.5" y="-523.37" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">增强查询</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M142.5,-572.44C142.5,-565.05 142.5,-556.41 142.5,-548.71"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="144.78,-548.46 142.5,-541.96 140.23,-548.46 144.78,-548.46"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M199,-480.77C199,-480.77 86,-480.77 86,-480.77 81,-480.77 76,-475.77 76,-470.77 76,-470.77 76,-460.77 76,-460.77 76,-455.77 81,-450.77 86,-450.77 86,-450.77 199,-450.77 199,-450.77 204,-450.77 209,-455.77 209,-460.77 209,-460.77 209,-470.77 209,-470.77 209,-475.77 204,-480.77 199,-480.77"/>
+<text text-anchor="middle" x="142.5" y="-462.37" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">检索文档</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M142.5,-511.49C142.5,-504.39 142.5,-495.66 142.5,-487.81"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="144.78,-487.42 142.5,-480.92 140.23,-487.42 144.78,-487.42"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#f7f1fd" stroke="#7e65ae" stroke-width="1.1" d="M130.86,-416.86C130.86,-416.86 66.14,-400.68 66.14,-400.68 60.32,-399.22 60.32,-396.31 66.14,-394.86 66.14,-394.86 130.86,-378.68 130.86,-378.68 136.68,-377.22 148.32,-377.22 154.14,-378.68 154.14,-378.68 218.86,-394.86 218.86,-394.86 224.68,-396.31 224.68,-399.22 218.86,-400.68 218.86,-400.68 154.14,-416.86 154.14,-416.86 148.32,-418.31 136.68,-418.31 130.86,-416.86"/>
+<text text-anchor="middle" x="142.5" y="-394.37" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">信息足够？</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M142.5,-450.45C142.5,-443.46 142.5,-434.8 142.5,-426.58"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="144.78,-426.33 142.5,-419.83 140.23,-426.33 144.78,-426.33"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M123,-332.77C123,-332.77 10,-332.77 10,-332.77 5,-332.77 0,-327.77 0,-322.77 0,-322.77 0,-312.77 0,-312.77 0,-307.77 5,-302.77 10,-302.77 10,-302.77 123,-302.77 123,-302.77 128,-302.77 133,-307.77 133,-312.77 133,-312.77 133,-322.77 133,-322.77 133,-327.77 128,-332.77 123,-332.77"/>
+<text text-anchor="middle" x="66.5" y="-314.37" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">调整查询</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M126.01,-379.84C113.91,-367.42 97.47,-350.55 84.93,-337.69"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="86.33,-335.86 80.17,-332.79 83.07,-339.04 86.33,-335.86"/>
+<text text-anchor="middle" x="114" y="-351.17" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.00" fill="#2f4b68">否</text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M276,-332.77C276,-332.77 163,-332.77 163,-332.77 158,-332.77 153,-327.77 153,-322.77 153,-322.77 153,-312.77 153,-312.77 153,-307.77 158,-302.77 163,-302.77 163,-302.77 276,-302.77 276,-302.77 281,-302.77 286,-307.77 286,-312.77 286,-312.77 286,-322.77 286,-322.77 286,-327.77 281,-332.77 276,-332.77"/>
+<text text-anchor="middle" x="219.5" y="-314.37" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">生成答案</text>
+</g>
+<!-- D&#45;&gt;F -->
+<g id="edge6" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M159.21,-379.84C171.47,-367.42 188.13,-350.55 200.83,-337.69"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="202.71,-339.02 205.65,-332.79 199.47,-335.82 202.71,-339.02"/>
+<text text-anchor="middle" x="197" y="-351.17" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.00" fill="#2f4b68">是</text>
+</g>
+<!-- E&#45;&gt;C -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;C</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M133.17,-331.61C168.28,-338.5 204.84,-345.95 208.5,-347.77 225.43,-356.16 232.69,-358.56 240.5,-375.77 248.58,-393.58 251.06,-403.31 240.5,-419.77 232.48,-432.27 220.02,-441.35 206.64,-447.92"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="205.4,-445.99 200.44,-450.77 207.29,-450.13 205.4,-445.99"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#f7f1fd" stroke="#7e65ae" stroke-width="1.1" d="M207.72,-269.5C207.72,-269.5 117.28,-252.04 117.28,-252.04 111.39,-250.91 111.39,-248.63 117.28,-247.5 117.28,-247.5 207.72,-230.04 207.72,-230.04 213.61,-228.91 225.39,-228.91 231.28,-230.04 231.28,-230.04 321.72,-247.5 321.72,-247.5 327.61,-248.63 327.61,-250.91 321.72,-252.04 321.72,-252.04 231.28,-269.5 231.28,-269.5 225.39,-270.63 213.61,-270.63 207.72,-269.5"/>
+<text text-anchor="middle" x="219.5" y="-246.37" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">答案质量达标？</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge7" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M219.5,-302.45C219.5,-295.46 219.5,-286.8 219.5,-278.58"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="221.78,-278.33 219.5,-271.83 217.23,-278.33 221.78,-278.33"/>
+</g>
+<!-- H -->
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#f7f1fd" stroke="#7e65ae" stroke-width="1.1" d="M95.77,-182.22C95.77,-182.22 18.23,-165.32 18.23,-165.32 12.36,-164.05 12.36,-161.49 18.23,-160.22 18.23,-160.22 95.77,-143.32 95.77,-143.32 101.64,-142.05 113.36,-142.05 119.23,-143.32 119.23,-143.32 196.77,-160.22 196.77,-160.22 202.64,-161.49 202.64,-164.05 196.77,-165.32 196.77,-165.32 119.23,-182.22 119.23,-182.22 113.36,-183.49 101.64,-183.49 95.77,-182.22"/>
+<text text-anchor="middle" x="107.5" y="-159.37" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">换一种方法？</text>
+</g>
+<!-- G&#45;&gt;H -->
+<g id="edge8" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M197.37,-231.98C179.31,-218.27 153.71,-198.84 134.45,-184.22"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="135.75,-182.36 129.2,-180.24 133,-185.98 135.75,-182.36"/>
+<text text-anchor="middle" x="177" y="-203.17" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.00" fill="#2f4b68">否</text>
+</g>
+<!-- I -->
+<g id="node9" class="node">
+<title>I</title>
+<path fill="#e5f4ff" stroke="#006ddd" stroke-width="1.1" d="M234,-97.77C234,-97.77 121,-97.77 121,-97.77 116,-97.77 111,-92.77 111,-87.77 111,-87.77 111,-77.77 111,-77.77 111,-72.77 116,-67.77 121,-67.77 121,-67.77 234,-67.77 234,-67.77 239,-67.77 244,-72.77 244,-77.77 244,-77.77 244,-87.77 244,-87.77 244,-92.77 239,-97.77 234,-97.77"/>
+<text text-anchor="middle" x="177.5" y="-79.37" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">返回最佳答案</text>
+</g>
+<!-- G&#45;&gt;I -->
+<g id="edge11" class="edge">
+<title>G&#45;&gt;I</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M222.91,-228.27C225.79,-206.1 228.07,-169.99 218.5,-140.77 213.91,-126.76 204.51,-113.27 195.87,-102.93"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="197.42,-101.25 191.45,-97.83 193.98,-104.23 197.42,-101.25"/>
+<text text-anchor="middle" x="232" y="-159.67" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.00" fill="#2f4b68">是</text>
+</g>
+<!-- H&#45;&gt;E -->
+<g id="edge9" class="edge">
+<title>H&#45;&gt;E</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M98.84,-183.04C93.49,-195.57 86.84,-212.39 82.5,-227.77 76.02,-250.71 71.6,-277.75 69.07,-295.95"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="66.78,-295.96 68.17,-302.7 71.29,-296.57 66.78,-295.96"/>
+<text text-anchor="middle" x="89" y="-246.67" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.00" fill="#2f4b68">是</text>
+</g>
+<!-- H&#45;&gt;I -->
+<g id="edge10" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M123.38,-144.07C134.33,-131.88 148.86,-115.68 160.11,-103.14"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="162.07,-104.37 164.72,-98.01 158.68,-101.33 162.07,-104.37"/>
+<text text-anchor="middle" x="158" y="-116.17" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.00" fill="#2f4b68">否</text>
+</g>
+<!-- J -->
+<g id="node10" class="node">
+<title>J</title>
+<ellipse fill="#f3f9db" stroke="#6e8900" stroke-width="1.1" cx="177.5" cy="-18.38" rx="66.5" ry="18.27"/>
+<text text-anchor="middle" x="177.5" y="-14.98" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.00" fill="#1b2a44">回复用户</text>
+</g>
+<!-- I&#45;&gt;J -->
+<g id="edge12" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#40668d" stroke-width="1.25" d="M177.5,-67.61C177.5,-60.54 177.5,-51.77 177.5,-43.66"/>
+<polygon fill="#40668d" stroke="#40668d" stroke-width="1.25" points="179.78,-43.56 177.5,-37.06 175.23,-43.56 179.78,-43.56"/>
+</g>
+</g>
+</svg>

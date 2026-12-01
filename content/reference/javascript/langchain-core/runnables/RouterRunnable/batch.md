@@ -1,0 +1,64 @@
+---
+title: batch
+kind: method
+source: https://reference.langchain.com/javascript/langchain-core/runnables/RouterRunnable/batch
+descriptionZh: 按批处理多个输入并返回结果。
+status: translated
+qualifiedName: "@langchain/core/runnables/RouterRunnable/batch"
+version: 1.4.1
+sourceDate: 2026-11-14
+codeSource: https://github.com/langchain-ai/langchainjs/blob/7704471213953c590c50deaa0ae8e9a34b66003d/libs/langchain-core/src/runnables/router.ts#L72
+licenseSource: https://github.com/langchain-ai/langchainjs/blob/7704471213953c590c50deaa0ae8e9a34b66003d/libs/langchain-core/LICENSE
+---
+
+# batch
+
+> `RouterRunnable` 的方法。自 v1.4 起提供。
+
+按批处理多个输入并返回结果。
+
+根据各输入的 `key` 查找目标 Runnable，再分批并发调用。若任一键没有对应的 Runnable，会在执行前抛出异常。虽然签名保留 `returnExceptions` 选项，但固定版本并未把单项失败转换为数组中的错误值。
+
+上游同时展示了基础 `Runnable.batch()` 的通用说明：逐项调用 `invoke()` 是其默认做法，能更高效地批量处理时可以覆盖。下面列出本方法在固定源码中的三个重载。
+
+## 签名 {#signature}
+
+```typescript
+async batch(
+  inputs: RunInput[],
+  options?: Partial<RunnableConfig> | Partial<RunnableConfig>[],
+  batchOptions?: RunnableBatchOptions & { returnExceptions?: false }
+): Promise<RunOutput[]>;
+
+async batch(
+  inputs: RunInput[],
+  options?: Partial<RunnableConfig> | Partial<RunnableConfig>[],
+  batchOptions?: RunnableBatchOptions & { returnExceptions: true }
+): Promise<(RunOutput | Error)[]>;
+
+async batch(
+  inputs: RunInput[],
+  options?: Partial<RunnableConfig> | Partial<RunnableConfig>[],
+  batchOptions?: RunnableBatchOptions
+): Promise<(RunOutput | Error)[]>;
+```
+
+## 参数 {#parameters}
+
+### `inputs` {#inputs}
+
+类型：`RunInput[]`。必填。一组待处理的输入。
+
+### `options` {#options}
+
+类型：`Partial<RunnableConfig<Record<string, any>>> | Partial<RunnableConfig<Record<string, any>>>[]`。可选。可为所有批处理调用共用一份配置，也可按输入顺序提供配置数组。
+
+### `batchOptions` {#batchOptions}
+
+类型：`RunnableBatchOptions`。可选。批处理选项。
+
+## 返回值 {#returns}
+
+`Promise<RunOutput[]>`。返回按输入顺序排列的结果。
+
+[在 GitHub 上查看源码](https://github.com/langchain-ai/langchainjs/blob/7704471213953c590c50deaa0ae8e9a34b66003d/libs/langchain-core/src/runnables/router.ts#L72)

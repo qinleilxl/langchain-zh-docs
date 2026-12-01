@@ -1,0 +1,278 @@
+[
+  {
+    "url": "https://github.com/langchain-ai/deepagents/blob/1425cf0b7c5e88bff8735778af82cf5c90564085/libs/code/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 5
+  },
+  {
+    "url": "https://github.com/langchain-ai/deepagents/blob/3ac18f51dc99b1675f021671084ad1f76ec86a92/libs/code/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/deepagents/blob/c858b3641b13fb3f40fe3a12515517b81fb8a744/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 191
+  },
+  {
+    "url": "https://github.com/langchain-ai/deepagentsjs/blob/67d83a25ac29617c46e71a0e1f749f12a1dc53f6/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/61e5e8faf0b76db76793ecd8aa0edca36a82bd8dba279d2a31972f026c132423.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/deepagentsjs/blob/8dfe78a50ba2f346ec0782e7d259656d3b3d60ca/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/61e5e8faf0b76db76793ecd8aa0edca36a82bd8dba279d2a31972f026c132423.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain-aws/blob/434899a049429abd1b68d6e3efe82f58bc729a4f/libs/aws/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 3
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain-google/blob/b9115a3f63cbb2a9731ff72e9bbc3991bd1cfbdd/libs/genai/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/0e9a6675825549cd637746a2a3aa6d9cc527e6d207add021435d927251017c18.txt",
+    "documents": 2
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain-redis/blob/1c04fde5ec9b8e17f98f16bb64f205656fdcfafe/libs/redis/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 2
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/2529c2d1f2f98c7467e02ade9edcd21c80a9c34e/libs/partners/mistralai/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/0e9a6675825549cd637746a2a3aa6d9cc527e6d207add021435d927251017c18.txt",
+    "documents": 6
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/3a3c2b3172fa6f3b32373481b8a37a6277e08f2b/libs/partners/groq/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/0e9a6675825549cd637746a2a3aa6d9cc527e6d207add021435d927251017c18.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/789c6abdc23dc32d7aa22c9648fc7e2d7a3d6c36/libs/partners/xai/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 2744
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/b5e6e31da4fdf1ae425fad12e1ecbbcb36959482/libs/partners/openai/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/0e9a6675825549cd637746a2a3aa6d9cc527e6d207add021435d927251017c18.txt",
+    "documents": 109
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/bbcdd568cd02b81e5ede5aa525744e79e67c2278/libs/partners/anthropic/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/0e9a6675825549cd637746a2a3aa6d9cc527e6d207add021435d927251017c18.txt",
+    "documents": 126
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/bc027f2f8527d0bd968585236178172b127acc71/libs/partners/fireworks/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/c0344e0cee824c1c6489ba972cea171ff193d234/libs/langchain_v1/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/c2f4036e4c6ca45a8da8a42d8e07a25d2ea48b8f/libs/langchain_v1/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 529
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/e2db474707c90248f74b1398ea6f13883605f7e7/libs/text-splitters/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 138
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/blob/ea17e48f0a4336c920394fd029de99f1568b4c38/libs/core/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchainjs/blob/609cc465dfa82d995be3200291ebb922a10944ea/libs/langchain-mcp-adapters/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchainjs/blob/6b914bceb4acd4664b12091770a2ddcbf5d8457e/libs/community/langchain-community/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchainjs/blob/7704471213953c590c50deaa0ae8e9a34b66003d/libs/langchain-core/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 1452
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchainjs/blob/7704471213953c590c50deaa0ae8e9a34b66003d/libs/langchain/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478.txt",
+    "documents": 92
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchainjs/blob/c8d12783ecc31a0816f3a47da1040fbd3c08fdbc/libs/langchain-textsplitters/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/5a73d9410eb4f288d95245e5ec15ba55b2a5a080226d98869b52ba72379938bf.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph-supervisor-py/blob/69c808c071e0a420255155c0ef383962b4872003/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/31499b144b24d8e898681069d3cdb32aa509f4117f39d9b593f56b5a94e2af40.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/blob/08a2016953789a4f579b4d36bd1967941ec62012/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 244
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/blob/08a2016953789a4f579b4d36bd1967941ec62012/libs/checkpoint-postgres/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 3
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/blob/08a2016953789a4f579b4d36bd1967941ec62012/libs/checkpoint/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 276
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/blob/08a2016953789a4f579b4d36bd1967941ec62012/libs/langgraph/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 33
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/blob/08a2016953789a4f579b4d36bd1967941ec62012/libs/prebuilt/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 4
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/blob/5847733bcb186c26b32da5cc822eaf8a89deffeb/libs/sdk-py/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/blob/5bd231cbfd913e05ebc662f519eb9a655bc766df/libs/checkpoint-sqlite/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/blob/5eb60aef6f3837a1fb632a8abc6cf8e8da81785b/libs/prebuilt/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 11
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/blob/a054ed08dcee7ecc4105706d38c0b4aa0b3c3c32/libs/langgraph/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 5
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraphjs/blob/572657e381fdf5c421904169b0f8c7c54f7f68d4/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/dbeab89f4ab409184f943dd1b882c3ece706b365eabc3569844e095cea247cde.txt",
+    "documents": 134
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraphjs/blob/572657e381fdf5c421904169b0f8c7c54f7f68d4/libs/langgraph-core/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/dbeab89f4ab409184f943dd1b882c3ece706b365eabc3569844e095cea247cde.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraphjs/blob/572657e381fdf5c421904169b0f8c7c54f7f68d4/libs/sdk-angular/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/31499b144b24d8e898681069d3cdb32aa509f4117f39d9b593f56b5a94e2af40.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraphjs/blob/572657e381fdf5c421904169b0f8c7c54f7f68d4/libs/sdk-vue/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/31499b144b24d8e898681069d3cdb32aa509f4117f39d9b593f56b5a94e2af40.txt",
+    "documents": 76
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraphjs/blob/572657e381fdf5c421904169b0f8c7c54f7f68d4/libs/sdk/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 283
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraphjs/blob/f38b91c6ede1ca8416034825f3d80f3f9a4700ff/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/dbeab89f4ab409184f943dd1b882c3ece706b365eabc3569844e095cea247cde.txt",
+    "documents": 5
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraphjs/blob/f38b91c6ede1ca8416034825f3d80f3f9a4700ff/libs/sdk/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langsmith-go/blob/908c972f4587224aee9f8012e362a59aebbd7d57/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/b309deba813e5bef2c128236a105d0eb74197aaf4ede3861730bdc0e5c5edfbb.txt",
+    "documents": 132
+  },
+  {
+    "url": "https://github.com/langchain-ai/langsmith-java/blob/a0975b8cca3f944a3314ab7ca00f0f4bcfde7298/LICENSE",
+    "license": "Apache-2.0",
+    "file": "licenses/REFERENCE/5b654879fca225491072b31ff200f4e58096e74b48b7a3d138986d5b0b11216d.txt",
+    "documents": 118
+  },
+  {
+    "url": "https://github.com/langchain-ai/langsmith-javascript/blob/64f7b824728860d8ffa32068b4b5c8f479d1ee1c/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/b309deba813e5bef2c128236a105d0eb74197aaf4ede3861730bdc0e5c5edfbb.txt",
+    "documents": 1
+  },
+  {
+    "url": "https://github.com/langchain-ai/langsmith-python/blob/15dd2a789f976bbbafd803b26d0f25c08b5ed527/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/b309deba813e5bef2c128236a105d0eb74197aaf4ede3861730bdc0e5c5edfbb.txt",
+    "documents": 90
+  },
+  {
+    "url": "https://github.com/langchain-ai/langsmith-python/blob/5a2b55c7d9ad87d25e1810671b4c6ba934907182/LICENSE",
+    "license": "MIT",
+    "file": "licenses/REFERENCE/b309deba813e5bef2c128236a105d0eb74197aaf4ede3861730bdc0e5c5edfbb.txt",
+    "documents": 1
+  }
+]

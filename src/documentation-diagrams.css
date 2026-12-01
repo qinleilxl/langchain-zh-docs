@@ -1,0 +1,217 @@
+.prose .doc-diagram {
+  --diagram-button-bg: #fafafa;
+  --diagram-button-hover: #edf1f6;
+  --diagram-button-border: #b1bccb;
+  --diagram-button-ink: #17223b;
+  container-type: inline-size;
+  margin: 24px 0;
+  min-inline-size: 0;
+}
+
+:root[data-theme=dark] .prose .doc-diagram {
+  --diagram-button-bg: #171718;
+  --diagram-button-hover: #293244;
+  --diagram-button-border: #4f5d73;
+  --diagram-button-ink: #fff;
+}
+
+.prose .doc-diagram-view {
+  --diagram-button-size: 28px;
+  --diagram-button-gap: 4px;
+  --diagram-button-pad: calc(3 * var(--diagram-button-size) + 2 * var(--diagram-button-gap));
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.prose .doc-diagram-stage {
+  display: grid;
+  place-items: center;
+  transform: var(--diagram-transform, none);
+}
+
+.prose .doc-diagram-stage img {
+  display: block;
+  margin: 0;
+  max-inline-size: 100%;
+  block-size: auto;
+  border-radius: 0;
+  user-select: none;
+}
+
+.prose .doc-diagram-stage .doc-diagram-dark,
+:root[data-theme=dark] .prose .doc-diagram-stage .doc-diagram-light {
+  display: none;
+}
+
+:root[data-theme=dark] .prose .doc-diagram-stage .doc-diagram-dark {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]):not([data-theme=dark]) .prose .doc-diagram {
+    --diagram-button-bg: #171718;
+    --diagram-button-hover: #293244;
+    --diagram-button-border: #4f5d73;
+    --diagram-button-ink: #fff;
+  }
+  :root:not([data-theme=light]):not([data-theme=dark]) .prose .doc-diagram-stage .doc-diagram-light {
+    display: none;
+  }
+  :root:not([data-theme=light]):not([data-theme=dark]) .prose .doc-diagram-stage .doc-diagram-dark {
+    display: block;
+  }
+}
+
+.prose .doc-diagram-view[data-diagram-active] {
+  min-block-size: calc(var(--diagram-button-pad) + 10px);
+}
+
+.prose .doc-diagram-view--wide[data-diagram-active]:not([data-diagram-expanded]) {
+  padding-block-end: calc(var(--diagram-button-pad) + 4px);
+}
+
+/* Don't put the pad over labels when the reading column is narrow. */
+@container (max-width: 510px) {
+  .prose .doc-diagram-view[data-diagram-active]:not([data-diagram-expanded]) {
+    padding-block-end: calc(var(--diagram-button-pad) + 4px);
+  }
+}
+
+.prose .doc-diagram-view[data-diagram-active] .doc-diagram-stage {
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+}
+
+.prose .doc-diagram-view[data-diagram-dragging] .doc-diagram-stage {
+  cursor: grabbing;
+}
+
+.prose .doc-diagram-controls {
+  position: absolute;
+  inset-inline-end: 0;
+  inset-block-end: 5px;
+  display: grid;
+  grid-template-columns: repeat(3, var(--diagram-button-size));
+  grid-template-rows: repeat(3, var(--diagram-button-size));
+  gap: var(--diagram-button-gap);
+}
+
+.prose .doc-diagram-controls button {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--diagram-button-border);
+  border-radius: 6px;
+  background: var(--diagram-button-bg);
+  color: var(--diagram-button-ink);
+  padding: 0;
+}
+
+.prose .doc-diagram-controls button:hover:not(:disabled) {
+  background: var(--diagram-button-hover);
+}
+
+.prose .doc-diagram-controls button:disabled {
+  cursor: default;
+  opacity: .55;
+}
+
+.prose .doc-diagram-controls button:focus-visible {
+  outline-offset: -3px;
+}
+
+.prose .doc-diagram-controls svg {
+  width: 19px;
+  height: 19px;
+}
+
+.prose .doc-diagram-controls [data-diagram-action=expand] {
+  grid-area: 1 / 1;
+}
+.prose .doc-diagram-controls [data-diagram-action=up] {
+  grid-area: 1 / 2;
+}
+.prose .doc-diagram-controls [data-diagram-action=zoom-in] {
+  grid-area: 1 / 3;
+}
+.prose .doc-diagram-controls [data-diagram-action=left] {
+  grid-area: 2 / 1;
+}
+.prose .doc-diagram-controls [data-diagram-action=reset] {
+  grid-area: 2 / 2;
+}
+.prose .doc-diagram-controls [data-diagram-action=right] {
+  grid-area: 2 / 3;
+}
+.prose .doc-diagram-controls [data-diagram-action=down] {
+  grid-area: 3 / 2;
+}
+.prose .doc-diagram-controls [data-diagram-action=zoom-out] {
+  grid-area: 3 / 3;
+}
+
+.prose .doc-diagram-dialog {
+  box-sizing: border-box;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  width: 100dvw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  overflow: hidden;
+  border: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.prose .doc-diagram-dialog::backdrop {
+  background: var(--paper);
+}
+
+html:has(.doc-diagram-dialog[open]) {
+  overflow: hidden;
+}
+
+.prose .doc-diagram-dialog .doc-diagram-view {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+}
+
+.prose .doc-diagram-dialog .doc-diagram-stage {
+  width: 100%;
+  height: 100%;
+  padding: clamp(12px, 4vmin, 40px);
+}
+
+.prose .doc-diagram-dialog .doc-diagram-view[data-diagram-active] .doc-diagram-stage {
+  touch-action: none;
+}
+
+.prose .doc-diagram-dialog .doc-diagram-stage img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.prose .doc-diagram-dialog .doc-diagram-controls {
+  inset-inline-end: max(12px, env(safe-area-inset-right));
+  inset-block-end: max(12px, env(safe-area-inset-bottom));
+}
+
+.prose .doc-diagram-view:not([data-diagram-expanded]) [data-diagram-action=expand] svg:nth-child(2),
+.prose .doc-diagram-view[data-diagram-expanded] [data-diagram-action=expand] svg:first-child {
+  display: none;
+}
+
+.prose .doc-diagram .doc-diagram-source:not(.upstream-index) {
+  margin-block: 8px 0;
+}
+
+@media (pointer: coarse) {
+  .prose .doc-diagram-view {
+    --diagram-button-size: 34px;
+  }
+}

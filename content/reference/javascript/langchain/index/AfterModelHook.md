@@ -1,0 +1,32 @@
+---
+title: AfterModelHook
+kind: alias
+source: https://reference.langchain.com/javascript/langchain/index/AfterModelHook
+descriptionZh: "定义 afterModel 生命周期钩子的类型。"
+status: translated
+qualifiedName: "langchain/AfterModelHook"
+version: 1.6.6
+since: 1.1
+sourceDate: 2026-11-14
+codeSource: https://github.com/langchain-ai/langchainjs/blob/7704471213953c590c50deaa0ae8e9a34b66003d/libs/langchain/src/agents/middleware/types.ts#L324
+licenseSource: https://github.com/langchain-ai/langchainjs/blob/7704471213953c590c50deaa0ae8e9a34b66003d/libs/langchain/LICENSE
+---
+
+定义 afterModel 生命周期钩子的类型。
+
+## 签名 {#signature}
+
+```typescript
+export type AfterModelHook<
+  TSchema extends StateDefinitionInit | undefined = undefined,
+  TContext = unknown,
+> =
+  | AfterModelHandler<TSchema, TContext>
+  | {
+      hook: AfterModelHandler<TSchema, TContext>;
+      canJumpTo?: JumpToTarget[];
+    };
+```
+
+每次调用模型后运行，早于工具执行，可调整工具调用参数等状态。 可以直接提供处理函数，也可提供包含 `hook` 和可选 `canJumpTo` 的配置对象。处理函数接收状态与运行时上下文，返回 [`MiddlewareResult`](https://reference.langchain.com/javascript/langchain/index/MiddlewareResult)。
+

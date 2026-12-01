@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build-report.json
+.sites-runtime/
+.langchain-stage-*/
+__pycache__/
+*.pyc
+
+# Local secrets and deployment artifacts
+.env
+.env.*
+!.env.example
+.openai/
+*.pem
+*.p12

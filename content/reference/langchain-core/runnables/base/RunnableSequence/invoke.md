@@ -1,0 +1,21 @@
+---
+source: https://reference.langchain.com/python/langchain-core/runnables/base/RunnableSequence/invoke
+title: invoke
+kind: method
+descriptionZh: 执行序列，将每个组件的输出传给下一个组件。
+qualifiedName: langchain_core.runnables.base.RunnableSequence.invoke
+status: translated
+version: 1.8.0
+sourceDate: 2026-11-14
+codeSource: https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/langchain_core/runnables/base.py#L3448
+licenseSource: https://github.com/langchain-ai/langchain/blob/a4b4a7b9a6d8b5eb2352e26e110f1b7beffc6f62/libs/core/LICENSE
+---
+
+执行序列，将每个组件的输出传给下一个组件。
+
+## 签名 {#signature}
+
+```python
+def invoke(self, input: Input, config: RunnableConfig | None=None, **kwargs: Any) -> Output:
+    ...
+```

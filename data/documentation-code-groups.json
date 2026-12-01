@@ -1,0 +1,313 @@
+{
+  "overview": [
+    [["8cb7bc3572f4ef2f","05c0a8d9175b4e89","1c89b66891db037e","eca9d10c8c63c240","b0ecc4109444aeb4","0d6bec1661b550ca","a74dad52f549af55","7dbc0ddddf3a813d","d73e817ad72535b5","21b7ce79c6ebe17e"],["OpenAI","Google Gemini","Claude (Anthropic)","OpenRouter","Fireworks","Baseten","Ollama","Azure","AWS Bedrock","HuggingFace"]]
+  ],
+  "install": [
+    [["c7c2bb550802b8ef","c4463b12af71aef5"],["pip","uv"]],
+    [["c660207ff66b3292","4c323c2d7d098b12"],["pip","uv"]]
+  ],
+  "quickstart": [
+    [["5320906464092c9f","162916bc0d786991","c561bb72ab445fd3"],["uv","pip","venv"]],
+    [["7ebf606063cc5358","c1e717329d5a6bbe"],["Shell",".env"]],
+    [["6bc4a47fa0433e20","956a56e3f7c99aea"],["Shell",".env"]],
+    [["48189f485a86ea26","e7b08d789120a141"],["Shell",".env"]],
+    [["0749252f33bfe16e","d7c2bec254302d9e"],["Shell",".env"]],
+    [["68cd52788af98d04","08181f46472e677b"],["Shell",".env"]],
+    [["f1f4e3f62977ad75","89b9858f02ea536a"],["Shell",".env"]],
+    [["618fd419a4af4869","f42d2a0938237ec0"],["Shell",".env"]],
+    [["f9cf1c975d0bcc00","63ec00c1e107c2b2"],["Shell",".env"]],
+    [["0c631474c4ebc5a5","94a30bca6b1e8967"],["Shell",".env"]],
+    [["78b445fdc9b44c9f","c61b35e5052a6ab3"],["Shell",".env"]],
+    [["9f4abb9defe57871","650758ebdbbe2565","b5a10c4051eb8371","d739b95898b4523c","b7a94ef8460dd7b7","4faa8c5e3f517c53","caf84540dca81a33","a0d135e3dafed6d7","5be8180112f96d8d","1ff42fb98ee3f050"],["OpenAI","Google Gemini","Claude (Anthropic)","OpenRouter","Fireworks","Baseten","Ollama","Azure","AWS Bedrock","HuggingFace"]],
+    [["58aa86c90dd84115","fa7840695f110cb3","c0a034dff82c0e0e","a38cc33be216a071","6a924ae09e599112","b8711a24d8c49f99","75c2ea127d055a5c","8ca54881fd87dcae","71cae89d40501cbb","32c568ecd3312944"],["OpenAI","Google Gemini","Claude (Anthropic)","OpenRouter","Fireworks","Baseten","Ollama","Azure","AWS Bedrock","HuggingFace"]],
+    [["f02b06afc164a288","4b4a2c4219a1d4ec"],["uv","pip"]]
+  ],
+  "changelog-py": [
+    [["e8d2dcd9b3f5a25f","53e442dba6be9869"],["pip","uv"]]
+  ],
+  "agents": [
+    [["ad0fe8f2d0f88184","f02b06afc164a288"],["pip","uv"]]
+  ],
+  "models": [
+    [["b54bb4b9dd1af66e","87dee18506bb6e42"],["pip","uv"]],
+    [["019dd98a737ed7dc","ab68c377b6355aad"],["init_chat_model","Model Class"]],
+    [["2abfcca6e8fcda15","76060f9be0cf5cb4"],["pip","uv"]],
+    [["b3437f32c8dfbb95","d214486fafdae2b2"],["init_chat_model","Model Class"]],
+    [["f678ed169215a05c","55d985a64d6b9ad4"],["init_chat_model","Model Class"]],
+    [["e285928cbb019580","9eaa2036dd4a131a"],["pip","uv"]],
+    [["58cf8a0e0c24efe4","2a5ebab6d5291a5d"],["init_chat_model","Model Class"]],
+    [["6e2e32b4901cf4ec","10de4d6ff0c275c0"],["pip","uv"]],
+    [["f1d1e5f21c5955ae","2d38f9acfb6bf423"],["init_chat_model","Model Class"]],
+    [["8fa30a3b3dce76cc","c4d7f83e0e9cfe0f"],["pip","uv"]],
+    [["0e79b962cb6957e5","256d8dd8e45ebc31"],["init_chat_model","Model Class"]],
+    [["832c7f899bd28c9a","b9a479843201300c"],["pip","uv"]],
+    [["853dae690c8363fa","cc44de60a9ac2756"],["init_chat_model","Model Class"]],
+    [["e25bf865f933d143","44248ea643d2c955"],["Basic text streaming","Stream tool calls, reasoning, and other content"]],
+    [["47501ee416f29e9e","e69285c75fa83470"],["Force use of any tool","Force use of specific tools"]],
+    [["29e602c2cf9d8001","5494f047eef25994"],["Pydantic BaseModel","TypedDict"]],
+    [["161295bdff59f765","7e1f3323f7054946"],["pip","uv"]],
+    [["0ab7fda956e443bb","b2012cc2a3fcb357"],["Stream reasoning output","Complete reasoning output"]]
+  ],
+  "messages": [
+    [["d2a0bd999023e326","7e1782af91a9fd75"],["Message object","String shortcut"]],
+    [["0d80bc5a120064b3","cd55f8bc8f19230f","600c31a3bab0510f","60be664b8fa78a04"],["Image input","PDF document input","Audio input","Video input"]]
+  ],
+  "tools": [
+    [["0ef6a48767b79fff","5acfd06fe4b73c64"],["Pydantic model","JSON Schema"]],
+    [["ef459c343495a92c","52f4567b0798a1eb","d1374b0b00f1446d","eeffcecd0bf31cca","8472d785a6e9dbc9","0e1a9b36d9f18c5b","bb20e811cae15f5a"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]
+  ],
+  "sections/deep-agents/memory": [
+    [
+      [
+        "77e6417fae5a6598",
+        "5bbb21cb85b60a22",
+        "8320dfc4a8119fec",
+        "9d5f8a0d0c68a485",
+        "3a0c8078db21bda2",
+        "e0521f39dba13dd1",
+        "adfbc486b6ad174d"
+      ],
+      [
+        "Google",
+        "OpenAI",
+        "Anthropic",
+        "OpenRouter",
+        "Fireworks",
+        "Baseten",
+        "Ollama"
+      ]
+    ]
+  ],
+  "short-term-memory": [
+    [["998a3d93db3bede2","698c11f965157bc9","2f02864ccfd1e338","50a81a0310f239cb","187d74060fcd3dbe","d1cccb4752d13fc9","ae5074fdeeea5480"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],
+    [["5d348a453276e6e8","cc94e13caf28a3ee"],["pip","uv"]]
+  ],
+  "streaming": [
+    [["b481faf83c6f2557","8dc2f537054edd9b","9fda4f3f5e74372f","3609a3370aad482e","50e6419a826d5024","8af17003fca6e4da","f96017aec08a2a1c"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],
+    [["1c8c03dff2266a2d","d504b061b9acbedf"],["v2 (new)","v1 (current default)"]]
+  ],
+  "structured-output": [
+    [["b73eaae3ecb0d2c1","334c28eaa711c6ff","a322b43625bfc6c0","4a235a90ba83515f"],["Pydantic Model","Dataclass","TypedDict","JSON Schema"]],
+    [["9316810da2383152","1e3e4ac5b87a6793","c8d97887b4eb1006","5a1d7e39c78ba137","58bbbc9e0108ffb3"],["Pydantic Model","Dataclass","TypedDict","JSON Schema","Union Types"]]
+  ],
+  "middleware/built-in": [
+    [["f11d1ee3c4d0209a","85a7a949482ba749","a99f3958a5ff3b9e","9f75d6cbc28194af","c230eeda71e177e6","0545a989f6d29c20","85e8ad16ec337b45"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],
+    [["9c35590147a60296","47016523e0aff3fb","d7023a1ff5b7c6bc","91ea0b0e93ca2c36","cd1a43c8d428b666","d8357017383d1846","80c6644898b891b5"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],
+    [["9b8ffa7076570764","dff68128d621992f","07cbec683187ecb5","504da394d5cf158d","8b2577dd57059840","d268ee0897daf274","6d914308ed21077f"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]
+  ],
+  "frontend/overview": [
+    [["86fc5a02753130d3","19f2d2ba5e11b1b4","5e32cbe1c8a456ee"],["agent.py","types.ts","Chat.tsx"]]
+  ],
+  "frontend/markdown-messages": [
+    [["1c4846b5ab7c8b10","ef13d5b536e7e836","48a2d1101ae39f81","a10ff678a40d4411"],["React","Vue","Svelte","Angular"]],
+    [["fd211d1a9ca6adf9","496325dd538e33d7","2ed3503fc6d01ead","567d373376231a6c"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/tool-calling": [
+    [["185c9d053d9183b8","ca244e75f9d76e84","74780eaaa48e74f9","5780528241458a8a"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/headless-tools": [
+    [["5c43e66158b01495","36f0e76575a58816","1425822394722a21","109c91e19ec5201d"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/human-in-the-loop": [
+    [["5c408a36dd6a3370","357d172f13efbf7e","051e8486cc684a46","1373c1c0d2dc08df"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/branching-chat": [
+    [["f3339cf828c9f2df","58dd909562d2293e","41412c6951c55577","96261d6d617d4e60"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/reasoning-tokens": [
+    [["5f7b855352845790","1ecfa2436bb8cf84","31e074013357d36b","5faf70cf8429e215"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/structured-output": [
+    [["ef9b62bab5bb6426","023e0e2b4b0f6efe","15600f5bc2f1c61a","8ec2acc8adee68ef"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/message-queues": [
+    [["1c2fbbf7c9a9c738","49811316e606f40a","38d3b9ba7278201e","3193bbe3fc01a749"],["React","Vue","Svelte","Angular"]],
+    [["e5913869b28ee3cf","53e2d70625b1f936","53937653f2481465","c6b45adaa1ceb44c"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/join-rejoin": [
+    [["2c0b84e4f2378d7c","0d92f18a6aeb872c","580baee187e658e7","840905b5cdb14ae5"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/time-travel": [
+    [["89f5155167bbed65","41fd3b58040a19ab","041312396bd1707a","ce57bfccf97df4c9"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/declarative-generative-ui": [
+    [["413f3676f17e1cad","3440e2f117a1564b"],["React","Vue"]],
+    [["bd3ba5fa8ee7f0ef","92aa8dcb4c605ae7","9b62b8a4135f7468","953b26733a12560b"],["React","Vue","Svelte","Angular"]]
+  ],
+  "frontend/integrations/copilotkit": [
+    [["0976b72e8ac6d349","8e5147e46a2a3447"],["pip","uv"]],
+    [["4d3fc634a5517f2b","085eecb0c9cfa41c","f200f144426de708"],["npm","pnpm","yarn"]]
+  ],
+  "guardrails": [
+    [["c76ed05adad71b67","a2dbd6daab22d632"],["Class syntax","Decorator syntax"]],
+    [["c55d15f74e0ae859","935e1369ba7ae851"],["Class syntax","Decorator syntax"]]
+  ],
+  "mcp/index": [
+    [["e8d2dcd9b3f5a25f","53e442dba6be9869"],["pip","uv"]]
+  ],
+  "human-in-the-loop": [
+    [["0845a85a2d1de164","52d8e4571af041d0","23274c5bf965bc00","75ecef24ada79d13","11247c44c5b4549a","5edc8e831590122b","afbc85484e78617b"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]
+  ],
+  "long-term-memory": [
+    [["5d348a453276e6e8","cc94e13caf28a3ee"],["pip","uv"]],
+    [["3d16a4e348f8155f","82c0f9330b9010ed","22c37ef40c955ff0","2cf11a78bfb34562","af243bd4cc7babbe","99d61cd6b92d0ab0","cf0f3ba832f83dd2"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],
+    [["c8026fdc8376c315","13b3701472cc4333","f5903788c339893f","cba0e6f25b68fc07","fab2ff47cd8177e1","d31c9eb8ab92c3fc","4ec18b3d0e62d9f0"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]
+  ],
+  "studio": [
+    [["ef9f09e504e392a5","391e74ad4ec128c2"],["pip","uv"]],
+    [["6494eb154deedfd8","b5ebb15476e944ea"],["pip","uv"]]
+  ],
+  "test/integration-testing": [
+    [["a07e99193e170cef","cc5e7ca9f08211e5"],["pytest.ini","pyproject.toml"]],
+    [["9cebe6d11b47fb57","c59d623b6767acc4"],["pytest.ini","pyproject.toml"]]
+  ],
+  "test/evals": [
+    [["9d581274f291c6aa","9a00f2a15af69008"],["pip","uv"]]
+  ],
+  "ui": [
+    [["058aa9103ccb3df7","c848f140279378c1"],["Use npx","Clone repository"]]
+  ],
+  "deploy": [
+    [["257d31d31ded7292","ef21caa9d56f89af"],["pip","uv"]]
+  ],
+  "deep-agent-from-scratch": [
+    [["e6b8a34ebdafa168","0ff11189c99f586f","9c04a47622a48409","4dd82e75de76e274","0bc108242a37c454","cad37c1b3aeed1d1","60aeefdc9f3963e7"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],
+    [["e2f1c7dad81a03e9","9d01adaeaca79b71","96db2f37916db3b2","d9faea49bb45c982","e1bd291fea7137e9","96ef8a7f7e5d66f3","f10101f9e0bc903b"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],
+    [["7ed3fda3723e2bdc","1578f5043e56d8e4","ddd890cc75681cee","686d4449036c1996","7629662a0d1b372f","d31442e784dd7fb4","cdd7e2007aa163fb"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],
+    [["7bfbab2233895ae8","144bb17a996255c3","b3e3d75a7dc161e5","049820df91b4a3b1","ee735d5e47d6803b","770a142f41856d7c","41237ff06075c09b"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],
+    [["17136d988e0be70d","da8334e016886493","ca8ac1665e06e91a","fdae738a28680a79","85f53b76523523f8","c89324ec5c73f311","7051698bcae5383c"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],
+    [["5fe71511987eb36d","8a6a4520edec2b45","bd28d666db75bd2e","25c436533b6471f9","545a133634f45fcc","b06f659760d6137d","d1959c793a4d7569"],["Google","OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]
+  ],
+  "knowledge-base": [
+    [["ce4de8f8bd1f2b57","826e754130138e6f","3d4b8409a5e4b9c8"],["pip","conda","uv"]]
+  ],
+  "multi-agent/handoffs-customer-support": [
+    [["461988bc8eb59f7a","198d716c99edb58e","1ac073952f460986"],["pip","uv","conda"]],
+    [["49b674e7f757d9a8","7005e0b9c76facb4"],["Shell","Python"]],
+    [["b54bb4b9dd1af66e","87dee18506bb6e42"],["pip","uv"]],
+    [["019dd98a737ed7dc","ab68c377b6355aad"],["init_chat_model","Model Class"]],
+    [["2abfcca6e8fcda15","76060f9be0cf5cb4"],["pip","uv"]],
+    [["b3437f32c8dfbb95","d214486fafdae2b2"],["init_chat_model","Model Class"]],
+    [["f678ed169215a05c","55d985a64d6b9ad4"],["init_chat_model","Model Class"]],
+    [["e285928cbb019580","9eaa2036dd4a131a"],["pip","uv"]],
+    [["58cf8a0e0c24efe4","2a5ebab6d5291a5d"],["init_chat_model","Model Class"]],
+    [["6e2e32b4901cf4ec","10de4d6ff0c275c0"],["pip","uv"]],
+    [["f1d1e5f21c5955ae","2d38f9acfb6bf423"],["init_chat_model","Model Class"]],
+    [["8fa30a3b3dce76cc","c4d7f83e0e9cfe0f"],["pip","uv"]],
+    [["0e79b962cb6957e5","256d8dd8e45ebc31"],["init_chat_model","Model Class"]],
+    [["832c7f899bd28c9a","b9a479843201300c"],["pip","uv"]],
+    [["853dae690c8363fa","cc44de60a9ac2756"],["init_chat_model","Model Class"]]
+  ],
+  "multi-agent/router-knowledge-base": [
+    [["98cdcb607e71aa20","c45314a72fd84564","4d1f118781a80eaa"],["pip","uv","conda"]],
+    [["49b674e7f757d9a8","7005e0b9c76facb4"],["Shell","Python"]],
+    [["b54bb4b9dd1af66e","87dee18506bb6e42"],["pip","uv"]],
+    [["019dd98a737ed7dc","ab68c377b6355aad"],["init_chat_model","Model Class"]],
+    [["2abfcca6e8fcda15","76060f9be0cf5cb4"],["pip","uv"]],
+    [["b3437f32c8dfbb95","d214486fafdae2b2"],["init_chat_model","Model Class"]],
+    [["f678ed169215a05c","55d985a64d6b9ad4"],["init_chat_model","Model Class"]],
+    [["e285928cbb019580","9eaa2036dd4a131a"],["pip","uv"]],
+    [["58cf8a0e0c24efe4","2a5ebab6d5291a5d"],["init_chat_model","Model Class"]],
+    [["6e2e32b4901cf4ec","10de4d6ff0c275c0"],["pip","uv"]],
+    [["f1d1e5f21c5955ae","2d38f9acfb6bf423"],["init_chat_model","Model Class"]],
+    [["8fa30a3b3dce76cc","c4d7f83e0e9cfe0f"],["pip","uv"]],
+    [["0e79b962cb6957e5","256d8dd8e45ebc31"],["init_chat_model","Model Class"]],
+    [["832c7f899bd28c9a","b9a479843201300c"],["pip","uv"]],
+    [["853dae690c8363fa","cc44de60a9ac2756"],["init_chat_model","Model Class"]]
+  ],
+  "multi-agent/skills-sql-assistant": [
+    [["461988bc8eb59f7a","198d716c99edb58e","1ac073952f460986"],["pip","uv","conda"]],
+    [["49b674e7f757d9a8","7005e0b9c76facb4"],["Shell","Python"]],
+    [["b54bb4b9dd1af66e","87dee18506bb6e42"],["pip","uv"]],
+    [["019dd98a737ed7dc","ab68c377b6355aad"],["init_chat_model","Model Class"]],
+    [["2abfcca6e8fcda15","76060f9be0cf5cb4"],["pip","uv"]],
+    [["b3437f32c8dfbb95","d214486fafdae2b2"],["init_chat_model","Model Class"]],
+    [["f678ed169215a05c","55d985a64d6b9ad4"],["init_chat_model","Model Class"]],
+    [["e285928cbb019580","9eaa2036dd4a131a"],["pip","uv"]],
+    [["58cf8a0e0c24efe4","2a5ebab6d5291a5d"],["init_chat_model","Model Class"]],
+    [["6e2e32b4901cf4ec","10de4d6ff0c275c0"],["pip","uv"]],
+    [["f1d1e5f21c5955ae","2d38f9acfb6bf423"],["init_chat_model","Model Class"]],
+    [["8fa30a3b3dce76cc","c4d7f83e0e9cfe0f"],["pip","uv"]],
+    [["0e79b962cb6957e5","256d8dd8e45ebc31"],["init_chat_model","Model Class"]],
+    [["832c7f899bd28c9a","b9a479843201300c"],["pip","uv"]],
+    [["853dae690c8363fa","cc44de60a9ac2756"],["init_chat_model","Model Class"]]
+  ],
+  "multi-agent/subagents-personal-assistant": [
+    [["461988bc8eb59f7a","1ac073952f460986"],["pip","conda"]],
+    [["49b674e7f757d9a8","7005e0b9c76facb4"],["Shell","Python"]],
+    [["b54bb4b9dd1af66e","87dee18506bb6e42"],["pip","uv"]],
+    [["019dd98a737ed7dc","ab68c377b6355aad"],["init_chat_model","Model Class"]],
+    [["2abfcca6e8fcda15","76060f9be0cf5cb4"],["pip","uv"]],
+    [["b3437f32c8dfbb95","d214486fafdae2b2"],["init_chat_model","Model Class"]],
+    [["f678ed169215a05c","55d985a64d6b9ad4"],["init_chat_model","Model Class"]],
+    [["e285928cbb019580","9eaa2036dd4a131a"],["pip","uv"]],
+    [["58cf8a0e0c24efe4","2a5ebab6d5291a5d"],["init_chat_model","Model Class"]],
+    [["6e2e32b4901cf4ec","10de4d6ff0c275c0"],["pip","uv"]],
+    [["f1d1e5f21c5955ae","2d38f9acfb6bf423"],["init_chat_model","Model Class"]],
+    [["8fa30a3b3dce76cc","c4d7f83e0e9cfe0f"],["pip","uv"]],
+    [["0e79b962cb6957e5","256d8dd8e45ebc31"],["init_chat_model","Model Class"]],
+    [["832c7f899bd28c9a","b9a479843201300c"],["pip","uv"]],
+    [["853dae690c8363fa","cc44de60a9ac2756"],["init_chat_model","Model Class"]]
+  ],
+  "sql-agent": [
+    [["b54bb4b9dd1af66e","87dee18506bb6e42"],["pip","uv"]],
+    [["019dd98a737ed7dc","ab68c377b6355aad"],["init_chat_model","Model Class"]],
+    [["2abfcca6e8fcda15","76060f9be0cf5cb4"],["pip","uv"]],
+    [["b3437f32c8dfbb95","d214486fafdae2b2"],["init_chat_model","Model Class"]],
+    [["f678ed169215a05c","55d985a64d6b9ad4"],["init_chat_model","Model Class"]],
+    [["e285928cbb019580","9eaa2036dd4a131a"],["pip","uv"]],
+    [["58cf8a0e0c24efe4","2a5ebab6d5291a5d"],["init_chat_model","Model Class"]],
+    [["6e2e32b4901cf4ec","10de4d6ff0c275c0"],["pip","uv"]],
+    [["f1d1e5f21c5955ae","2d38f9acfb6bf423"],["init_chat_model","Model Class"]],
+    [["8fa30a3b3dce76cc","c4d7f83e0e9cfe0f"],["pip","uv"]],
+    [["0e79b962cb6957e5","256d8dd8e45ebc31"],["init_chat_model","Model Class"]],
+    [["832c7f899bd28c9a","b9a479843201300c"],["pip","uv"]],
+    [["853dae690c8363fa","cc44de60a9ac2756"],["init_chat_model","Model Class"]]
+  ],
+  "typescript/install": [
+    [["a975eb453277a759","2f89adc1d8c3fac4","c6f9786926d5d86b","75796064677dd1b3"],["npm","pnpm","yarn","bun"]],
+    [["b145d6e2505941e2","789ac9fff988c7da","1ed43e82365f8b73","d5bf21081210c18b"],["npm","pnpm","yarn","bun"]]
+  ],
+  "typescript/quickstart": [
+    [["a975eb453277a759","2f89adc1d8c3fac4","c6f9786926d5d86b","75796064677dd1b3"],["npm","pnpm","yarn","bun"]],
+    [["7ebf606063cc5358","c1e717329d5a6bbe"],["Shell",".env"]],
+    [["6bc4a47fa0433e20","956a56e3f7c99aea"],["Shell",".env"]],
+    [["48189f485a86ea26","e7b08d789120a141"],["Shell",".env"]],
+    [["0749252f33bfe16e","d7c2bec254302d9e"],["Shell",".env"]],
+    [["68cd52788af98d04","08181f46472e677b"],["Shell",".env"]],
+    [["f1f4e3f62977ad75","89b9858f02ea536a"],["Shell",".env"]],
+    [["618fd419a4af4869","f42d2a0938237ec0"],["Shell",".env"]],
+    [["f9cf1c975d0bcc00","63ec00c1e107c2b2"],["Shell",".env"]],
+    [["0c631474c4ebc5a5","94a30bca6b1e8967"],["Shell",".env"]],
+    [["78b445fdc9b44c9f","c61b35e5052a6ab3"],["Shell",".env"]],
+    [["9d5781fc0911ed73","030426e9e61463a8","a2d9324dcebf41b1","c3e0a672392f3c5c","3d9bc40295dfc66f","06e1dff2a7063147","42a87595e9bb2140","ce699a628124bf55","546db414e75762cc"],["OpenAI","Google Gemini","Claude (Anthropic)","OpenRouter","Fireworks","Baseten","Ollama","Azure","AWS Bedrock"]],
+    [["4c86f67482a2f256","3c3a7e56a159e33f","30c9612873097525","f98416965ee00b65","565701689be958df","f00590e1d4feb319","e5fee6c4cc0d4e19","a06ff7f3124cbe79","fc087d0fa286b555"],["OpenAI","Google Gemini","Claude (Anthropic)","OpenRouter","Fireworks","Baseten","Ollama","Azure","AWS Bedrock"]],
+    [["a9af3be020f5819d","f2d12a295a3f421f","0ff181394bb6e3c2","b6b398d996343f08"],["npm","pnpm","yarn","bun"]]
+  ],
+  "typescript/deep-agent-from-scratch": [[["0ff11189c99f586f","9c04a47622a48409","4dd82e75de76e274","0bc108242a37c454","cad37c1b3aeed1d1","60aeefdc9f3963e7"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["992ce242fca5898f","c4903fa73acae6a5","7ab7756c54f2c7b9","2890de82dd523d5e","4091fbf8d353d704","e389da8350986c18"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["68049f9008de4518","24093199d933ff18","4376b40ce344f579","67b0e96ce351f2b3","e1bb8189236225a6","d3ef163caa15b731"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["e0bb4665bca657a9","1793d78b6fe9daf8","a683add8455951d7","358fa7b190da37a7","44d0146dee983344","96a31843f1c9c9eb"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["1ca0ddc0b0f15146","95ad1c688b97279f","138a4b1c39a216e3","4715a74254f8796b","af0d6c5ad0336196","5fbfe070188a884b"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["e31c3d4b9f217561","e919090562d91a03","59f0801f4a38efef","dce9ee42e7fc337e","839bc0e43a521d82","fbd375731465206d"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]],
+  "typescript/frontend/branching-chat": [[["f3339cf828c9f2df","58dd909562d2293e","41412c6951c55577","96261d6d617d4e60"],["React","Vue","Svelte","Angular"]]],
+  "typescript/frontend/declarative-generative-ui": [[["413f3676f17e1cad","3440e2f117a1564b"],["React","Vue"]],[["bd3ba5fa8ee7f0ef","92aa8dcb4c605ae7","9b62b8a4135f7468","953b26733a12560b"],["React","Vue","Svelte","Angular"]]],
+  "typescript/frontend/headless-tools": [[["5c43e66158b01495","36f0e76575a58816","1425822394722a21","109c91e19ec5201d"],["React","Vue","Svelte","Angular"]]],
+  "typescript/frontend/human-in-the-loop": [[["5c408a36dd6a3370","357d172f13efbf7e","051e8486cc684a46","1373c1c0d2dc08df"],["React","Vue","Svelte","Angular"]]],
+  "typescript/frontend/integrations/copilotkit": [[["4d3fc634a5517f2b","085eecb0c9cfa41c","f200f144426de708"],["npm","pnpm","yarn"]]],
+  "typescript/frontend/join-rejoin": [[["2c0b84e4f2378d7c","0d92f18a6aeb872c","580baee187e658e7","840905b5cdb14ae5"],["React","Vue","Svelte","Angular"]]],
+  "typescript/frontend/markdown-messages": [[["1c4846b5ab7c8b10","ef13d5b536e7e836","48a2d1101ae39f81","a10ff678a40d4411"],["React","Vue","Svelte","Angular"]],[["fd211d1a9ca6adf9","496325dd538e33d7","2ed3503fc6d01ead","567d373376231a6c"],["React","Vue","Svelte","Angular"]]],
+  "typescript/frontend/message-queues": [[["1c2fbbf7c9a9c738","49811316e606f40a","38d3b9ba7278201e","3193bbe3fc01a749"],["React","Vue","Svelte","Angular"]],[["e5913869b28ee3cf","53e2d70625b1f936","53937653f2481465","c6b45adaa1ceb44c"],["React","Vue","Svelte","Angular"]]],
+  "typescript/frontend/reasoning-tokens": [[["5f7b855352845790","1ecfa2436bb8cf84","31e074013357d36b","5faf70cf8429e215"],["React","Vue","Svelte","Angular"]]],
+  "typescript/frontend/structured-output": [[["ef9b62bab5bb6426","023e0e2b4b0f6efe","15600f5bc2f1c61a","8ec2acc8adee68ef"],["React","Vue","Svelte","Angular"]]],
+  "typescript/frontend/time-travel": [[["89f5155167bbed65","41fd3b58040a19ab","041312396bd1707a","ce57bfccf97df4c9"],["React","Vue","Svelte","Angular"]]],
+  "typescript/frontend/tool-calling": [[["185c9d053d9183b8","ca244e75f9d76e84","74780eaaa48e74f9","5780528241458a8a"],["React","Vue","Svelte","Angular"]]],
+  "typescript/human-in-the-loop": [[["6f6d591d38537363","ca1f09902474005f","4f297e8776a84e85","fda2a430b0ba7b78","944b648c5b732258","9d30ee1b34723355"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]],
+  "typescript/knowledge-base": [[["b1d8e2b038711d6f","21d38b74957a9816","cf41b672d1c0dd4d"],["npm","yarn","pnpm"]],[["e6adf9101d6f592c","b49640c52c413385","85c77daffdc9a2b2"],["npm","yarn","pnpm"]],[["d6bf05ab740a8cd2","18b6a38bd863c0df","ca4b22b87581cc51"],["npm","yarn","pnpm"]],[["2fc2f795d4db2263","e8c39aa245960cce","665ad951d16a8958"],["npm","yarn","pnpm"]],[["5bd71010d0a38159","27e8e33750d2f42b","31ba9f8390ca9555"],["npm","yarn","pnpm"]],[["8a17e6d18f52771a","993f676c16680175","488ef9fc8a5c70a9"],["npm","yarn","pnpm"]],[["d84c90a56131c2e1","0b0d22849ff29ff0","9d5f3439d1ea5e6e"],["npm","yarn","pnpm"]],[["6d1be728457d8812","aed2583a0f5e7430","56a337adacd9bad2"],["npm","yarn","pnpm"]],[["294715cde1626131","c1469293c6d7b83c","3f368a6541fce587"],["npm","yarn","pnpm"]],[["ce80094f29f6b79e","ff2512274ca1ffde","d85bf3c8e69013c0"],["npm","yarn","pnpm"]],[["d4d663fd7d24c278","fed5b4d6150cbf90","a28104650ccad2bd"],["npm","yarn","pnpm"]]],
+  "typescript/long-term-memory": [[["22bee6a3a2970224","b52951c7b24b2d23","3be7a75a8bcc02ad","41006c4df0837e72","fa883685aea0e38b","d7c729d08ed6f4f4"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["232bab1ac97d6a4e","e9753f1ef57a7607","a3439a31959474c7","b4b00c04ae95f82e","3dc849fe17ff5bfd","b58ea895a6eeb24f"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["a42d78efd5809701","b49afcdc8e0936f3","bb58ee837c23c6ee","aab73502d74baf88","0d258c73955ab0c8","8c02a5b965f4ca41"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["228159461b6b6d76","2c85309befbdfca8","3aa27fab6067dddb","1604f7a241722425","be898b13730b79f0","ea66bd7b5dd5eb18"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["6ed57a89e344ae79","446544c378c7e624","c063e12289df6e60","6676744291a35894","fee4f7ea80b754e1","eb5309bf47581fcf"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["feef14dd06ad224b","abe8e3c02a706028","111aadfae864f785","dda821394a30ad7f","f1e3cf41eb1529d6","8fa7889451a44cc0"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]],
+  "typescript/mcp/index": [[["98646b74b5ccfb7f","42e43b9ec6336a7f","b74e1b975715e507","95da332e29e341fb"],["npm","pnpm","yarn","bun"]]],
+  "typescript/middleware/built-in": [[["eda4d84e0aecbe71","d004d5a7d3c11b41","995f97a30e9e42de","f1cd036ec6e8b696","ca6b3afd72052258","f56165fe0b9b1c9a"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["648ec0b73d3e623e","fdf4f5a9d3d45bba","2885049fa2db4f8a","3ffb9f94e2177ec0","72b79e80f6c43825","a95b27c6990a4d3a"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]],
+  "typescript/middleware/custom": [[["4270ea59e223fc19","5067522aa6cd7b87","9ec710f25de6a23f","dae1bde8a855252f","09e8113547ba0b66","8ca6c9d8cabf91a4"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]],
+  "typescript/multi-agent/handoffs-customer-support": [[["b710500c4184259d","4eb2b60918ef6016","374c2f66e94e9ffe"],["npm","yarn","pnpm"]],[["aa3c160ba844616f","8277142b3909719c","b49640c52c413385","c89a0cd2b46c082d"],["npm","pnpm","yarn","bun"]],[["82b9718ca8631aac","fe77af326ab736bd","8149a86e77820fe7"],["npm","pnpm","yarn"]],[["b7a3cbd1fb15c3ab","635de060b776abc8","09bc00c03c148ae9","2d7807273aa14643"],["npm","pnpm","yarn","bun"]],[["44f0db7f8cd4bc6b","ac3a9b714ff3e730","277859bd4740a409","7920db4cb3888a6b"],["npm","pnpm","yarn","bun"]],[["a3018db22dd631c2","572cb420ad95e3a2","18b6a38bd863c0df","7ca38b78a4f37524"],["npm","pnpm","yarn","bun"]]],
+  "typescript/multi-agent/router-knowledge-base": [[["6344f98bc34ada4e","768ca60690c1ab98","4a7db8a571ea76c7"],["npm","yarn","pnpm"]],[["aa3c160ba844616f","8277142b3909719c","b49640c52c413385","c89a0cd2b46c082d"],["npm","pnpm","yarn","bun"]],[["82b9718ca8631aac","fe77af326ab736bd","8149a86e77820fe7"],["npm","pnpm","yarn"]],[["b7a3cbd1fb15c3ab","635de060b776abc8","09bc00c03c148ae9","2d7807273aa14643"],["npm","pnpm","yarn","bun"]],[["44f0db7f8cd4bc6b","ac3a9b714ff3e730","277859bd4740a409","7920db4cb3888a6b"],["npm","pnpm","yarn","bun"]],[["a3018db22dd631c2","572cb420ad95e3a2","18b6a38bd863c0df","7ca38b78a4f37524"],["npm","pnpm","yarn","bun"]]],
+  "typescript/multi-agent/skills-sql-assistant": [[["b710500c4184259d","4eb2b60918ef6016","374c2f66e94e9ffe"],["npm","yarn","pnpm"]],[["aa3c160ba844616f","8277142b3909719c","b49640c52c413385","c89a0cd2b46c082d"],["npm","pnpm","yarn","bun"]],[["82b9718ca8631aac","fe77af326ab736bd","8149a86e77820fe7"],["npm","pnpm","yarn"]],[["b7a3cbd1fb15c3ab","635de060b776abc8","09bc00c03c148ae9","2d7807273aa14643"],["npm","pnpm","yarn","bun"]],[["44f0db7f8cd4bc6b","ac3a9b714ff3e730","277859bd4740a409","7920db4cb3888a6b"],["npm","pnpm","yarn","bun"]],[["a3018db22dd631c2","572cb420ad95e3a2","18b6a38bd863c0df","7ca38b78a4f37524"],["npm","pnpm","yarn","bun"]]],
+  "typescript/multi-agent/subagents-personal-assistant": [[["b710500c4184259d","4eb2b60918ef6016","374c2f66e94e9ffe"],["npm","yarn","pnpm"]],[["aa3c160ba844616f","8277142b3909719c","b49640c52c413385","c89a0cd2b46c082d"],["npm","pnpm","yarn","bun"]],[["82b9718ca8631aac","fe77af326ab736bd","8149a86e77820fe7"],["npm","pnpm","yarn"]],[["b7a3cbd1fb15c3ab","635de060b776abc8","09bc00c03c148ae9","2d7807273aa14643"],["npm","pnpm","yarn","bun"]],[["44f0db7f8cd4bc6b","ac3a9b714ff3e730","277859bd4740a409","7920db4cb3888a6b"],["npm","pnpm","yarn","bun"]],[["a3018db22dd631c2","572cb420ad95e3a2","18b6a38bd863c0df","7ca38b78a4f37524"],["npm","pnpm","yarn","bun"]]],
+  "typescript/short-term-memory": [[["b4f9b057a83cb4a7","32b7f4b75f7f1e05","0e76e7366b56df3f","316abc91f8cdb73a","d14ceadb1d630ca9","003b9b398f3b61c2"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]],
+  "typescript/sql-agent": [[["e64776c396caab1c","4857715f9bd855b6","3974085e3467b148"],["npm","yarn","pnpm"]],[["aa3c160ba844616f","8277142b3909719c","b49640c52c413385","c89a0cd2b46c082d"],["npm","pnpm","yarn","bun"]],[["82b9718ca8631aac","fe77af326ab736bd","8149a86e77820fe7"],["npm","pnpm","yarn"]],[["b7a3cbd1fb15c3ab","635de060b776abc8","09bc00c03c148ae9","2d7807273aa14643"],["npm","pnpm","yarn","bun"]],[["44f0db7f8cd4bc6b","ac3a9b714ff3e730","277859bd4740a409","7920db4cb3888a6b"],["npm","pnpm","yarn","bun"]],[["a3018db22dd631c2","572cb420ad95e3a2","18b6a38bd863c0df","7ca38b78a4f37524"],["npm","pnpm","yarn","bun"]],[["fd4c25c7373f0e43","e7b9d21b6e5ac68e","7d720dbdfb2f150e","e5d6884dca6acf72","9047865a9848fa9c","5f0f018da65bf5ed"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["c4ab9df1b0c5a08f","6ff0ebee3e6a4650","5e032656602804bb","b80b47652d4373b7","0368500c2fcc2cd6","cf5897d1ee2ce8e3"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]],[["4750921373e14ebd","4e5e33dc4ce0614d","63e1c44d8cb9f218","32fef6cac0609495","dc03853cc2a72d29","5f2eb59e42539de8"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]],
+  "typescript/streaming": [[["88f72f59c0cc0c56","23148ac4daf3d584","fad31b43c328b05e","f3777ff8c73b1a28","eb8ba6183abb6622","d7bf8e1821629c51"],["OpenAI","Anthropic","OpenRouter","Fireworks","Baseten","Ollama"]]]
+}

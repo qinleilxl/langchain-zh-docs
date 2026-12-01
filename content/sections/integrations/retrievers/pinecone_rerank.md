@@ -1,0 +1,183 @@
+---
+title: "Pinecone rerank integration"
+titleZh: "Pinecone 重排序集成"
+source: "https://docs.langchain.com/oss/python/integrations/retrievers/pinecone_rerank"
+status: "translated"
+descriptionZh: "使用 LangChain Python 集成 Pinecone 重排序检索器。"
+integration:
+  name: Pinecone rerank
+  pypi: langchain-pinecone
+---
+
+# Pinecone 重排序集成
+
+> 本笔记本演示如何使用 **PineconeRerank**，通过 Pinecone 托管的重排序 API 实现两阶段向量检索中的重排序步骤。`langchain_pinecone/libs/pinecone/rerank.py` 中也提供了相关示例。
+
+## 准备工作 {#setup}
+
+安装 `langchain-pinecone` 包。
+
+```python
+pip install -qU "langchain-pinecone"
+```
+
+## 凭据 {#credentials}
+
+要使用重排序 API，请设置 Pinecone API 密钥。
+
+```python
+import os
+from getpass import getpass
+
+os.environ["PINECONE_API_KEY"] = os.getenv("PINECONE_API_KEY") or getpass(
+    "Enter your Pinecone API key: "
+)
+```
+
+## 实例化 {#instantiation}
+
+使用 `PineconeRerank` 按文档与查询的相关性对文档列表重新排序。
+
+```python
+from langchain_core.documents import Document
+from langchain_pinecone import PineconeRerank
+
+# Initialize reranker
+reranker = PineconeRerank(model="bge-reranker-v2-m3")
+
+# Sample documents
+documents = [
+    Document(page_content="Paris is the capital of France."),
+    Document(page_content="Berlin is the capital of Germany."),
+    Document(page_content="The Eiffel Tower is in Paris."),
+]
+
+# Rerank documents
+query = "What is the capital of France?"
+reranked_docs = reranker.compress_documents(documents, query)
+
+# Print results
+for doc in reranked_docs:
+    score = doc.metadata.get("relevance_score")
+    print(f"Score: {score:.4f} | Content: {doc.page_content}")
+```
+
+```text
+/Users/jakit/customers/aurelio/langchain-pinecone/libs/pinecone/.venv/lib/python3.10/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html
+  from .autonotebook import tqdm as notebook_tqdm
+```
+```text
+Score: 0.9998 | Content: Paris is the capital of France.
+Score: 0.1950 | Content: The Eiffel Tower is in Paris.
+Score: 0.0042 | Content: Berlin is the capital of Germany.
+```
+
+## 使用方法 {#usage}
+
+### 只返回排名前 N 的结果 {#reranking-with-top-n}
+
+指定 `top_n` 以限制返回的文档数量。
+
+```python
+# Return only top-1 result
+reranker_top1 = PineconeRerank(model="bge-reranker-v2-m3", top_n=1)
+top1_docs = reranker_top1.compress_documents(documents, query)
+print("Top-1 Result:")
+for doc in top1_docs:
+    print(f"Score: {doc.metadata['relevance_score']:.4f} | Content: {doc.page_content}")
+```
+
+```text
+Top-1 Result:
+Score: 0.9998 | Content: Paris is the capital of France.
+```
+
+## 按自定义字段重排序 {#reranking-with-custom-rank-fields}
+
+如果文档是字典或含有自定义字段，可以使用 `rank_fields` 指定用于排序的字段。
+
+```python
+# Sample dictionary documents with 'text' field
+docs_dict = [
+    {
+        "id": "doc1",
+        "text": "Article about renewable energy.",
+        "title": "Renewable Energy",
+    },
+    {"id": "doc2", "text": "Report on economic growth.", "title": "Economic Growth"},
+    {
+        "id": "doc3",
+        "text": "News on climate policy changes.",
+        "title": "Climate Policy",
+    },
+]
+
+# Initialize reranker with rank_fields
+reranker_text = PineconeRerank(model="bge-reranker-v2-m3", rank_fields=["text"])
+climate_docs = reranker_text.rerank(docs_dict, "Latest news on climate change.")
+
+# Show IDs and scores
+for res in climate_docs:
+    print(f"ID: {res['id']} | Score: {res['score']:.4f}")
+```
+
+```text
+ID: doc3 | Score: 0.9892
+ID: doc1 | Score: 0.0006
+ID: doc2 | Score: 0.0000
+```
+
+可以根据标题字段重排序。
+
+```python
+economic_docs = reranker_text.rerank(docs_dict, "Economic forecast.")
+
+# Show IDs and scores
+for res in economic_docs:
+    print(
+        f"ID: {res['id']} | Score: {res['score']:.4f} | Title: {res['document']['title']}"
+    )
+```
+
+```text
+ID: doc2 | Score: 0.8918 | Title: Economic Growth
+ID: doc3 | Score: 0.0002 | Title: Climate Policy
+ID: doc1 | Score: 0.0000 | Title: Renewable Energy
+```
+
+## 使用额外参数重排序 {#reranking-with-additional-parameters}
+
+可以直接向 `.rerank()` 传递特定于模型的参数（例如 `truncate`）。
+
+对于超过模型支持长度的输入，可以选择 `END` 或 `NONE`。
+`END` 在达到输入令牌上限处截断序列。`NONE` 在输入超过该上限时返回错误。
+
+```python
+# Rerank with custom truncate parameter
+docs_simple = [
+    {"id": "docA", "text": "Quantum entanglement is a physical phenomenon..."},
+    {"id": "docB", "text": "Classical mechanics describes motion..."},
+]
+
+reranked = reranker.rerank(
+        documents=docs_simple,
+        query="Explain the concept of quantum entanglement.",
+        truncate="END",
+)
+# Print reranked IDs and scores
+for res in reranked:
+    print(f"ID: {res['id']} | Score: {res['score']:.4f}")
+```
+
+```text
+ID: docA | Score: 0.6950
+ID: docB | Score: 0.0001
+```
+
+---
+
+## API 参考 {#api-reference}
+
+- `PineconeRerank(model, top_n, rank_fields, return_documents)`
+- `.rerank(documents, query, rank_fields=None, model=None, top_n=None, truncate="END")`
+- `.compress_documents(documents, query)`（返回 [`Document`](https://reference.langchain.com/python/langchain-core/documents/base/Document) 对象，并在元数据中包含 `relevance_score`）
